@@ -13,7 +13,7 @@ tags:
   - "industrial fasteners"
   - "fastener selection"
 seo:
-  title: "Allen Bolts vs Hex Bolts: Selection Guide"
+  title: "Allen vs Hex Bolts: Selection Guide"
   description: "Compare Allen socket-head and hex-head bolts by tool access, standards, grades, thread and finish. Practical RFQ checklist for industrial buyers."
 ---
 

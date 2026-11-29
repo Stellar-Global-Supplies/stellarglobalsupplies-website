@@ -12,7 +12,7 @@ tags:
   - "pune"
   - "b2b"
 seo:
-  title: "MS Angles: Sizes & Uses | Pune Supplier"
+  title: "MS Angles: Sizes & Uses"
   description: "MS angles in IS 2062 E250, equal or unequal legs, 20×20×3 to 200×200×20 mm, and 6 m or 12 m lengths. Confirm section and finish for a quote."
 ---
 

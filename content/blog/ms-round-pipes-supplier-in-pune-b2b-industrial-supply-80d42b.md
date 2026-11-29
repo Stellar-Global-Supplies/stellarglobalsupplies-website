@@ -12,7 +12,7 @@ tags:
   - "pune"
   - "b2b"
 seo:
-  title: "MS Round Pipes: Types & Schedules | Pune"
+  title: "MS Round Pipes: Types & Schedules"
   description: "MS round pipes in ERW or seamless types, ½–24 in OD, listed schedules 20/40/80/XH and IS 1239/3589. Share size, type, finish and quantity."
 ---
 

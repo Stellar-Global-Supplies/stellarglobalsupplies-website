@@ -1,7 +1,7 @@
 ---
-title: "Buy MS NYLOCK Nuts in India — Specs, Grades & Pricing Guide"
+title: "MS Nylock Nuts Grade 982: Sizes and Selection"
 date: "2026-08-03"
-excerpt: "Explore MS NYLOCK nuts from Stellar Global Supplies. Get detailed specs, IS 1367 compliance, and industry-grade quality for your projects."
+excerpt: "Buyer guide to Grade 982 MS Nylock nuts, listed M5–M10 sizes, ISO 7042/DIN 985, nylon insert and finishes. Check catalogue details before quoting."
 image: "https://hwljdlgoysqaujzcnpeu.supabase.co/storage/v1/object/public/stellar-assets/blog-images/df2d94f3-e2bb-4d69-87e0-9eba5637bfb9.jpg"
 author: "Stellar Global Supplies"
 product: "MS NYLOCK Nuts"
@@ -12,26 +12,52 @@ tags:
   - "pune"
   - "b2b"
 seo:
-  title: "Buy MS NYLOCK Nuts in India — Specs, Grades & Pricing Guide"
-  description: "Explore MS NYLOCK nuts from Stellar Global Supplies. Get detailed specs, IS 1367 compliance, and industry-grade quality for your projects."
+  title: "MS Nylock Nuts Grade 982: Sizes & Uses"
+  description: "Grade 982 MS Nylock nuts, ISO 7042/DIN 985, M5–M10 sizes, PA 66 nylon insert and zinc-plated or self-colour finish. Confirm size and quote."
 ---
 
-## Understanding MS NYLOCK Nuts: A Game-Changer for Indian Industries
+# MS Nylock Nuts Grade 982: Sizes and Selection
 
-NYLOCK nuts have become indispensable in industrial applications across India. These nuts, also known as nylon insert lock nuts, are engineered for superior vibration resistance. They are made from mild steel (MS) and feature a nylon insert that provides an extra grip, making them ideal for applications where fastening integrity is critical. MS NYLOCK nuts are graded to IS 1367 standards, ensuring they meet stringent quality criteria. Available in sizes from M5 to M30, these nuts are a versatile solution for a range of industrial needs.
+MS Nylock nuts are lock nuts with a nylon insert. The insert creates prevailing resistance as the mating bolt engages, helping resist loosening. Confirm the nut type, thread, grade, insert material, temperature and joint requirements before specifying.
 
-## The Imperative of High-Quality MS NYLOCK Nuts: Problems Solved and Key Criteria
+## Catalogue specifications
 
-High-quality NYLOCK nuts solve common fastening problems such as loosening due to vibrations and dynamic loads. They are especially crucial in industries where machinery operates under harsh conditions. When selecting NYLOCK nuts, consider factors like material grade, compliance with IS 1367, and the specific application requirements. Grade 982 MS NYLOCK nuts offer robust performance and durability, making them a preferred choice for critical applications.
+The Stellar Global Supplies catalogue lists:
 
-## Real-World Applications: Where MS NYLOCK Nuts Shine
+- Standard: ISO 7042 / DIN 985, Grade 982.
+- Thread range: M5 to M10 listed; other sizes may be sourced on order.
+- Material: medium carbon steel, Grade 8.
+- Insert: PA 66 nylon; listed temperature range −30°C to +110°C.
+- Finish: zinc plated or self-colour.
 
-In the automotive assembly industry, NYLOCK nuts secure critical components, ensuring safety and reliability. Heavy machinery often employs these nuts in engine mounts and chassis connections to withstand vibrations. Construction equipment benefits from the use of NYLOCK nuts in hydraulic systems and structural assemblies. Agriculture equipment, such as tractors and harvesters, uses these nuts in various fastening applications to maintain operational integrity under demanding conditions.
+Listed thread sizes include M5×0.80, M6×1.00, M8×1.25, M10×1.00 and M10×1.50. Confirm the exact thread and finish required for the order.
 
-## Why Stellar Global Supplies is Your Go-To for MS NYLOCK Nuts
+## Why use a nylon-insert lock nut?
 
-Stellar Global Supplies offers ISI/BIS certified NYLOCK nuts, ensuring top-tier quality and compliance. With over 500 industrial products available, we provide a one-stop solution for all your fastening needs. Our competitive bulk pricing makes us an attractive option for large-scale projects. We offer pan-India delivery, ensuring timely receipt of your orders. Get a quote in just 2 hours by calling +91 9637655556. Visit us at Survey No-169, Talawade, Pune – 411062, or check out our [NYLOCK nuts](https://stellarglobalsupplies.com/promotional-products) for promotional pricing.
+The nylon insert adds friction at the thread engagement and can help reduce loosening under vibration. Performance depends on correct installation, joint design, temperature, load and condition of the mating threads. Do not treat the insert as a substitute for the specified fastening method.
 
-## Request Your MS NYLOCK Nuts Quote Today from Stellar Global Supplies
+## Selection checklist for an RFQ
 
-Ready to enhance your projects with high-quality MS NYLOCK nuts? Call us at +91 9637655556, email stellarglobalsupplies@gmail.com, or visit [stellarglobalsupplies.com](https://stellarglobalsupplies.com) to learn more. Secure your quote today and experience the Stellar Global Supplies difference.
+- Nut type and applicable standard.
+- Thread diameter and pitch.
+- Grade and material.
+- Nylon insert requirement and operating temperature.
+- Surface finish or coating.
+- Mating bolt grade, joint and load conditions.
+- Quantity and any inspection/documentation needs.
+
+## Frequently asked questions
+
+### Which sizes are listed for Grade 982 MS Nylock nuts?
+
+The catalogue lists M5, M6, M8 and M10 thread options, including the listed M10 pitches. Confirm the exact thread pitch for the requirement.
+
+### What temperature range is listed for the nylon insert?
+
+The catalogue lists PA 66 insert material and a range of −30°C to +110°C. Verify the actual service temperature and suitability for the application.
+
+## Request a quotation
+
+Review the [MS Nylock Nut product page](/ms-nylock-nut/), and compare the broader [Nylock Nuts](/nylock-nuts/) range or [Hex Bolts](/hex-bolts/). Share the standard, thread, grade, finish, quantity and application details.
+
+[Send a WhatsApp enquiry](https://wa.me/919637655556?text=Hello%20Stellar%20Global%20Supplies%2C%20please%20quote%20MS%20Nylock%20nuts.%20I%20will%20share%20standard%2C%20thread%2C%20grade%2C%20finish%20and%20quantity.) or [email Stellar Global Supplies](mailto:stellarglobalsupplies@gmail.com).

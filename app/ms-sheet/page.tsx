@@ -3,13 +3,13 @@ import ProductLandingPage, { buildMetadata, ProductPageData } from "@/components
 
 const product: ProductPageData = {
   slug: "ms-sheet",
-  name: "MS Sheet",
+  name: "MS Sheets",
   category: "Mild Steel",
   img: "/img/MS-Sheet.jpg",
-  tagline: "MS Sheet Supplier in Pune",
+  tagline: "MS Sheets Supplier in Pune",
   headline: "MS Sheets — Mild Steel Sheet Supplier in Pune",
-  desc: "Hot-rolled and cold-rolled mild steel sheets for industrial fabrication, automotive, and construction. Available in custom sizes with shearing service.",
-  longDesc: `Hot-rolled and cold-rolled mild steel sheets are the backbone of industrial fabrication. HR sheets are ideal for structural applications and heavy fabrication, while CR sheets offer a cleaner surface finish for automotive, appliance, and precision enclosure applications. We offer shearing and cut-to-size services from our Pune warehouse.`,
+  desc: "HR and CR mild steel sheets, 0.8–25 mm thick, in 1250 × 2500 mm or custom sizes. Share type, dimensions and quantity for a fabrication quote.",
+  longDesc: `Hot-rolled (HR) and cold-rolled (CR) mild steel sheets are used in fabrication, automotive parts, enclosures, tank fabrication and cladding. The catalogue lists IS 2062, 0.8 mm to 25 mm thickness, 1250 × 2500 mm or custom sizes, and mill-scale or pickled-and-oiled surfaces. Shearing and cut-to-size options are listed. Share your required type, dimensions, finish and quantity to confirm quotation details.`,
   specs: [
     [
         "Grade",
@@ -43,7 +43,7 @@ const product: ProductPageData = {
     "Automotive parts",
     "Building cladding"
 ],
-  keywords: "ms sheet supplier pune, mild steel sheet pune, hr sheet dealer india, cr sheet supplier pune, ms plate supplier",
+  keywords: "ms sheets supplier pune, mild steel sheets pune, hr ms sheets, cr ms sheets, ms sheet 0.8 mm to 25 mm, ms sheets cut to size, 1250 x 2500 ms sheets",
   relatedProducts: [
     {
         "name": "MS Chequered Plate",

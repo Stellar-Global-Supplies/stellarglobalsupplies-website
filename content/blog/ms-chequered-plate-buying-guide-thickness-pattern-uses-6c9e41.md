@@ -12,7 +12,7 @@ tags:
   - "industrial flooring"
   - "Pune"
 seo:
-  title: "MS Chequered Plate Guide: Thickness & Uses"
+  title: "MS Chequered Plate: Thickness & Uses"
   description: "Review MS tread plate patterns, thickness, sizes and applications. Use a buyer checklist and request a quotation for MS chequered plates in Pune."
 ---
 

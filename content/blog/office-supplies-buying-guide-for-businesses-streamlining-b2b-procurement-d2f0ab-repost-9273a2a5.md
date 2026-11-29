@@ -59,7 +59,7 @@ Incorporating sustainability into your procurement process can benefit both your
 
 ### Conclusion
 
-Efficient procurement of office supplies is essential for maintaining a productive and cost-effective workplace. By following this guide and partnering with reliable B2B suppliers like Stellar Global Supplies, businesses can streamline their procurement process, ensure quality, and achieve significant cost savings. Visit [Stellar Global Supplies](https://www.stellarglobalsupplies.com) to explore our comprehensive range of industrial supplies and enhance your procurement strategy today.
+Efficient procurement of office supplies is essential for maintaining a productive and cost-effective workplace. By following this guide and partnering with reliable B2B suppliers like Stellar Global Supplies, businesses can streamline their procurement process, ensure quality, and achieve significant cost savings. Visit [Stellar Global Supplies](/) to explore our comprehensive range of industrial supplies and enhance your procurement strategy today.
 
 ---
 For more tips on optimizing your supply chain and B2B procurement, stay tuned to our blog and follow us on social media.

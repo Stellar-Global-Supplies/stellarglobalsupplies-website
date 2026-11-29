@@ -7,13 +7,13 @@ This is the persistent sitewide backlog. Do not close items until the code chang
 ## Search Console baseline
 
 - Property: `sc-domain:stellarglobalsupplies.com`; Web search only. GA4 is not connected; exclude GA4 metrics.
-- Latest reliable 7-day window: 2026-11-19 through 2026-11-26. 13 clicks, 410 impressions, 3.17% CTR, average position 7.48.
-- Previous 7 days (2026-11-11–2026-11-18): 12 clicks, 321 impressions, 3.74% CTR, average position 6.96. Changes: clicks +8.3%, impressions +27.7%, CTR -0.57 percentage points, average position worsened by 0.52.
+- Latest reliable 7-day window: 2026-11-20 through 2026-11-26. 13 clicks, 372 impressions, 3.49% CTR, average position 7.54.
+- Previous 7 days (2026-11-13–2026-11-19): 11 clicks, 283 impressions, 3.89% CTR, average position 7.18. Changes: clicks +18.2%, impressions +31.4%, CTR -0.40 percentage points, average position worsened by 0.36.
 - Last 28 available days (2026-10-30–2026-11-26): 32 clicks, 1,085 impressions, 2.95% CTR, average position 7.71. Previous-period comparison is unavailable on the connected plan.
-- Query opportunities at 15 impressions and position 4–20: `ms sheets` (16 impressions, position 8.12; previous 2 impressions, position 11.50). Page opportunities returned 9 pages at the same 15-impression threshold.
+- Query opportunities at 15 impressions and position 4–20: none. The `ms sheets` query has 12 impressions and position 7.42; page opportunities returned 8 pages at the same 15-impression threshold.
 - Main sitemap: 43 submitted URLs, zero errors, last downloaded 2026-11-21. Static source and live SEO audit report 47 URLs; exact live XML fetch is still unavailable.
 - Search Console's domain property also includes `stellarforge.stellarglobalsupplies.com`, a separate subdomain. Exclude it from the main website reporting where possible.
-- Mobile latest 7 days: 2 clicks / 176 impressions (1.14% CTR); desktop: 11 clicks / 234 impressions (4.70% CTR). Review mobile snippet and usability, not just rankings.
+- Mobile latest 7 days: 2 clicks / 158 impressions (1.27% CTR); desktop: 11 clicks / 214 impressions (5.14% CTR). Review mobile snippet and usability, not just rankings.
 - GA4 conversion-quality reporting is unavailable/not connected.
 
 ## P0/P1 — Indexing, canonical and rich-result integrity
@@ -27,17 +27,16 @@ This is the persistent sitewide backlog. Do not close items until the code chang
 
 ## P1 — GSC page opportunities to refresh
 
-Latest reliable 7-day window (2026-11-19–2026-11-26), clicks / impressions / CTR / average position, compared with 2026-11-11–2026-11-18. Use these to prioritize title/snippet, helpful content and internal links; avoid creating duplicate pages.
+Latest reliable 7-day window (2026-11-20–2026-11-26), clicks / impressions / CTR / average position, compared with 2026-11-13–2026-11-19. Use these to prioritize title/snippet, helpful content and internal links; avoid creating duplicate pages.
 
-- [ ] Homepage: 6 / 85 / 7.06% / 5.71; previous 8 / 62 / 12.90% / 6.02. Visibility grew but clicks fell.
-- [ ] SS Sheets: 2 / 53 / 3.77% / 8.53; previous 1 / 33 / 3.03% / 7.70. Refresh product-intent snippet and internal context.
-- [ ] MS Galvanised Sheets: 0 / 41 / 0% / 4.32; previous 1 / 30 / 3.33% / 3.23. Snippet/CTR opportunity.
-- [ ] MS Sheet: 0 / 29 / 0% / 7.21; previous 0 / 17 / 0% / 9.12. The `ms sheets` query has 16 impressions at position 8.12; product metadata refresh is included in today's PR.
-- [ ] External Circlip: 1 / 29 / 3.45% / 19.21; previous 0 / 11 / 0% / 11.36. Ranking worsened; prioritize page/content review.
-- [ ] Allen Bolts: 0 / 23 / 0% / 7.13; previous 0 / 25 / 0% / 9.56. The Allen-vs-Hex guide is live; continue contextual optimization.
-- [ ] MS Nylock Nut: 1 / 19 / 5.26% / 4.42; previous 1 / 23 / 4.35% / 8.65.
-- [ ] SS Round Bars: 0 / 17 / 0% / 6.71; previous 0 / 10 / 0% / 6.60.
-- [ ] MS Flats: 0 / 16 / 0% / 5.19; previous 0 / 30 / 0% / 7.20. Visibility decreased despite a ranking improvement.
+- [ ] Homepage: 6 / 79 / 7.59% / 5.80; previous 8 / 63 / 12.70% / 6.27. Visibility grew but clicks fell.
+- [ ] SS Sheets: 2 / 47 / 4.26% / 8.81; previous 1 / 32 / 3.13% / 7.44. Refresh product-intent snippet and internal context.
+- [ ] MS Galvanised Sheets: 0 / 39 / 0% / 4.46; previous 1 / 29 / 3.45% / 3.21. Snippet/CTR opportunity.
+- [ ] External Circlip: 1 / 26 / 3.85% / 19.27; previous 0 / 14 / 0% / 12.93. Ranking worsened; prioritize page/content review.
+- [ ] MS Sheet: 0 / 25 / 0% / 6.72; previous 0 / 20 / 0% / 9.30. Query `ms sheets` has 12 impressions at position 7.42; metadata refresh is included in today's PR.
+- [ ] Allen Bolts: 0 / 21 / 0% / 7.52; previous 0 / 19 / 0% / 8.95. The Allen-vs-Hex guide is live; continue contextual optimization.
+- [ ] SS Round Bars: 0 / 16 / 0% / 7.06; previous 0 / 10 / 0% / 5.80.
+- [ ] MS Flats: 0 / 15 / 0% / 5.13; previous 0 / 10 / 0% / 10.10. Visibility grew and ranking improved.
 
 ## P2 — Crawl, UX, speed and content quality
 
@@ -88,7 +87,7 @@ Latest reliable 7-day window (2026-11-19–2026-11-26), clicks / impressions / C
 
 ## Daily run — 2026-11-29
 
-- Search Console: 7 days (2026-11-19–2026-11-26) 13 clicks / 410 impressions / 3.17% CTR / 7.48 average position, vs 12 / 321 / 3.74% / 6.96. 28 days (2026-10-30–2026-11-26) 32 / 1,085 / 2.95% / 7.71. Only query opportunity at the 15-impression threshold: `ms sheets`, 16 impressions, position 8.12.
+- Search Console: exact 7 days (2026-11-20–2026-11-26) 13 clicks / 372 impressions / 3.49% CTR / 7.54 average position, vs 11 / 283 / 3.89% / 7.18. 28 days (2026-10-30–2026-11-26) 32 / 1,085 / 2.95% / 7.71. No query opportunity at the 15-impression threshold; `ms sheets` has 12 impressions at position 7.42.
 - Site audit: 25/47 URLs sampled; 24 www canonical mismatches (host redirect blocker), 24 image-dimension heuristics, no missing alt text. Two old-blog internal links to `/products/ms-angles` and `/products/ms-round-pipes` were confirmed 404. Cloudflare email-protection URL is a scanner false positive.
 - PR #23: merged and production article verified, but GSC inspection for its URL remains “unknown to Google.” Preview succeeded on exact head SHA and was independently checked. CodeQL passed; other CI statuses were not returned. CodeRabbit found minor backlog accuracy issues, corrected in this run.
 - Today’s feature batch: improve MS Sheets product metadata against catalogue specs; rewrite two old MS Angles/MS Round Pipes posts to remove unsupported claims and fictitious examples, shorten titles/descriptions, and repair the two broken internal links; update this backlog with fresh GSC/audit evidence.

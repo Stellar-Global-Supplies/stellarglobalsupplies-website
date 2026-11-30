@@ -15,10 +15,9 @@ seo:
   title: "Nordlock Washers: Wedge-Lock Selection"
   description: "Catalogue-listed M6–M24 wedge-lock washer pairs in hardened carbon steel with Delta Coat or zinc-flake surface. Confirm bolt grade and joint requirements."
 ---
-
 # Nordlock Washers: Sizes, Finish and Selection
 
-Wedge-lock washer pairs use cam and serration geometry to help resist bolt loosening. Selection should follow the joint design, bolt grade, required preload, washer size, surface and installation instructions.
+Wedge-lock washer pairs use cam geometry and outward serrations to help resist loosening rotation. Selection should follow the joint design, bolt grade, required preload, washer size, surface and installation instructions.
 
 ## Catalogue specifications
 
@@ -34,7 +33,7 @@ The listed sizes and finishes are catalogue options; confirm the exact requireme
 
 ## How wedge-lock washers work
 
-The pair has radial serrations on the inner faces and cam ramps on the outer faces. When the joint is tightened, the serrations engage the mating surfaces. The cam geometry is designed so that loosening rotation increases the separation across the pair, helping resist self-loosening. Correct bolt grade, preload, mating surfaces and installation remain important to joint performance.
+Each washer has cams on one face and serrations on the other. In an installed pair, the cams face each other and the serrations face outward to engage the bolt or nut bearing face and the joint surface. The cam geometry creates a wedge effect during loosening rotation. Correct installation, preload, compatible fasteners and joint design remain important to performance.
 
 ## Common applications
 
@@ -53,7 +52,11 @@ The catalogue lists mining and earthmoving equipment, construction machinery, wi
 
 ### How are wedge-lock washers different from spring washers?
 
-Spring washers rely on spring action. Wedge-lock washer pairs use serrations and cam geometry to resist loosening rotation. Choose the type specified for the joint and confirm installation requirements.
+Spring washers rely on spring action. Wedge-lock washer pairs use outward serrations and cams facing each other to resist loosening rotation. Choose the type specified for the joint and confirm installation requirements.
+
+### How should the pair be oriented?
+
+Place the pair with cam faces against each other and serrations facing outward toward the bolt or nut bearing face and joint surface. Follow the instructions for the selected washer.
 
 ### Which sizes and surfaces are listed?
 
@@ -63,4 +66,4 @@ The catalogue lists M6 to M24 pairs in hardened carbon steel with Delta Coat or 
 
 Review the [Nordlock Washers product page](/nordlock-washers/). Related options include [Hex Bolts](/hex-bolts/) and [Nylock Nuts](/nylock-nuts/). Share the size, bolt grade, surface, quantity and application.
 
-[Send a WhatsApp enquiry](https://wa.me/919637655556?text=Hello%20Stellar%20Global%20Supplies%2C%20please%20quote%20wedge-lock%20Nordlock%20washers.%20I%20will%20share%20size%2C%20bolt%20grade%2C%20finish%20and%20quantity.) or [email Stellar Global Supplies](mailto:stellarglobalsupplies@gmail.com).
+[Send a WhatsApp enquiry](https://wa.me/919637655556?text=Hello%20Stellar%20Global%20Supplies%2C%20please%20quote%20wedge-lock%20washers.%20I%20will%20share%20size%2C%20bolt%20grade%2C%20finish%20and%20quantity.) or [email Stellar Global Supplies](mailto:stellarglobalsupplies@gmail.com).

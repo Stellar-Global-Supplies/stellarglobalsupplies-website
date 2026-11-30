@@ -13,8 +13,8 @@ const PROMOTIONAL_PRODUCTS = [
     name: "MS Nylock Nut",
     img: "/img/01_nyloc_nut.png",
     tagline: "Nylon-insert locking feature",
-    sizes: ["M5×0.80", "M6×1.00", "M8×1.25", "M10×1.50"],
-    grade: "Grade 982",
+    sizes: ["M5×0.80", "M6×1.00", "M8×1.25", "M10×1.00", "M10×1.50"],
+    grade: "DIN 985",
     highlight: "Nylon insert locking",
   },
   {
@@ -80,7 +80,6 @@ export default function PromotionalProducts() {
       style={{ background: "linear-gradient(160deg, #f0fdf9 0%, #f8fafc 60%, #fff7f3 100%)" }}
       aria-labelledby="promo-heading"
     >
-      {/* Subtle background accents */}
       <div
         aria-hidden="true"
         className="absolute top-0 right-0 w-80 h-80 rounded-full blur-3xl opacity-25 pointer-events-none"
@@ -93,8 +92,6 @@ export default function PromotionalProducts() {
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-
-        {/* Header */}
         <div className="text-center mb-12">
           <span
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold mb-4"
@@ -129,7 +126,6 @@ export default function PromotionalProducts() {
           </p>
         </div>
 
-        {/* 4-column product grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {PROMOTIONAL_PRODUCTS.map((product, i) => (
             <article
@@ -139,7 +135,6 @@ export default function PromotionalProducts() {
               }`}
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              {/* Grade badge ribbon */}
               <div
                 className="text-center py-1.5 text-xs font-bold text-white tracking-wide"
                 style={{ background: "var(--primary)" }}
@@ -147,9 +142,7 @@ export default function PromotionalProducts() {
                 {product.grade}
               </div>
 
-              {/* Image area */}
-              <div className="relative bg-gray-50 flex items-center justify-center"
-                style={{ height: "180px" }}>
+              <div className="relative bg-gray-50 flex items-center justify-center" style={{ height: "180px" }}>
                 <Image
                   src={product.img}
                   alt={`${product.name} – industrial fastener`}
@@ -160,25 +153,19 @@ export default function PromotionalProducts() {
                 />
               </div>
 
-              {/* Content */}
               <div className="p-5 flex flex-col flex-1">
-                <h3
-                  className="text-base font-bold mb-1 leading-tight"
-                  style={{ color: "var(--dark)" }}
-                >
+                <h3 className="text-base font-bold mb-1 leading-tight" style={{ color: "var(--dark)" }}>
                   {product.name}
                 </h3>
                 <p className="text-xs font-semibold mb-3" style={{ color: "var(--primary)" }}>
                   {product.tagline}
                 </p>
 
-                {/* Highlight feature */}
                 <div className="flex items-center gap-1.5 mb-3">
                   <CheckCircle2 size={13} style={{ color: "var(--primary)" }} aria-hidden="true" />
                   <span className="text-xs text-gray-600">{product.highlight}</span>
                 </div>
 
-                {/* Sizes */}
                 <div className="mb-4">
                   <p className="text-[10px] font-semibold text-gray-400 uppercase tracking-widest mb-1.5">
                     Sizes
@@ -196,7 +183,6 @@ export default function PromotionalProducts() {
                   </div>
                 </div>
 
-                {/* CTA */}
                 <Link
                   href={`/${product.slug}/`}
                   className="mt-auto w-full py-2.5 rounded-xl text-xs font-bold text-white transition-all duration-200 hover:opacity-90 hover:-translate-y-0.5 text-center block"
@@ -211,7 +197,6 @@ export default function PromotionalProducts() {
           ))}
         </div>
 
-        {/* View all CTA */}
         <div className="text-center mt-10">
           <Link
             href="/promotional-products/"

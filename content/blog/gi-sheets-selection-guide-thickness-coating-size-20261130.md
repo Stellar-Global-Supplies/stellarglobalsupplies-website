@@ -12,7 +12,7 @@ tags:
   - "industrial procurement"
   - "pune"
 seo:
-  title: "GI Sheets: Thickness, Coating & Size Guide"
+  title: "GI Sheets: Thickness & Coating Guide"
   description: "GI sheets listed in 0.25–3.2 mm, Z120/Z180/Z275 coating options, HDG/electro-galvanised types and 1220×2440 mm or custom size. Buyer checklist."
 ---
 # GI Sheets: Thickness, Coating and Size Checklist

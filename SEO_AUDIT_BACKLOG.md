@@ -1,94 +1,95 @@
 # Sitewide SEO Backlog — Stellar Global Supplies
 
-Last reviewed: 2026-11-29
+Last reviewed: 2026-11-30
 
-This is the persistent sitewide backlog. Do not close items until the code change is merged and the live site is checked. Work on feature branches; never push directly to main. Blog cadence is Monday, Thursday and Saturday; on other days optimize existing pages and technical SEO.
+This is the persistent sitewide backlog. Keep unresolved items until the code is merged and live verification is complete. Work only on feature branches; never push directly to main. Blog cadence: Monday, Thursday and Saturday. Other days prioritize technical SEO and existing content.
 
 ## Search Console baseline
 
 - Property: `sc-domain:stellarglobalsupplies.com`; Web search only. GA4 is not connected; exclude GA4 metrics.
-- Latest reliable 7-day window: 2026-11-20 through 2026-11-26. 13 clicks, 372 impressions, 3.49% CTR, average position 7.54.
-- Previous 7 days (2026-11-13–2026-11-19): 11 clicks, 283 impressions, 3.89% CTR, average position 7.18. Changes: clicks +18.2%, impressions +31.4%, CTR -0.40 percentage points, average position worsened by 0.36.
-- Last 28 available days (2026-10-30–2026-11-26): 32 clicks, 1,085 impressions, 2.95% CTR, average position 7.71. Previous-period comparison is unavailable on the connected plan.
-- Query opportunities at 15 impressions and position 4–20: none. The `ms sheets` query has 12 impressions and position 7.42; page opportunities returned 8 pages at the same 15-impression threshold.
-- Main sitemap: 43 submitted URLs, zero errors, last downloaded 2026-11-21. Static source and live SEO audit report 47 URLs; exact live XML fetch is still unavailable.
-- Search Console's domain property also includes `stellarforge.stellarglobalsupplies.com`, a separate subdomain. Exclude it from the main website reporting where possible.
-- Mobile latest 7 days: 2 clicks / 158 impressions (1.27% CTR); desktop: 11 clicks / 214 impressions (5.14% CTR). Review mobile snippet and usability, not just rankings.
-- GA4 conversion-quality reporting is unavailable/not connected.
+- Current comparison window returned by SyncMetrics: 2026-11-20 through 2026-11-27 — 13 clicks, 429 impressions, 3.03% CTR, average position 7.92.
+- Previous returned window: 2026-11-12 through 2026-11-19 — 11 clicks, 333 impressions, 3.30% CTR, average position 7.04. Changes: clicks +18.2%, impressions +28.8%, CTR -0.27 percentage points, average position worsened by 0.88.
+- 28-day window: 2026-10-31 through 2026-11-27 — 32 clicks, 1,116 impressions, 2.87% CTR, average position 7.75. The connected plan does not provide longer comparison history.
+- Query opportunities at an 8-impression threshold: `galvanised sheet` — 12 impressions, position 10.5; `ms sheets` — 12 impressions, position 7.42.
+- Page opportunities returned 14 pages. Highest priority: MS Galvanised Sheets (0/46/0%/5.72; previous 1/30/3.33%/3.27), SS Sheets (2/55/3.64%/8.35), External Circlip (1/29/3.45%/17.41; previous position 12.93), MS Sheet (0/26/0%/8.69), Allen Bolts (0/24/0%/7.29), MS Nylock Nut (1/23/4.35%/4.04), Internal Circlips (0/15/0%/13.07), MS Flats (0/15/0%/5.13), Nordlock Washers (1/13/7.69%/12.08), T-Nuts (0/11/0%/4.82), MS Channels (0/10/0%/7.70), MS Round Pipes (0/10/0%/6.10). Homepage also has 6 clicks / 90 impressions / 6.67% CTR / position 6.44 in this window.
+- Device split in the current returned comparison: mobile 2 clicks / 183 impressions / 1.09% CTR / position 8.46; desktop 11 / 246 / 4.47% / 7.51. Mobile CTR remains a priority.
+- 28-day top pages: homepage 16/231/6.93%/6.76; SS Sheets 3/123/2.44%/8.23; MS Chequered Plate 2/93/2.15%/3.24; Nordlock Washers 2/36/5.56%/7.86; Nylock Nuts 2/33/6.06%/4.30; MS Nylock Nut (www URL) 2/65/3.08%/7.29; Allen Bolts 1/81/1.23%/7.94; External Circlip 1/53/1.89%/13.64; MS Galvanised Sheets 1/100/1.00%/4.52.
+- Main sitemap: 43 URLs submitted, zero errors, last downloaded 2026-11-21. Static source/live audit reported 47 URLs before today's new GI guide; PR #25 adds the 48th source URL. Exact live sitemap XML remains unavailable through the audit tool.
+- Search Console domain property also includes the separate `stellarforge.stellarglobalsupplies.com` subdomain sitemap (7 submitted, pending, 1 error). Exclude its pages from main website reporting.
+- GA4/conversion-quality reporting is unavailable/not connected.
 
 ## P0/P1 — Indexing, canonical and rich-result integrity
 
-- [x] PR #21 schema/crawl/internal-link fixes merged; PR #22 backlog update merged. Production was rechecked on 2026-11-28: the non-www homepage, SS Sheets, promotional products and blog index serve the updated title, canonical and structured data. Homepage is indexed and Google crawled it on 2026-11-27.
-- [x] **P1 — Product rich-result markup correction:** Product templates now use WebPage/about Thing + BreadcrumbList; homepage/promotional lists use ItemList without Product nodes. Production audits confirm this is live. Google URL Inspection for SS Sheets is stale (last crawl 2026-11-15) and still reports Product snippets/Merchant listings FAIL from the previous markup; request/recheck after Google recrawls.
-- [ ] **P1 — Sitemap 404 source cleanup:** stale MS Flats blog URL is removed from the static source; source and live audit now report 47 URLs. Direct fetch of live sitemap XML remains unavailable, so exact live URL-removal verification is still pending.
-- [ ] **P1 — Blog discovery/indexing:** `/blog/` is live, indexable, self-canonical, in the 47-URL source sitemap and internally linked; previous URL Inspection reported “URL is unknown to Google.” The new Allen-vs-Hex article is also live/indexable but URL Inspection still reports “unknown to Google.” Request indexing for both manually in Search Console; connected tools cannot submit the requests.
-- [ ] **P1 — Host normalization:** 24 sampled www URLs canonicalize to non-www but the www host still responds without a redirect (the repository `public/_redirects` contains no host rule). This also explains the 24 “not in sitemap” audit findings: the sitemap uses non-www canonical URLs. Configure/verify a Cloudflare host redirect to non-www. Blocked here because Cloudflare account/rules access is unavailable; do not edit deployment/workflow settings.
-- [ ] **P1 — Sitemap/Search Console consistency:** source and live audit each show 47 URLs, while Search Console lists 43 and last downloaded 2026-11-21. Submit/refresh the sitemap in Search Console manually if necessary, then verify download count and errors after Google fetches it.
+- [x] PR #21 product rich-result markup correction merged. Product templates use WebPage/about Thing and BreadcrumbList; homepage/promotional lists use ItemList without unsupported Product nodes.
+- [x] PR #23 Allen-vs-Hex buyer guide merged. Preview and production route previously verified; its GSC URL inspection remains unknown to Google.
+- [x] PR #24 MS Sheets metadata and six older blog rewrites merged on 2026-11-29. Production audit confirms the MS Sheet title/description update is live (title 52 characters, description 141, 405 words, canonical/indexable, HTTP 200). URL Inspection shows indexed, last crawl 2026-11-23; rich-result failure remains a stale verdict from older Product markup.
+- [ ] **P1 — Blog discovery/indexing:** `/blog/` and Allen-vs-Hex article are still “URL is unknown to Google.” Manual indexing request in Search Console is required; connected tools cannot submit it.
+- [ ] **P1 — MS Nylock Nut discovery:** URL Inspection for `/ms-nylock-nut/` currently says unknown to Google. Request indexing manually after PR #25 deploys and content is verified.
+- [ ] **P1 — Host normalization:** www URLs canonicalize to non-www but www still responds without redirect. Audit sample reports 24 canonical-host mismatches and 24 sitemap-host mismatches. Configure/verify Cloudflare www-to-non-www redirect. Blocked here because Cloudflare account/rules access is unavailable; do not change deployment/workflow settings.
+- [ ] **P1 — Sitemap/Search Console consistency:** main sitemap has 43 submitted URLs vs 47 source/live-audit URLs before today's article; PR #25 source count is 48. Refresh/submit the sitemap manually in Search Console, then verify downloaded count/errors.
+- [ ] **P1 — Rich-result recrawl:** URL Inspection for MS Sheet last crawled 2026-11-23 and still shows Product snippets/Merchant listings/Breadcrumbs failure. External Circlip last crawled 2026-11-21 with stale failure. Request recrawl and recheck after the schema fix from PR #21 has been processed.
+- [ ] **P1 — Cloudflare email-protection scanner URL:** `/cdn-cgi/l/email/protection` returns 404 when crawled, linked from three pages. Treat as scanner false positive; preserve the approved email CTA and verify browser behavior.
 
-## P1 — GSC page opportunities to refresh
+## P1 — GSC page opportunities
 
-Latest reliable 7-day window (2026-11-20–2026-11-26), clicks / impressions / CTR / average position, compared with 2026-11-13–2026-11-19. Use these to prioritize title/snippet, helpful content and internal links; avoid creating duplicate pages.
+Use these opportunities for title/snippet, helpful content, internal-link and mobile review. Avoid near-duplicate pages. Exact period and previous period are recorded above.
 
-- [ ] Homepage: 6 / 79 / 7.59% / 5.80; previous 8 / 63 / 12.70% / 6.27. Visibility grew but clicks fell.
-- [ ] SS Sheets: 2 / 47 / 4.26% / 8.81; previous 1 / 32 / 3.13% / 7.44. Refresh product-intent snippet and internal context.
-- [ ] MS Galvanised Sheets: 0 / 39 / 0% / 4.46; previous 1 / 29 / 3.45% / 3.21. Snippet/CTR opportunity.
-- [ ] External Circlip: 1 / 26 / 3.85% / 19.27; previous 0 / 14 / 0% / 12.93. Ranking worsened; prioritize page/content review.
-- [ ] MS Sheet: 0 / 25 / 0% / 6.72; previous 0 / 20 / 0% / 9.30. Query `ms sheets` has 12 impressions at position 7.42; metadata refresh is included in today's PR.
-- [ ] Allen Bolts: 0 / 21 / 0% / 7.52; previous 0 / 19 / 0% / 8.95. The Allen-vs-Hex guide is live; continue contextual optimization.
-- [ ] SS Round Bars: 0 / 16 / 0% / 7.06; previous 0 / 10 / 0% / 5.80.
-- [ ] MS Flats: 0 / 15 / 0% / 5.13; previous 0 / 10 / 0% / 10.10. Visibility grew and ranking improved.
+- [ ] Homepage: 6 / 90 / 6.67% / 6.44 in the current returned window; previous 8 / 67 / 11.94% / 5.96. Visibility increased but clicks fell.
+- [ ] SS Sheets: 2 / 55 / 3.64% / 8.35; previous 1 / 34 / 2.94% / 7.26. Continue buyer-intent snippet and internal context.
+- [ ] MS Galvanised Sheets: 0 / 46 / 0% / 5.72; previous 1 / 30 / 3.33% / 3.27. PR #25 refreshes the snippet/spec content and adds GI buyer guide.
+- [ ] External Circlip: 1 / 29 / 3.45% / 17.41; previous 0 / 14 / 0% / 12.93. Ranking fell; review page depth and contextual links.
+- [ ] MS Sheet: 0 / 26 / 0% / 8.69; previous 0 / 20 / 0% / 9.30. Metadata refresh from PR #24 is live; continue CTR review.
+- [ ] Allen Bolts: 0 / 24 / 0% / 7.29; previous 0 / 26 / 0% / 9.04. Allen-vs-Hex guide is live; strengthen contextual link/CTA.
+- [ ] MS Nylock Nut (www URL): 1 / 23 / 4.35% / 4.04; previous 1 / 23 / 4.35% / 9.57. www duplicate-host signals remain.
+- [ ] SS Round Bars: 0 / 16 / 0% / 7.06; previous 0 / 11 / 0% / 6.09.
+- [ ] Internal Circlips: 0 / 15 / 0% / 13.07; previous 0 / 10 / 0% / 4.30.
+- [ ] MS Flats: 0 / 15 / 0% / 5.13; previous 0 / 31 / 0% / 7.16.
+- [ ] Nordlock Washers: 1 / 13 / 7.69% / 12.08; previous 0 / 13 / 0% / 4.77.
+- [ ] T-Nuts: 0 / 11 / 0% / 4.82; previous 0 / 8 / 0% / 6.00.
+- [ ] MS Channels: 0 / 10 / 0% / 7.70; previous 0 / 2 / 0% / 1.50.
+- [ ] MS Round Pipes: 0 / 10 / 0% / 6.10; previous 0 / 7 / 0% / 10.29. PR #25 corrects nominal-size labeling on page and article.
 
 ## P2 — Crawl, UX, speed and content quality
 
-- [ ] Continue sitewide crawl: 25 of 47 sitemap URLs read in the current audit sample. All 25 sample pages except the Cloudflare email-protection scanner URL returned 200; all sampled images had alt text. The audit reports 70 of 80 internal links checked. Continue across the remaining sitemap URLs, including titles, descriptions, headings, canonicals, sitemap membership and link status.
-- [ ] Image dimensions: scanner flagged 24 sampled images for explicit width/height. Shared components use Next Image `fill` in fixed-height/aspect-ratio containers (hero, product cards, blog cards), which reserve layout space. Treat as heuristic/false-positive until CLS data or a layout shift is observed; do not blindly add width/height or break responsive image layouts. Core Web Vitals were not measured.
-- [ ] Broken-link scanner's `/cdn-cgi/l/email/protection` 404 is Cloudflare email-obfuscation false positive linked from 3 pages; keep approved email CTA and verify browser behavior. Two real 404 internal product links in older MS Angles and MS Round Pipes posts (`/products/ms-angles`, `/products/ms-round-pipes`) are corrected to canonical catalogue routes in today's feature branch.
-- [ ] Verify host-managed robots/crawler rules. Repository `public/robots.txt` is generic Allow; earlier live checks reported host rules blocking some AI crawlers while allowing OAI-SearchBot/PerplexityBot. Cloudflare rules are not accessible here; don't change permissions without authorization.
-- [ ] Continue review of older blog posts for accurate catalogue facts, useful internal links, direct trailing-slash URLs and no external citations. Today's branch rewrites six older product blogs (MS Angles, MS Round Pipes, Internal Circlips DIN 472, MS Nylock Nuts, Nordlock Washers and External Circlips DIN 471) to remove unsupported certification, 500+ catalogue, 2-hour quote, pricing/delivery claims and fabricated examples; align specifications to catalogue pages; shorten titles; and replace promotional-products links with the matching canonical product routes. It also shortens SEO titles for Allen-vs-Hex, MS Chequered Plate and Office Supplies posts, which previously triggered title-length heuristics.
-- [ ] Recheck navigation and related-product links across the catalogue; the shared product template already renders related-product cards, so avoid duplicating that section.
-- [ ] Keep old/duplicate blog drafts closed until rewritten into genuinely distinct buyer-intent topics with complete frontmatter and verified catalogue facts. No duplicate NYLOCK or MS Angles buyer guide.
-- [x] Saturday cadence: create product-led buyer guide draft for Allen Bolts vs Hex Bolts using catalogue standards, size ranges, listed grades/materials and finishes. Internal product links only; no external references. Included in the PR/sitemap for preview review.
+- [ ] Continue whole-site audit: 25 of 47 sitemap URLs sampled (24 actual site pages plus the Cloudflare scanner target). All 24 actual site pages returned HTTP 200; scanner target returned 404. All sampled images have alt text. The audit reports 70 of 80 internal links checked. Audit remaining routes beyond this sample.
+- [ ] Canonical/sitemap host: 24 www pages canonicalize to non-www and are absent from non-www sitemap URLs when the scanner follows www. Host redirect remains Cloudflare-blocked.
+- [ ] Image dimensions: 24 image-dimension findings in sample. Shared Next Image fill/container patterns likely reserve layout space; treat as heuristic until CLS or layout-shift evidence is available. Do not add dimensions blindly or break responsive layout. Core Web Vitals are not measured by this audit.
+- [ ] **Technical content review:** PR #24 CodeRabbit review identified six actionable issues; PR #25 follow-up corrects pipe-size labeling, Nylock standard references, circlip installation directions, wedge-lock washer orientation, and separates page status from link-check false positives in the backlog. Verify production after merge.
+- [ ] Review older catalogue pages/blogs for accurate standards, size labels, unsupported stock/delivery/pricing/certification claims, internal links, frontmatter and route mapping. Use catalogue facts and label them as listed; verify ambiguous nut form/property class against drawing.
+- [ ] Verify host-managed robots/crawler rules. Repository robots file is generic; earlier live checks indicated host rules can differ for some AI crawlers. Cloudflare rules unavailable; do not change.
+- [ ] Continue mobile snippet and usability review. Mobile CTR is materially below desktop; Core Web Vitals and GA4 conversion metrics are not available.
+- [ ] Keep internal product links direct, same-domain and trailing-slash normalized. Never add external citations/reference/further-reading or external CTA links to blog/site content.
+- [x] Monday cadence — PR #25 adds GI Sheets thickness/coating/size buyer checklist using catalogue facts and GSC “galvanised sheet” opportunity; internal product links and approved WhatsApp/email CTAs only.
 
 ## P3 — Structured data and AI-search readiness
 
-- [x] Production audits confirm Organization/WebSite schema on homepage and shared site metadata; homepage/promotional products use ItemList, product page uses WebPage/BreadcrumbList, and blog index uses Blog. These types reflect the current production implementation.
-- [ ] Continue validating breadcrumbs against canonical same-domain URLs and direct trailing-slash paths as remaining pages are sampled.
-- [ ] Visible FAQs remain useful; FAQPage markup is not eligible for the retired Google FAQ rich-result feature. Do not add markup solely to chase a retired result.
-- [ ] Add genuine reviews only with permission/evidence; never fabricate ratings.
+- [x] Production audits confirm Organization/WebSite schema, WebPage/BreadcrumbList on product pages, ItemList on homepage/promotional listing, and Blog schema on blog index.
+- [ ] Continue verifying BreadcrumbList URLs are canonical, same-domain and trailing-slash normalized.
+- [ ] FAQ content may be useful to readers; do not add FAQPage markup solely for the retired Google FAQ rich-result feature.
+- [ ] Add genuine reviews only with evidence/permission; never fabricate ratings.
 - [ ] Add original business metrics only after owner supplies verifiable figures.
-- [ ] Do not publish pricing/stock/delivery promises or external comparison/citation links. Use quotation CTAs until verified data exists.
+- [ ] Do not publish unsupported stock, price, delivery, certification or performance claims.
 
-## Completed work through PR #21 and #22
+## PR and deployment status
 
-- PR #21 sitewide schema/crawl/content fixes and PR #22 backlog status update were merged. PR #22 is closed/merged, not an open PR.
-- Production verification (2026-11-28): homepage title `Industrial Steel & Fasteners Supplier in Pune`, 160-character description, canonical, indexability, 916 words and Organization/WebSite/ItemList schema. SS Sheets title/description/canonical, 360 words and WebPage/BreadcrumbList. Promotional products title/description/canonical, 607 words and ItemList. Blog index title/description/canonical, 468 words and Blog schema. All sampled routes 200; no high/medium audit findings on these four pages.
-- PR #21 merged on 2026-11-27: Product rich-result schema corrected, promo links added, stale blog URL removed from source, external references removed from MS-vs-SS article, title metadata shortened, unused preconnects removed and unsupported homepage claims replaced.
-- Saturday 2026-11-28: Allen Bolts vs Hex Bolts buyer-intent article was merged through PR #23 and is live. Preview and live routes were verified.
+- PR #21 merged 2026-11-27; merge commit `2fdb5964b33afedc65bdb929ab25b673235acfb2`. Cloudflare Preview for exact commit, CodeQL and Analyze passed; production verified separately.
+- PR #22 backlog-only update merged 2026-11-27.
+- PR #23 merged 2026-11-28; merge commit `f1c649b88d994bdfbed04032d9eea2f78a1802a7`. Cloudflare Preview for exact head `8afd968b50f51c16cab42584b6231bdaad1c3099` and production route were verified; GitHub combined statuses were empty, so full CI evidence was not returned.
+- PR #24 merged 2026-11-29; merge commit `19fb9a646efa84866676660b088d4a7e1f10f068`. Production MS Sheet metadata verified. GitHub status connector returned empty for exact head `7e1c7ff5f877bb6ea39babe2e0bd34c1897fa50a` and merge commit; Cloudflare/check evidence was unavailable in the connector during this run. Six actionable review comments are corrected in PR #25.
+- PR #25 created 2026-11-30: technical content corrections, Galvanised Sheets product snippet, GI buyer guide and sitemap. Open; exact current head/checks/Preview must be reverified after the backlog update. Do not merge without exact-head Cloudflare Preview success and verification, all available required checks, link-policy QA and no unresolved high-risk issues. Squash merge when supported; verify production separately.
+- Local build/lint/test are not run because dependency/network installation is unavailable. Do not manually deploy or change workflow settings.
 
-## Merge and preview QA
+## Today's run — 2026-11-30
 
-- PR #21 merged by squash; exact merge commit `2fdb5964b33afedc65bdb929ab25b673235acfb2`. Cloudflare Preview for that exact commit, CodeQL and Analyze passed. Production was verified separately on 2026-11-28.
-- PR #22 backlog-only update merged on 2026-11-27.
-- PR #23 was already merged on 2026-11-28 at 04:30 UTC (merge commit `f1c649b88d994bdfbed04032d9eea2f78a1802a7`). Cloudflare Pages Preview comment confirms successful deployment for exact head SHA `8afd968b50f51c16cab42584b6231bdaad1c3099`; preview article was independently audited (200, expected noindex/canonical-to-production). Production article route was also audited (200, indexable, canonical correct).
-- PR #23 check evidence was incomplete: CodeQL dynamic workflow passed; Cloudflare Preview deployment succeeded and was verified; GitHub combined statuses were empty and no other CI/build/lint/test statuses were returned. CodeRabbit posted three minor backlog accuracy comments. PR was already merged before this run, so the merge gate cannot be retroactively asserted as fully satisfied. Corrective documentation is in today's follow-up branch.
-- Local build/lint/test remain not run because dependency/network installation is unavailable. No deployment/workflow settings were changed.
-- PR #21: https://github.com/Stellar-Global-Supplies/stellarglobalsupplies-website/pull/21
-- PR #22: https://github.com/Stellar-Global-Supplies/stellarglobalsupplies-website/pull/22
-- PR #23: https://github.com/Stellar-Global-Supplies/stellarglobalsupplies-website/pull/23
-- Remaining blockers: Cloudflare host redirect access; manual Search Console blog-index indexing and sitemap refresh; Google recrawl for stale rich-result verdict; exact live sitemap XML fetch; audit beyond the 25-page sample.
+- GSC refreshed: comparison window 2026-11-20–27: 13 clicks / 429 impressions / 3.03% CTR / 7.92 average position, vs 11 / 333 / 3.30% / 7.04. 28 days: 32 / 1,116 / 2.87% / 7.75.
+- Site audit: 25/47 URLs sampled, robots and sitemap found, 24 actual pages 200, scanner endpoint 404 false positive, 24 canonical-host mismatches, 24 sitemap-host mismatches, 24 image-dimension heuristics, no missing alt text.
+- Production PR #24 verification: MS Sheet metadata live; URL indexed, last crawl 2026-11-23, rich-result failure stale. Nylock, Nordlock, circlip and round-pipe live pages still show old claims/content until PR #25 deploys.
+- PR #25 corrections: MS Round Pipes nominal size vs OD; DIN985 nylon-insert nut standard and removal of ISO7042/Grade982 mislabel; internal circlip compression and external circlip expansion; Nordlock washer face orientation; Galvanised Sheets product snippet/content; GI sheets buyer guide and sitemap. No external links in content.
+- Remaining blockers: Cloudflare www-to-non-www redirect, manual Search Console sitemap/indexing actions, Google recrawl for schema, exact live sitemap XML fetch, full crawl beyond sample, build/lint/test unavailable.
 
-## Link, format and deployment policy
+## Link, format and merge policy
 
 - Blogs, reports, PR descriptions and website content use headings, paragraphs and bullets only; no Markdown tables.
-- No outbound links in blog/site content, including external citations, sources, further reading or external CTAs.
-- Internal Stellar Global Supplies URLs and approved verified email/phone/WhatsApp contact destinations only.
-- Commit only on feature branches. PRs should be ready for review when checks are ready.
-- Merge only after the exact PR commit's Cloudflare Pages Preview is completed successfully and verified, all required checks pass, conflicts/high-risk issues are clear, link policy is verified, and the previewed SHA matches the PR head. Squash merge when supported. Verify production separately; never claim production is deployed without evidence.
-
-## Daily run — 2026-11-29
-
-- Search Console: exact 7 days (2026-11-20–2026-11-26) 13 clicks / 372 impressions / 3.49% CTR / 7.54 average position, vs 11 / 283 / 3.89% / 7.18. 28 days (2026-10-30–2026-11-26) 32 / 1,085 / 2.95% / 7.71. No query opportunity at the 15-impression threshold; `ms sheets` has 12 impressions at position 7.42.
-- Site audit: 25/47 URLs sampled; 24 www canonical mismatches (host redirect blocker), 24 image-dimension heuristics, no missing alt text. Two old-blog internal links to `/products/ms-angles` and `/products/ms-round-pipes` were confirmed 404. Cloudflare email-protection URL is a scanner false positive.
-- PR #23: merged and production article verified, but GSC inspection for its URL remains “unknown to Google.” Preview succeeded on exact head SHA and was independently checked. CodeQL passed; other CI statuses were not returned. CodeRabbit found minor backlog accuracy issues, corrected in this run.
-- Today's feature batch: improve MS Sheets product metadata against catalogue specs; rewrite six old product blogs (MS Angles, MS Round Pipes, Internal Circlips DIN 472, MS Nylock Nuts, Nordlock Washers and External Circlips DIN 471) to remove unsupported claims and fabricated examples, shorten titles/descriptions, correct product links and repair two confirmed 404s; shorten SEO titles for Allen-vs-Hex, MS Chequered Plate and Office Supplies; update the backlog with fresh GSC/audit evidence.
-- Current blockers: Cloudflare host redirect, manual Search Console sitemap/indexing actions, stale Google schema verdict, live sitemap XML fetch, and full crawl beyond the 25-page sample.
+- No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
+- Commit only on feature branches; never push directly to main.
+- Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.

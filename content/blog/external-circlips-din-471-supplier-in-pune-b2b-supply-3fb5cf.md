@@ -15,7 +15,6 @@ seo:
   title: "External Circlips DIN 471: Sizes & Uses"
   description: "DIN 471 external circlips for shaft retention, A6–A100 sizes, spring steel 65Mn/C75S and phosphated or self-colour finish. Review specs and quote."
 ---
-
 # External Circlips DIN 471: Sizes and Selection
 
 External circlips, also called shaft retaining rings, fit into a groove on the outside of a shaft. They provide an axial stop for components such as bearings, gears, pulleys and bushes. Correct selection depends on shaft diameter, groove dimensions, ring material, finish and assembly method.
@@ -57,7 +56,7 @@ DIN 471 is the listed standard for external circlips used in grooves on shafts. 
 
 ### Which tool is used for external circlips?
 
-External circlip pliers compress the ring for installation on a shaft groove. Use pliers with tips suitable for the circlip ear holes and size.
+External circlip pliers expand the ring so it can pass over the shaft and enter the shaft groove. Use plier tips suitable for the circlip ear holes and size. Avoid excessive expansion and confirm that the ring is fully seated.
 
 ## Request a quotation
 

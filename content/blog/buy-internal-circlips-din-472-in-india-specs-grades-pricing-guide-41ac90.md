@@ -15,7 +15,6 @@ seo:
   title: "Internal Circlips DIN 472: Sizes & Uses"
   description: "DIN 472 internal circlips for bore retention, B8–B100 sizes, spring steel 65Mn/C75S and phosphated or self-colour finish. Check specifications and quote."
 ---
-
 # Internal Circlips DIN 472: Sizes and Selection
 
 Internal circlips, also called bore retaining rings, fit into a groove inside a bore or housing. They provide an axial stop for components such as bearings, shafts and pins. Correct selection depends on the bore, groove dimensions, ring material, finish and assembly method.
@@ -57,7 +56,7 @@ DIN 471 external circlips fit in grooves on shafts. DIN 472 internal circlips fi
 
 ### Which tool is used for DIN 472 internal circlips?
 
-Internal circlip pliers expand the ring for installation into the bore groove. Use pliers with tips suitable for the circlip ear holes and size.
+Internal circlip pliers compress the ring so it can enter the bore groove. Use plier tips suitable for the circlip ear holes and size.
 
 ## Request a quotation
 

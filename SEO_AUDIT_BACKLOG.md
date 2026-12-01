@@ -1,6 +1,40 @@
 # Sitewide SEO Backlog — Stellar Global Supplies
 
-Last reviewed: 2026-11-30
+Last reviewed: 2026-12-01
+
+## Run log — 2026-12-01
+
+### Search Console (Web, domain property; GA4 excluded)
+- Latest comparison: 2026-11-22–2026-11-28 — 11 clicks, 408 impressions, 2.70% CTR, average position 9.06.
+- Previous: 2026-11-15–2026-11-21 — 10 clicks, 289 impressions, 3.46% CTR, average position 7.15. Clicks +10.0%, impressions +41.2%, CTR −0.76 percentage points, average position worsened by 1.91.
+- 28 days: 2026-11-01–2026-11-28 — 31 clicks, 1,144 impressions, 2.71% CTR, average position 8.12.
+- Query opportunities at ≥8 impressions: “galvanised sheet” 15 impressions at position 9.53; “ms sheets” 10 at position 7.60.
+- Page opportunities (clicks/impressions/CTR/position): homepage 5/83/6.02%/7.92; MS Galvanised Sheets 0/46/0%/5.65; SS Sheets 1/44/2.27%/9.07; External Circlip 1/27/3.70%/16.81; Allen Bolts 0/26/0%/7.04; MS Nylock Nut 1/21/4.76%/4.24; MS Sheet 0/19/0%/10.26; SS Round Bars 0/13/0%/6.77; MS Channels 0/11/0%/8.00; Nordlock Washers 1/11/9.09%/14.00; MS Round Pipes 0/10/0%/7.60; T-Nuts 0/9/0%/4.56.
+- Mobile 2/184 (1.09% CTR, position 11.08); desktop 9/224 (4.02%, position 7.41). Mobile CTR remains a priority.
+- Domain property also contains a separate StellarForge subdomain and its sitemap; exclude those pages from the main website report.
+
+### Site audit / index state
+- Whole-site audit sampled 25 of 48 sitemap URLs (not complete); 24 actual site pages returned HTTP 200. Cloudflare email-obfuscation endpoint `/cdn-cgi/l/email/protection` returned 404 from the scanner and is a false positive linked on 3 pages.
+- Audit reported 24 canonical-to-non-www findings, 24 sitemap-host mismatches, 24 image dimension heuristics; no missing alt text. 70 of 81 internal links were checked. Robots found; sitemap found with 48 URLs.
+- Main GSC sitemap: 43 submitted, zero errors, last downloaded 2026-11-21. Source sitemap on main is 48 URLs; live XML direct fetch still not verified.
+- URL Inspection: GI Sheets article and `/blog/` unknown to Google; MS Galvanised Sheets indexed (mobile crawl 2026-11-26) but old Product snippets/Merchant listings/Breadcrumbs verdict still FAIL; External Circlip indexed (crawl 2026-11-21) with stale rich-result FAIL; www homepage is an alternate canonical to non-www and was crawled 2026-11-30.
+- Host redirect still blocked by Cloudflare access. Manual indexing requests and sitemap resubmission cannot be executed by connected tools.
+
+### Production and PR #25
+- PR #25 is merged at `3c52f0d9a5a86dbf5e4afd45671af9e7ec90f017`. GI guide is live: HTTP 200, indexable, canonical, BlogPosting, title 62 chars, description 143, 575 words, five internal links; image has alt but audit flags missing dimensions (heuristic).
+- Production confirms merged content, but the connector returned no status checks or workflow runs for the exact head/merge commit. Therefore the required exact-head Cloudflare Preview/check evidence could not be verified. The merge occurred despite this missing evidence; do not treat it as a verified-gate precedent.
+
+### Today's content/technical batch
+- P1 — External Circlip page: remove unsupported “Pan-India from Pune” delivery claim; clarify the broader Ø3–Ø300 mm range versus DIN 471 detail A6–A100 without treating these as equivalent; align material/finish wording to the two catalogue listings; add selection guidance and FAQ; link directly to DIN 471 detail product page. Do not claim manufacturing/OEM capacity.
+- Link-policy scan of PR #25 patches found no external clickable reference links. External Supabase image source is an image asset, not a clickable outbound link; WhatsApp/email CTAs remain approved business destinations.
+
+### Next priorities
+- P1: Verify/configure www-to-non-www redirect through Cloudflare (blocked); manually request indexing for blog index and GI article; resubmit main sitemap; re-inspect stale rich-result verdicts after recrawl.
+- P1: Continue improving External Circlip page without unsupported manufacturer/OEM claims or creating duplicate pages.
+- P2: Optimize MS Galvanised Sheets, SS Sheets, Allen Bolts and MS Sheet snippets/content; mobile CTR.
+- P2: Continue crawl of remaining URLs beyond the 25-page sample; inspect old blogs, broken links, internal link depth, titles, canonical, headings, sitemap/robots and route status.
+- P2: Image dimension findings remain heuristics until CLS/layout-shift evidence is available; do not blindly alter Next Image fill/container layout.
+- P3: Validate structured data and breadcrumbs after Google recrawl; GA4 and Core Web Vitals/conversion data remain unavailable.
 
 This is the persistent sitewide backlog. Keep unresolved items until the code is merged and live verification is complete. Work only on feature branches; never push directly to main. Blog cadence: Monday, Thursday and Saturday. Other days prioritize technical SEO and existing content.
 

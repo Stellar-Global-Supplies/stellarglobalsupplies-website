@@ -8,7 +8,7 @@ const product: ProductPageData = {
   img: "/img/External-Circlip.png",
   tagline: "External Circlip Supplier in Pune",
   headline: "External Circlips — DIN 471 Shaft Snap Ring Supplier in Pune",
-  desc: "External circlips for shaft retention. The broader listing shows Ø3–Ø300 mm; the DIN 471 detail lists A6–A100. Confirm the exact size designation, shaft and groove dimensions, material and finish.",
+  desc: "External circlips for shaft retention. DIN 471 lists A6–A100; the broader range is Ø3–Ø300 mm. Confirm shaft, groove, material and finish.",
   longDesc: `External circlips (shaft retaining rings) fit a groove on the outside of a shaft to provide an axial stop for components such as bearings, gears and bushes. The broader catalogue page lists Ø3 mm to Ø300 mm; the DIN 471 detail page lists A6 to A100. These range labels are not directly interchangeable, so confirm the exact size designation and shaft/groove dimensions against the drawing. The broader listing includes spring steel, SS 304 and SS 316; the DIN 471 detail lists 65Mn/C75S spring steel and phosphated or self-colour finishes. Confirm material, finish and dimensions for the required size.`,
   specs: [
     [

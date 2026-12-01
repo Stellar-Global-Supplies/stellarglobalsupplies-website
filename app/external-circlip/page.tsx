@@ -8,16 +8,16 @@ const product: ProductPageData = {
   img: "/img/External-Circlip.png",
   tagline: "External Circlip Supplier in Pune",
   headline: "External Circlips — DIN 471 Shaft Snap Ring Supplier in Pune",
-  desc: "DIN 471 external circlips (shaft rings) in spring steel and stainless steel for axial retention of components on shafts. Range Ø3 mm – Ø300 mm.",
-  longDesc: `DIN 471 external circlips are stamped from spring steel strip and install in a precision groove on the outside of a shaft. They provide a positive axial stop for bearings, gears, and bushes and are installed with standard external circlip pliers. Available from Ø3 mm to Ø300 mm in spring steel and stainless steel grades.`,
+  desc: "External circlips for shaft retention. DIN 471 lists A6–A100; the broader range is Ø3–Ø300 mm. Confirm shaft, groove, material and finish.",
+  longDesc: `External circlips (shaft retaining rings) fit a groove on the outside of a shaft to provide an axial stop for components such as bearings, gears and bushes. The broader catalogue page lists Ø3 mm to Ø300 mm; the DIN 471 detail page lists A6 to A100. These range labels are not directly interchangeable, so confirm the exact size designation and shaft/groove dimensions against the drawing. The broader listing includes spring steel, SS 304 and SS 316; the DIN 471 detail lists 65Mn/C75S spring steel and phosphated or self-colour finishes. Confirm material, finish and dimensions for the required size.`,
   specs: [
     [
         "Standard",
         "DIN 471, IS 3075"
     ],
     [
-        "Shaft Diameter",
-        "\u00d83 mm to \u00d8300 mm"
+        "Size designation",
+        "Broader listing: Ø3–Ø300 mm; DIN 471 detail: A6–A100. Confirm the exact size and groove dimensions."
     ],
     [
         "Material",
@@ -31,10 +31,7 @@ const product: ProductPageData = {
         "Thickness",
         "0.4 mm to 4.0 mm"
     ],
-    [
-        "Delivery",
-        "Pan-India from Pune"
-    ]
+
 ],
   applications: [
     "Bearing retention on shafts",
@@ -43,8 +40,13 @@ const product: ProductPageData = {
     "Automotive axles",
     "Pump shafts"
 ],
-  keywords: "external circlip supplier pune, din 471 circlip dealer india, shaft snap ring pune, retaining ring supplier pune, e-clip supplier india",
+  keywords: "external circlip supplier pune, din 471 external circlip, shaft retaining ring supplier, external circlip sizes, retaining ring supplier india",
   relatedProducts: [
+    {
+        "name": "External Circlips DIN 471",
+        "slug": "external-circlip-din471",
+        "img": "/img/03_external_circlips_DIN471.png"
+    },
     {
         "name": "Internal Circlip",
         "slug": "internal-circlip",
@@ -64,13 +66,17 @@ const product: ProductPageData = {
   faqs: [
     {
         "q": "What is the difference between DIN 471 and DIN 472 circlips?",
-        "a": "DIN 471 (external circlip / shaft ring) seats in a groove on the outside of a shaft. DIN 472 (internal circlip / bore ring) seats in a groove inside a bore or housing. Both are supplied by Stellar Global Supplies."
+        "a": "DIN 471 external circlips seat in a groove on the outside of a shaft. DIN 472 internal circlips seat in a groove inside a bore or housing. Select the ring to match the drawing and groove dimensions."
     },
     {
-        "q": "Do you supply stainless steel circlips?",
-        "a": "Yes, we supply SS 304 and SS 316 external and internal circlips for corrosive environments, food processing, and pharmaceutical applications."
-    }
-],
+        "q": "Which materials and finishes are listed for external circlips?",
+        "a": "The broader listing includes spring steel, SS 304 and SS 316. The DIN 471 detail lists 65Mn/C75S spring steel with phosphated or self-colour finishes. Confirm the material and finish for the required size."
+    },
+    {
+        "q": "How do I choose the correct external circlip size?",
+        "a": "Confirm shaft diameter, groove diameter, groove width, tolerance, ring thickness and the applicable designation. Do not select by shaft diameter alone; check the drawing or specification."
+    },
+  ],
 };
 
 export const metadata: Metadata = buildMetadata(product);

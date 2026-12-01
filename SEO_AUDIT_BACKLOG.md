@@ -25,6 +25,7 @@ Last reviewed: 2026-12-01
 - Production confirms merged content, but the connector returned no status checks or workflow runs for the exact head/merge commit. Therefore the required exact-head Cloudflare Preview/check evidence could not be verified. The merge occurred despite this missing evidence; do not treat it as a verified-gate precedent.
 
 ### Today's content/technical batch
+- PR #26 is open/ready for review on the External Circlip refresh; latest checked head was `cd04fd273b8ecd5e860a37297ade36194bde5f0e`. Combined statuses and PR workflow runs returned empty; no exact-head Preview URL/check is available. Do not merge until Preview and required checks are verified for the current head.
 - P1 — External Circlip page: remove unsupported “Pan-India from Pune” delivery claim; clarify the broader Ø3–Ø300 mm range versus DIN 471 detail A6–A100 without treating these as equivalent; align material/finish wording to the two catalogue listings; add selection guidance and FAQ; link directly to DIN 471 detail product page. Do not claim manufacturing/OEM capacity.
 - Link-policy scan of PR #25 patches found no external clickable reference links. External Supabase image source is an image asset, not a clickable outbound link; WhatsApp/email CTAs remain approved business destinations.
 

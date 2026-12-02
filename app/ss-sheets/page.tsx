@@ -8,8 +8,8 @@ const product: ProductPageData = {
   img: "/img/SS-Sheets.jpg",
   tagline: "SS Sheet Supplier in Pune",
   headline: "SS Sheets — Stainless Steel Sheet Supplier in Pune",
-  desc: "Grade 202, 304 and 316 stainless steel sheets in mirror, matte, hairline, and 2B finish. Cut-to-size service available from Pune.",
-  longDesc: `Stainless steel sheets in grade 202, 304, and 316 are used across kitchen equipment, elevator interiors, pharmaceutical tables, and architectural cladding. We stock a wide range of thicknesses and finishes — from 2B and No.4 to mirror (#8) and hairline — and offer cut-to-size from our Pune warehouse.`,
+  desc: "SS 202, 304 & 316 sheets, 0.5–10 mm, in 2B, No.4, mirror and hairline finishes. Listed sizes: 1219×2438 and 1500×3000 mm. Request a quote.",
+  longDesc: `The catalogue lists stainless steel sheets in grades 202, 304 and 316, with thicknesses from 0.5 mm to 10 mm. Listed sheet sizes are 1219 × 2438 mm and 1500 × 3000 mm. Finishes include 2B, No.4, mirror (#8) and hairline; listed standards are ASTM A240 and JIS G4304. Confirm grade, thickness, dimensions, finish and applicable standard against the drawing or specification before ordering.`,
   specs: [
     [
         "Grade",
@@ -31,10 +31,6 @@ const product: ProductPageData = {
         "Standards",
         "ASTM A240, JIS G4304"
     ],
-    [
-        "Delivery",
-        "Pan-India from Pune"
-    ]
 ],
   applications: [
     "Kitchen equipment",
@@ -63,10 +59,22 @@ const product: ProductPageData = {
 ],
   faqs: [
     {
-        "q": "What is the difference between 2B and No.4 stainless steel finish?",
-        "a": "2B is a cold-rolled, bright, slightly reflective finish \u2014 the standard mill finish used in most industrial applications. No.4 is a brushed (directional grain) finish with 150-180 grit, commonly used for kitchen equipment and architectural trim. Mirror (#8) is a highly reflective polished finish for decorative use."
+      q: "Which grades and thicknesses are listed for SS sheets?",
+      a: "The catalogue lists SS 202, SS 304 and SS 316 in 0.5 mm to 10 mm thickness. Confirm the required grade and thickness against your drawing or specification."
+    },
+    {
+      q: "Which sheet sizes and finishes are listed?",
+      a: "Listed sizes are 1219 × 2438 mm and 1500 × 3000 mm. Finishes include 2B, No.4, mirror (#8) and hairline. Confirm the required finish and size before quotation."
+    },
+    {
+      q: "What is the difference between 2B, No.4, mirror and hairline finishes?",
+      a: "2B is a mill finish with a smooth, moderately reflective appearance; No.4 is a brushed directional finish; mirror (#8) is highly reflective; hairline has a linear appearance. Confirm the required finish or sample against the project specification."
+    },
+    {
+      q: "What details should I share for an SS sheet quotation?",
+      a: "Share grade, thickness, sheet size, finish, applicable standard and quantity. Include a drawing or specification when the requirement has tolerances or special surface criteria."
     }
-],
+  ],
 };
 
 export const metadata: Metadata = buildMetadata(product);

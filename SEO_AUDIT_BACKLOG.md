@@ -1,6 +1,45 @@
 # Sitewide SEO Backlog — Stellar Global Supplies
 
-Last reviewed: 2026-12-01
+Last reviewed: 2026-12-02
+
+## Run log — 2026-12-02
+
+### Search Console (Web, domain property; GA4 excluded)
+- Latest reliable 7-day comparison: 2026-11-22–2026-11-28 — 11 clicks, 408 impressions, 2.70% CTR, average position 9.06. Previous 2026-11-15–2026-11-21 — 10 clicks, 289 impressions, 3.46% CTR, position 7.15. Clicks +10.0%, impressions +41.2%, CTR −0.76 percentage points; average position worsened by 1.91.
+- Latest 28-day plan window (2026-11-02–2026-11-28): 30 clicks, 1,111 impressions, 2.70% CTR, average position 8.17. No previous-period comparison is available on the connected plan.
+- Page opportunities (clicks/impressions/CTR/position): homepage 16/221/7.24%/7.29; SS Sheets 3/121/2.48%/8.36; MS Galvanised Sheets 1/103/0.97%/4.46; Allen Bolts 1/83/1.20%/7.93; MS Nylock Nut (www URL) 2/64/3.12%/7.22; External Circlip 1/55/1.82%/13.98; MS Sheet 0/53/0%/9.30; MS Flats 0/52/0%/7.38; Internal Circlips DIN 472 0/50/0%/12.06; External Circlip DIN 471 0/42/0%/4.43; SS Round Bars 0/39/0%/8.92; Nordlock Washers 2/36/5.56%/7.86.
+- Query opportunities: “ms sheets” 19 impressions at position 8.58; “galvanised sheet” 15 at position 9.53; “ms sheet” 8 at 6.88; “nylock nut” 7 at 6.71; “galvanised sheets” 6 at 4.67.
+- Latest 7-day device split: mobile 2/184 (1.09% CTR, position 11.08); desktop 9/224 (4.02%, position 7.41). 28-day: mobile 9/503 (1.79%); desktop 21/603 (3.48%).
+- The domain property also returns separate StellarForge and apps subdomain pages. Exclude those from the main website's organic performance totals and page priorities.
+
+### Site audit, sitemap and indexing
+- Whole-site audit sampled 25 of 48 URLs (incomplete); 24 actual website pages returned HTTP 200. The Cloudflare email-obfuscation endpoint `/cdn-cgi/l/email/protection` returned 404 from the scanner and is a false positive linked on 3 pages.
+- Audit: 24 canonical-elsewhere findings (www requests point to non-www canonical), 24 image-dimension heuristic findings, no missing image alt text; 70 of 81 internal links checked. Robots.txt found; sitemap found with 48 URLs.
+- **Resolved P1 — main sitemap count:** Search Console now reports 48 submitted URLs, zero errors, last downloaded 2026-12-02 00:20 UTC. The repository sitemap and live audit also report 48 URLs. The earlier 43-vs-48 discrepancy is resolved.
+- Separate StellarForge subdomain sitemap: 7 URLs submitted, pending, 1 error. This is not the main Stellar Global Supplies website sitemap and is excluded from this backlog's main-site count.
+- Host normalization remains unresolved: www requests still serve a page rather than redirecting to non-www; Google sees the www homepage as an alternate with the correct non-www canonical. Cloudflare redirect/rules access is unavailable here.
+- URL Inspection: /blog/ is “Discovered — currently not indexed”; GI Sheets article is “URL is unknown to Google”; /ms-nylock-nut/ is “URL is unknown to Google”. SS Sheets is indexed (mobile crawl 2026-12-01) with Breadcrumbs rich result PASS. MS Galvanised Sheets is indexed (crawl 2026-11-26), but Product snippets/Merchant listings/Breadcrumbs verdict is from an older crawl and still FAIL. External Circlip is indexed (last crawl 2026-11-21) with the old rich-result FAIL still shown; the updated page is live and needs recrawl.
+
+### PR #26 production verification
+- PR #26 merged 2026-12-01 at merge commit `d9a524514b090e08fa6a30eda0c173476aa51a61`. Production audit for /external-circlip/ returns HTTP 200, indexable, self-canonical, title 59 characters, description 138 characters, 489 words, Organization/WebSite/WebPage/BreadcrumbList markup, no high/medium audit findings, and 5 images with alt text.
+- GitHub combined statuses and workflow runs for the merge commit returned empty. The previously reported successful Preview was for an earlier commit, not the final PR head; exact-head Preview/check evidence is therefore not verified. Do not treat this merge as satisfying the current automatic-merge gate.
+
+### 2026-12-02 content and technical batch
+- Branch: `seo/ss-sheets-gi-snippet-20261202` (no direct main commits).
+- P2 — SS Sheets: refreshed description with catalogue-listed grades, thickness, sheet sizes and finishes; removed the unsupported “Pan-India from Pune” delivery row and “we stock/cut-to-size from our Pune warehouse” claims; expanded FAQs for grade, dimensions, finish and quotation inputs. Retained listed ASTM A240/JIS G4304 references without adding certification claims.
+- P2 — MS Galvanised Sheets: changed the SEO title to “Galvanised Sheet Supplier in Pune | Stellar Global Supplies” (59 characters); rewrote the snippet around MS/GI, 0.25–3.2 mm, Z120/Z180/Z275, hot-dip/electro-galvanised types and listed sheet sizes; added coating-designation and RFQ FAQs. Existing catalogue facts retained.
+- Added optional page-specific `seoTitle` support to the shared product metadata helper; default title generation is unchanged for other product pages.
+- No new blog today (Wednesday is outside the Monday/Thursday/Saturday content cadence). No external reference links or outbound website content links added.
+
+### Next priorities
+- P1 — www-to-non-www redirect remains blocked pending Cloudflare access; do not change deployment/workflow settings.
+- P1 — Manually request indexing for /blog/, the GI Sheets article and /ms-nylock-nut/ in Search Console; connected tools provide URL Inspection but not the Request Indexing action.
+- P1 — Reinspect Product snippets/Merchant listings/Breadcrumbs after Google recrawls MS Galvanised Sheets and External Circlip; current verdicts are stale.
+- P2 — Continue optimization of Allen Bolts, MS Sheet, MS Flats, Internal Circlips, External Circlip DIN 471 and SS Round Bars based on the current 28-day opportunity list.
+- P2 — Continue auditing the 23 sitemap URLs not covered by today's 25-page sample; inspect old blogs, internal links, metadata, routes, headings and structured data.
+- P2 — Image-dimension findings remain heuristic until CLS/layout-shift evidence is available; do not blindly alter Next Image fill/container layouts.
+- P3 — Core Web Vitals, GA4 conversion quality and Cloudflare-managed crawler rules remain unavailable through current connected tools.
+
 
 ## Run log — 2026-12-01
 
@@ -16,7 +55,7 @@ Last reviewed: 2026-12-01
 ### Site audit / index state
 - Whole-site audit sampled 25 of 48 sitemap URLs (not complete); 24 actual site pages returned HTTP 200. Cloudflare email-obfuscation endpoint `/cdn-cgi/l/email/protection` returned 404 from the scanner and is a false positive linked on 3 pages.
 - Audit reported 24 canonical-to-non-www findings, 24 sitemap-host mismatches, 24 image dimension heuristics; no missing alt text. 70 of 81 internal links were checked. Robots found; sitemap found with 48 URLs.
-- Main GSC sitemap: 43 submitted, zero errors, last downloaded 2026-11-21. Source sitemap on main is 48 URLs; live XML direct fetch still not verified.
+- Main GSC sitemap: 48 submitted, zero errors, last downloaded 2026-12-02 00:20 UTC; repository sitemap and live audit also report 48 URLs.
 - URL Inspection: GI Sheets article and `/blog/` unknown to Google; MS Galvanised Sheets indexed (mobile crawl 2026-11-26) but old Product snippets/Merchant listings/Breadcrumbs verdict still FAIL; External Circlip indexed (crawl 2026-11-21) with stale rich-result FAIL; www homepage is an alternate canonical to non-www and was crawled 2026-11-30.
 - Host redirect still blocked by Cloudflare access. Manual indexing requests and sitemap resubmission cannot be executed by connected tools.
 
@@ -25,13 +64,13 @@ Last reviewed: 2026-12-01
 - Production confirms merged content, but the connector returned no status checks or workflow runs for the exact head/merge commit. Therefore the required exact-head Cloudflare Preview/check evidence could not be verified. The merge occurred despite this missing evidence; do not treat it as a verified-gate precedent.
 
 ### Today's content/technical batch
-- PR #26 is open/ready for review on the External Circlip refresh; latest checked head was `cd04fd273b8ecd5e860a37297ade36194bde5f0e`. Combined statuses and PR workflow runs returned empty; no exact-head Preview URL/check is available. Do not merge until Preview and required checks are verified for the current head.
-- P1 — External Circlip page: remove unsupported “Pan-India from Pune” delivery claim; clarify the broader Ø3–Ø300 mm range versus DIN 471 detail A6–A100 without treating these as equivalent; align material/finish wording to the two catalogue listings; add selection guidance and FAQ; link directly to DIN 471 detail product page. Do not claim manufacturing/OEM capacity.
+- PR #26 merged on 2026-12-01 at `d9a524514b090e08fa6a30eda0c173476aa51a61`. Production page verified live; combined statuses and workflow runs for the merge commit returned empty, and exact-head Preview evidence was not verified. Record this as a merge-gate process exception, not a precedent.
+- [x] P1 — External Circlip page refresh completed in PR #26 and verified live. Unsupported delivery wording removed; broader Ø3–Ø300 mm range and DIN 471 A6–A100 designation are clearly distinguished; material/finish wording and selection guidance aligned to catalogue details. Production route returns HTTP 200 and is indexable; Google rich-result verdict still needs recrawl.
 - Link-policy scan of PR #25 patches found no external clickable reference links. External Supabase image source is an image asset, not a clickable outbound link; WhatsApp/email CTAs remain approved business destinations.
 
 ### Next priorities
-- P1: Verify/configure www-to-non-www redirect through Cloudflare (blocked); manually request indexing for blog index and GI article; resubmit main sitemap; re-inspect stale rich-result verdicts after recrawl.
-- P1: Continue improving External Circlip page without unsupported manufacturer/OEM claims or creating duplicate pages.
+- P1: Verify/configure www-to-non-www redirect through Cloudflare (blocked); manually request indexing for /blog/, the GI Sheets article and /ms-nylock-nut/; re-inspect stale rich-result verdicts after recrawl. Main sitemap count/submission issue is resolved: 48 URLs, zero errors, last downloaded 2026-12-02.
+- [x] P1: External Circlip page refresh merged and live; continue monitoring its ranking and wait for Google to recrawl before reassessing rich-result status.
 - P2: Optimize MS Galvanised Sheets, SS Sheets, Allen Bolts and MS Sheet snippets/content; mobile CTR.
 - P2: Continue crawl of remaining URLs beyond the 25-page sample; inspect old blogs, broken links, internal link depth, titles, canonical, headings, sitemap/robots and route status.
 - P2: Image dimension findings remain heuristics until CLS/layout-shift evidence is available; do not blindly alter Next Image fill/container layout.
@@ -49,7 +88,7 @@ This is the persistent sitewide backlog. Keep unresolved items until the code is
 - Page opportunities returned 14 pages. Highest priority: MS Galvanised Sheets (0/46/0%/5.72; previous 1/30/3.33%/3.27), SS Sheets (2/55/3.64%/8.35), External Circlip (1/29/3.45%/17.41; previous position 12.93), MS Sheet (0/26/0%/8.69), Allen Bolts (0/24/0%/7.29), MS Nylock Nut (1/23/4.35%/4.04), Internal Circlips (0/15/0%/13.07), MS Flats (0/15/0%/5.13), Nordlock Washers (1/13/7.69%/12.08), T-Nuts (0/11/0%/4.82), MS Channels (0/10/0%/7.70), MS Round Pipes (0/10/0%/6.10). Homepage also has 6 clicks / 90 impressions / 6.67% CTR / position 6.44 in this window.
 - Device split in the current returned comparison: mobile 2 clicks / 183 impressions / 1.09% CTR / position 8.46; desktop 11 / 246 / 4.47% / 7.51. Mobile CTR remains a priority.
 - 28-day top pages: homepage 16/231/6.93%/6.76; SS Sheets 3/123/2.44%/8.23; MS Chequered Plate 2/93/2.15%/3.24; Nordlock Washers 2/36/5.56%/7.86; Nylock Nuts 2/33/6.06%/4.30; MS Nylock Nut (www URL) 2/65/3.08%/7.29; Allen Bolts 1/81/1.23%/7.94; External Circlip 1/53/1.89%/13.64; MS Galvanised Sheets 1/100/1.00%/4.52.
-- Main sitemap: 43 URLs submitted, zero errors, last downloaded 2026-11-21. Static source/live audit reported 47 URLs before today's new GI guide; PR #25 adds the 48th source URL. Exact live sitemap XML remains unavailable through the audit tool.
+- Main sitemap: 48 URLs submitted, zero errors, last downloaded 2026-12-02 00:20 UTC; static source and live audit both report 48 URLs. Sitemap count mismatch is resolved.
 - Search Console domain property also includes the separate `stellarforge.stellarglobalsupplies.com` subdomain sitemap (7 submitted, pending, 1 error). Exclude its pages from main website reporting.
 - GA4/conversion-quality reporting is unavailable/not connected.
 
@@ -61,7 +100,7 @@ This is the persistent sitewide backlog. Keep unresolved items until the code is
 - [ ] **P1 — Blog discovery/indexing:** `/blog/` and Allen-vs-Hex article are still “URL is unknown to Google.” Manual indexing request in Search Console is required; connected tools cannot submit it.
 - [ ] **P1 — MS Nylock Nut discovery:** URL Inspection for `/ms-nylock-nut/` currently says unknown to Google. Request indexing manually after PR #25 deploys and content is verified.
 - [ ] **P1 — Host normalization:** www URLs canonicalize to non-www but www still responds without redirect. Audit sample reports 24 canonical-host mismatches and 24 sitemap-host mismatches. Configure/verify Cloudflare www-to-non-www redirect. Blocked here because Cloudflare account/rules access is unavailable; do not change deployment/workflow settings.
-- [ ] **P1 — Sitemap/Search Console consistency:** main sitemap has 43 submitted URLs vs 47 source/live-audit URLs before today's article; PR #25 source count is 48. Refresh/submit the sitemap manually in Search Console, then verify downloaded count/errors.
+- [x] **P1 — Sitemap/Search Console consistency (resolved 2026-12-02):** main sitemap has 48 submitted URLs, zero errors, and was downloaded 2026-12-02 00:20 UTC; repository sitemap and live audit both report 48 URLs.
 - [ ] **P1 — Rich-result recrawl:** URL Inspection for MS Sheet last crawled 2026-11-23 and still shows Product snippets/Merchant listings/Breadcrumbs failure. External Circlip last crawled 2026-11-21 with stale failure. Request recrawl and recheck after the schema fix from PR #21 has been processed.
 - [ ] **P1 — Cloudflare email-protection scanner URL:** `/cdn-cgi/l/email/protection` returns 404 when crawled, linked from three pages. Treat as scanner false positive; preserve the approved email CTA and verify browser behavior.
 

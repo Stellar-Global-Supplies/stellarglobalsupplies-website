@@ -65,12 +65,12 @@ Last reviewed: 2026-12-02
 
 ### Today's content/technical batch
 - PR #26 merged on 2026-12-01 at `d9a524514b090e08fa6a30eda0c173476aa51a61`. Production page verified live; combined statuses and workflow runs for the merge commit returned empty, and exact-head Preview evidence was not verified. Record this as a merge-gate process exception, not a precedent.
-- P1 — External Circlip page: remove unsupported “Pan-India from Pune” delivery claim; clarify the broader Ø3–Ø300 mm range versus DIN 471 detail A6–A100 without treating these as equivalent; align material/finish wording to the two catalogue listings; add selection guidance and FAQ; link directly to DIN 471 detail product page. Do not claim manufacturing/OEM capacity.
+- [x] P1 — External Circlip page refresh completed in PR #26 and verified live. Unsupported delivery wording removed; broader Ø3–Ø300 mm range and DIN 471 A6–A100 designation are clearly distinguished; material/finish wording and selection guidance aligned to catalogue details. Production route returns HTTP 200 and is indexable; Google rich-result verdict still needs recrawl.
 - Link-policy scan of PR #25 patches found no external clickable reference links. External Supabase image source is an image asset, not a clickable outbound link; WhatsApp/email CTAs remain approved business destinations.
 
 ### Next priorities
-- P1: Verify/configure www-to-non-www redirect through Cloudflare (blocked); manually request indexing for blog index and GI article; resubmit main sitemap; re-inspect stale rich-result verdicts after recrawl.
-- P1: Continue improving External Circlip page without unsupported manufacturer/OEM claims or creating duplicate pages.
+- P1: Verify/configure www-to-non-www redirect through Cloudflare (blocked); manually request indexing for /blog/, the GI Sheets article and /ms-nylock-nut/; re-inspect stale rich-result verdicts after recrawl. Main sitemap count/submission issue is resolved: 48 URLs, zero errors, last downloaded 2026-12-02.
+- [x] P1: External Circlip page refresh merged and live; continue monitoring its ranking and wait for Google to recrawl before reassessing rich-result status.
 - P2: Optimize MS Galvanised Sheets, SS Sheets, Allen Bolts and MS Sheet snippets/content; mobile CTR.
 - P2: Continue crawl of remaining URLs beyond the 25-page sample; inspect old blogs, broken links, internal link depth, titles, canonical, headings, sitemap/robots and route status.
 - P2: Image dimension findings remain heuristics until CLS/layout-shift evidence is available; do not blindly alter Next Image fill/container layout.

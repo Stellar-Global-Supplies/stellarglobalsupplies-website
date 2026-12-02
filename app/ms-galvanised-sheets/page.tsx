@@ -4,11 +4,12 @@ import ProductLandingPage, { buildMetadata, ProductPageData } from "@/components
 const product: ProductPageData = {
   slug: "ms-galvanised-sheets",
   name: "MS Galvanised Sheets",
+  seoTitle: "Galvanised Sheet Supplier in Pune | Stellar Global Supplies",
   category: "Mild Steel",
   img: "/img/Galvanised-Sheets.jpg",
   tagline: "Galvanised Sheet Supplier in Pune",
   headline: "MS Galvanised Sheets — Zinc-Coated Sheet Supplier in Pune",
-  desc: "GI sheets listed at 0.25–3.2 mm, Z120/Z180/Z275 coating, and 1220×2440 mm or custom size. Share thickness, coating, type and quantity for a quotation.",
+  desc: "MS/GI galvanised sheets in Pune: 0.25–3.2 mm, Z120/Z180/Z275, hot-dip or electro-galvanised. 1220×2440 mm or custom sizes. Request a quote.",
   longDesc: `The catalogue lists mild-steel galvanised sheets in hot-dip and electro-galvanised types, with IS 277 and JIS G3302 standards listed. Options include 0.25 mm to 3.2 mm thickness, Z120 / Z180 / Z275 coating designations and 1220 × 2440 mm or custom sheet sizes. Confirm the required standard, coating designation, thickness, size and application before ordering.`,
   specs: [
     ["Standards", "IS 277, JIS G3302 (listed)"],
@@ -42,6 +43,14 @@ const product: ProductPageData = {
     {
       q: "What sheet sizes and galvanising types are listed?",
       a: "The catalogue lists 1220 × 2440 mm or custom sizes, and hot-dip or electro-galvanised types. Confirm the exact requirement before quotation."
+    },
+    {
+      q: "How should I compare Z120, Z180 and Z275 coating designations?",
+      a: "The catalogue lists Z120, Z180 and Z275. Confirm the applicable standard, coating-mass basis and required designation on the project specification before comparing or ordering."
+    },
+    {
+      q: "What details should I share for an MS/GI sheet quotation?",
+      a: "Share the required standard, galvanising type, coating designation, thickness, sheet size, quantity and application so the requirement can be checked against the specification."
     }
   ],
 };

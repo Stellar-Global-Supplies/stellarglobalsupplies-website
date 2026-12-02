@@ -6,6 +6,7 @@ import Link from "next/link";
 export interface ProductPageData {
   slug: string;
   name: string;
+  seoTitle?: string;
   category: string;
   img: string;
   tagline: string;
@@ -31,7 +32,7 @@ function waLink(productName: string) {
 
 // ── METADATA HELPER ───────────────────────────────────────────────────────────
 export function buildMetadata(p: ProductPageData): Metadata {
-  const seoTitle = `${p.name} Supplier in Pune | Stellar Global Supplies`;
+  const seoTitle = p.seoTitle ?? `${p.name} Supplier in Pune | Stellar Global Supplies`;
   return {
     title: { absolute: seoTitle },
     description: p.desc,

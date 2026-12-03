@@ -1,6 +1,53 @@
 # Sitewide SEO Backlog — Stellar Global Supplies
 
-Last reviewed: 2026-12-02
+Last reviewed: 2026-12-03
+
+## Run log — 2026-12-03
+
+### Search Console — Web, domain property; GA4 excluded
+- Latest reliable comparison: 2026-11-24–2026-11-30 — 12 clicks, 428 impressions, 2.80% CTR, average position 10.51. Previous 2026-11-17–2026-11-23 — 9 clicks, 305 impressions, 2.95% CTR, position 7.07. Clicks +33.3%, impressions +40.3%, CTR −0.15 percentage points, average position worsened by 3.44.
+- GSC data has a 2–3 day lag; these are the latest returned dates, not a full Dec 3 window.
+- Top pages include homepage 5/90/5.56%/9.42; MS Chequered Plate 1/43/2.33%/4.98; SS Sheets 1/41/2.44%/9.15; Allen Bolts 1/26/3.85%/8.58; External Circlip 1/25/4.00%/17.28; Nylock Nuts 1/18/5.56%/1.78.
+- Page opportunities: homepage (90 impressions, 5 clicks, position 9.42; prior 54 impressions, 7 clicks, position 4.83); MS Galvanised Sheets (49 impressions, 0 clicks, position 8.80; prior position 3.20); MS Chequered Plate (43/1/2.33%/4.98); SS Sheets (41/1/2.44%/9.15); Allen Bolts (26/1/3.85%/8.58); External Circlip (25/1/4.00%/17.28); MS Nylock Nut www URL (21/1/4.76%/4.86); Internal Circlips DIN 472 (19/0/0%/18.68); External Circlip DIN 471 (18/0/0%/4.22); MS Flats (18/0/0%/4.39); MS Round Pipes (17/0/0%/9.12); Nordlock Washers (12/1/8.33%/13.50); MS Channels (11/0/0%/7.27); SS Round Bars (10/0/0%/7.00).
+- Query opportunities at ≥5 impressions: “galvanised sheet” 23 impressions at position 14.26; “nylock nut” 5 impressions at position 7.40.
+- Device split: desktop 9/219 (4.11% CTR, position 7.47); mobile 3/207 (1.45% CTR, position 13.79); tablet 0/2. Mobile CTR and position remain a priority.
+- Domain property includes separate apps and StellarForge subdomains; exclude those from main website performance reporting.
+
+### Sitewide audit — December 3
+- SEO Audit sampled 25 of 48 sitemap URLs (not complete), robots found, sitemap found with 48 URLs, 24 actual pages in sample returned HTTP 200.
+- Scanner flags /cdn-cgi/l/email/protection as 404, linked from three pages; Cloudflare email-obfuscation scanner behavior. Preserve approved email CTA.
+- 24 canonical_elsewhere findings: www pages point to corresponding non-www canonical. 24 not_in_sitemap findings are caused by www crawler variant versus non-www sitemap.
+- 24 image dimension findings remain low-priority heuristics; all sampled images have alt text. Next Image fill/container layouts appear to reserve space; do not change without CLS evidence.
+- 70 of 81 internal links checked; crawl coverage incomplete. Core Web Vitals are not measured by this audit.
+- Robots.txt found; repository rule allows all crawlers and declares the non-www sitemap. Cloudflare-managed bot rules remain unverified.
+
+### Search Console indexing and sitemap
+- Main sitemap https://stellarglobalsupplies.com/sitemap.xml: 48 URLs submitted, zero warnings/errors, last downloaded 2026-12-02 00:20:42 UTC.
+- Separate stellarforge.stellarglobalsupplies.com sitemap: 7 submitted, pending, 1 error; separate subdomain, excluded from main site scope.
+- /ms-galvanised-sheets/: indexed, successful fetch, mobile crawl 2026-11-26, user and Google canonical match; rich results still report old Product snippets/Merchant listings/Breadcrumbs failure. Indexed-version data, not a live test.
+- /blog/: Discovered — currently not indexed; no crawl date or referring URLs. Manual Request Indexing unavailable through connected API.
+
+### Thursday content and technical batch — PR #28
+- P1 — MS Channels page: remove unsupported ex-stock, full-range-stocked and Pan-India delivery claims. Describe ISMC 75–400, 40–100 mm flange width and 6/12 m as listed catalogue ranges; verify exact dimensions against drawings.
+- P2 — MS Channels page: focused title/description and four buyer FAQs; preserve related catalogue links.
+- P2 — New article ms-channels-ismc-section-selection-rfq-checklist-20261203: unique MS Channels topic; no existing MS Channels article found in current blog directory. Buyer intent: ISMC designation, dimensional checks and RFQ inputs. Catalogue details only; no structural load guarantees or stock claims.
+- P2 — Sitemap: add new canonical blog route; expected source sitemap count 49.
+- Link-policy QA: same-domain product links and approved WhatsApp/email contact destinations only; no external references or sources.
+- PR #27 merged, but combined statuses/workflow runs for merge commit b0543d41b6a493a68011089913689eef2786065f were empty. Exact Preview/check evidence unavailable; record as merge-gate process exception, not precedent.
+- Current batch is feature branch only. Exact-head Cloudflare Preview and all available checks must pass before merge. Local build/lint/test not run because no local dependency environment is available through the connector.
+
+### P1/P2/P3 backlog
+- P1 — www-to-non-www redirect: blocked by Cloudflare access; www currently responds and canonicalizes to non-www. Do not change deployment/workflow settings.
+- P1 — Request indexing manually for /blog/ and new MS Channels article after deployment; Search Console API here only inspects URLs.
+- P1 — Reinspect MS Galvanised Sheets rich results after Google recrawl; current Product/Merchant/Breadcrumb verdict is old index data.
+- P2 — Optimize homepage snippet and MS Galvanised Sheets: homepage clicks fell 7 to 5 while impressions rose 54 to 90; MS Galvanised Sheets rose to 49 impressions, zero clicks, position slipped 3.20 to 8.80.
+- P2 — Continue SS Sheets, Allen Bolts, External Circlip, MS Flats, Internal Circlips, MS Round Pipes and MS Channels CTR/content optimization.
+- P2 — Continue audit beyond 25 sampled URLs and complete remaining 11 internal link checks; review blogs/routes for stale metadata, heading gaps, broken links and canonicals.
+- P2 — Validate image layout stability with field data before dimension changes; no missing alt text in current sample.
+- P3 — GA4 conversion quality, Core Web Vitals and Cloudflare crawler rules unavailable through connected sources.
+
+---
+
 
 ## Run log — 2026-12-02
 

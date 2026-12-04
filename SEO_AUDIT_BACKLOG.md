@@ -214,3 +214,45 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+## Run log — 2026-12-04
+
+### Search Console — Web, domain property; GA4 excluded
+- Latest returned 28-day window: 2026-11-06–2026-12-02 — 30 clicks, 1,161 impressions, 2.58% CTR, average position 9.94. Connected free plan returned no previous-period comparison.
+- Top main-site pages: homepage 16/228/7.02%/8.46; SS Sheets 3/118/2.54%/8.01; MS Nylock Nut (www URL) 3/64/4.69%/7.31; Nordlock Washers 2/31/6.45%/7.97; Allen Bolts 1/78/1.28%/9.64; External Circlip 1/68/1.47%/17.21; MS Chequered Plate 1/101/0.99%/4.51; MS Galvanised Sheets 1/118/0.85%/5.46.
+- Query opportunities: galvanised sheet 28 impressions, position 12.07; ms sheets 19, position 8.58; ms sheet 8, position 6.88; stellar industries pune 8, position 10.25; nylock nut 7, position 6.71; galvanised sheets 5, position 4.20.
+- Device split: desktop 20/622 (3.22% CTR, position 10.00); mobile 10/532 (1.88%, position 9.95). Mobile CTR remains below desktop.
+- Domain property includes separate StellarForge and other subdomain URLs; exclude those from main-site totals and priorities.
+
+### Sitewide audit — December 4
+- SEO Audit sampled 25 pages; site has more than 25, so audit remains incomplete. Robots found; sitemap found with 49 URLs; 24 actual site pages in sample returned HTTP 200.
+- /cdn-cgi/l/email/protection returned 404 from crawler, linked from three pages; treat as Cloudflare email-obfuscation scanner false positive and preserve approved email CTA.
+- 24 canonical_elsewhere findings: www pages canonicalize to non-www. The 24 not_in_sitemap findings reflect the www crawler variant versus non-www sitemap, not missing canonical entries.
+- 24 image-dimension warnings remain low-priority heuristics; no missing alt text. Do not alter Next Image fill/container layouts without CLS evidence.
+- 70 of 82 internal links checked; full crawl and orphan-page conclusions unavailable from this sample.
+
+### Sitemap, PR #28 and production
+- Main Search Console sitemap still reports 48 submitted URLs, zero errors, last downloaded 2026-12-02 00:20 UTC. Live site audit and repository sitemap now report 49 URLs after MS Channels article addition. GSC has not yet downloaded the updated sitemap; monitor next fetch and submit manually if needed.
+- PR #28 is closed; the MS Channels product page and new article are present on main and both production routes return HTTP 200, indexable, canonical, with expected structured data. MS Channels page: title 43 chars, description 142, 458 words, 4 images with alt. Article: title 65 chars, description 141, 797 words, BlogPosting, 6 internal links, image alt present. Both only show image-dimension heuristics.
+- PR #28 exact-head status and workflow queries returned empty. Do not infer successful CI/Preview from closure; verify merge metadata and production deployment separately when connector exposes them.
+
+### Friday content/technical batch — MS Chequered Plate
+- P1/P2 — GSC page has 101 impressions, 1 click, 0.99% CTR, average position 4.51. Current page description says IS 3502 and page content contains an unsupported “Pan-India from Pune” delivery row plus broad “superior grip” wording. Remove the delivery promise and replace promotional claims with neutral pattern/specification language.
+- Retain only catalogue-listed details: IS 3502 / IS 2062 references, 2.5–10 mm base thickness, diamond/lentil pattern, 1250×2500 mm / custom sizes, hot-rolled mill finish. Treat these as listed details, not certification or stock claims.
+- Add concise buyer FAQs on base thickness, pattern, size and RFQ information. Keep internal product links only; no external references or unverified contact destinations.
+- Feature branch: seo/ms-chequered-plate-ctr-claims-20261204. PR will be opened for review; no direct main commits.
+
+### Remaining priorities
+- P1 — www-to-non-www redirect remains blocked by Cloudflare account/rules access.
+- P1 — GSC main sitemap currently 48 submitted while live sitemap is 49; wait for fresh Google download and verify 49, zero errors. Separate StellarForge sitemap remains outside main-site scope and has one error.
+- P1 — Manually request indexing for /blog/ and new MS Channels article; connected URL Inspection cannot issue Request Indexing.
+- P1 — Reinspect stale Product/Merchant/Breadcrumb rich-result verdicts after Google recrawls updated pages.
+- P2 — Continue MS Galvanised Sheets, SS Sheets, Allen Bolts, External Circlip, MS Flats, MS Sheet and Internal Circlips optimization using current GSC opportunities.
+- P2 — Continue crawl beyond 25 pages; complete remaining internal-link checks and inspect old blog metadata, routes, headings and structured data.
+- P2 — Mobile CTR improvement; Core Web Vitals/CLS evidence unavailable.
+- P3 — GA4 conversion quality and Cloudflare-managed crawler rules unavailable through current connectors.
+
+### Merge and content policy
+- No external reference/citation/further-reading links in site content or blogs; only same-domain links and already-verified business contact CTAs.
+- No unsupported stock, certification, delivery, price or performance claims. No Markdown tables.
+- Merge only after exact PR head SHA has successful, verified Cloudflare Pages Preview and all available required checks pass. Confirm no conflicts/high-risk issues, use squash when supported, and verify production deployment separately.

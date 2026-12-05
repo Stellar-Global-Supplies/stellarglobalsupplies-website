@@ -235,12 +235,12 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2 — MS Sheets page: GSC returned 19 impressions for “ms sheets” (position 8.58) and 8 for “ms sheet” (position 6.88); the product URL had 0 clicks and 8.09 average position across 121 impressions in the page report. Existing page listed HR/CR, IS 2062, 0.8–25 mm, 1250×2500 mm/custom, mill scale and pickled & oiled, but included an unsupported “Pan-India from Pune” delivery row and claimed processing from a Pune facility.
 - Remove the delivery promise and facility-specific processing claim. Retain processing options only as catalogue-listed shearing/cut-to-size options and ask buyer to confirm the exact requirement. Keep listed grades, dimensions and finishes; no stock/certification/delivery guarantees.
 - Add page-specific title and clarify HR/CR procurement FAQ wording without unsupported claims.
-- Saturday article: “HR vs CR MS Sheets: How to Specify the Right Sheet for Your RFQ”. Distinct buyer-intent angle from MS Channels section-selection guide and GI coating guide. Use catalogue facts only, answer RFQ questions, include same-domain MS Sheets/MS Chequered Plate/MS Flats/MS Galvanised Sheets links and the site contact page. No external citations or links; no tables.
+- Saturday article: “HR vs CR MS Sheets: How to Specify the Right Sheet for Your RFQ”. Distinct buyer-intent angle from MS Channels section-selection guide and GI coating guide. Use catalogue facts only, answer RFQ questions, include same-domain MS Sheets/MS Chequered Plate/MS Flats/MS Galvanised Sheets links and the existing MS Sheets product-page contact options. No external citations or links; no tables.
 - Feature branch: seo/ms-sheets-hr-cr-buyer-guide-20261205. PR to be created after content/frontmatter/route/link review. No direct main commits.
 
 ### PR #29 — MS Chequered Plate
-- Still open. Latest fetched head 0aabcbed8f3af9c9253d84c4b5cb2f4a35e6792a, mergeable true in current PR metadata. Combined status list empty; workflow runs for pull_request event empty. Exact-head Cloudflare Preview not available/verified. Do not merge.
-- CodeRabbit review noted the SEO keywords still include “anti-slip” performance wording. Remove or neutralize that keyword in a follow-up before merge; page body no longer makes the broad “superior grip” claim.
+- Still open. Latest fetched head after removing the residual anti-slip keyword 7ff1245dcb7f27632acb24745114970806183a6e; current PR metadata reports mergeable=false. Combined status list empty; workflow runs for pull_request event empty. Exact-head Cloudflare Preview not available/verified. Do not merge.
+- CodeRabbit noted the residual “anti-slip” keyword. Removed it in follow-up commit 7ff1245dcb7f27632acb24745114970806183a6e; recheck latest diff and exact-head checks.
 - PR content otherwise removes unsupported Pan-India delivery and retains only listed MS Chequered Plate details. No external links.
 
 ### P1/P2/P3 outstanding

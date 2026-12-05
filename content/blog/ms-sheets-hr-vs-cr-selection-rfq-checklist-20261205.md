@@ -97,4 +97,4 @@ Review the [MS Chequered Plate](/ms-chequered-plate/), [MS Flats](/ms-flats/) an
 
 Use the [MS Sheets product page](/ms-sheet/) to review the listed specifications. Share your required type, grade, thickness, dimensions, finish and quantity through the business contact channels already provided on the website.
 
-[Contact Stellar Global Supplies](https://stellarglobalsupplies.com/contact/) for a requirement review.
+For a requirement review, use the contact options on the [MS Sheets product page](/ms-sheet/).

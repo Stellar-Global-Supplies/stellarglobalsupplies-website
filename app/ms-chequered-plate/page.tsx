@@ -25,7 +25,7 @@ const product: ProductPageData = {
     "Vehicle floor plates",
     "Marine decking"
   ],
-  keywords: "ms chequered plate supplier pune, tread plate dealer india, anti-slip plate pune, diamond plate supplier, ms floor plate",
+  keywords: "ms chequered plate supplier pune, tread plate dealer india, diamond plate supplier, ms floor plate",
   relatedProducts: [
     { name: "MS Sheet", slug: "ms-sheet", img: "/img/MS-Sheet.jpg" },
     { name: "MS Galvanised Sheets", slug: "ms-galvanised-sheets", img: "/img/Galvanised-Sheets.jpg" },

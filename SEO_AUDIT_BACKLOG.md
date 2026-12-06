@@ -1,6 +1,6 @@
 # Sitewide SEO Backlog — Stellar Global Supplies
 
-Last reviewed: 2026-12-03
+Last reviewed: 2026-12-06
 
 ## Run log — 2026-12-03
 
@@ -214,3 +214,42 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+
+## Run log — 2026-12-06
+
+### Search Console — Web, domain property; GA4 excluded
+- Latest returned window: 2026-11-08 through 2026-12-03 (26 days, not a full 28-day comparison): 30 clicks, 1,241 impressions, 2.42% CTR, average position 10.37. Free plan has no previous-period comparison; data usually lags 2–3 days.
+- Main-site pages: homepage 16/240/6.67%/8.68; SS Sheets 3/120/2.50%/8.07; MS Nylock Nut www URL 3/61/4.92%/6.54; Nordlock Washers 2/30/6.67%/8.20; Allen Bolts 1/89/1.12%/11.01; External Circlip 1/70/1.43%/18.07; MS Chequered Plate 1/105/0.95%/4.55; MS Galvanised Sheets 1/142/0.70%/5.25; MS Flats 0/69/0%/7.25; MS Sheet 0/60/0%/9.43; External Circlip DIN 471 0/49/0%/4.94; Internal Circlips DIN 472 0/43/0%/14.21; MS Round Pipes 0/35/0%/11.29; T-Nuts 0/28/0%/6.07.
+- Query opportunities: galvanised sheet 38 impressions at position 10.32; ms sheets 19 at 8.58; ms sheet 8 at 6.88; stellar industries pune 8 at 10.25; nylock nut 7 at 6.71; galvanised sheets 5 at 4.20.
+- Device split: desktop 20/684 (2.92% CTR, position 10.30); mobile 10/551 (1.81%, position 10.53); tablet 0/6. Exclude separate StellarForge subdomain.
+
+### Sitewide audit — 2026-12-06
+- 25 of 49 sitemap URLs sampled; robots found; sitemap found with 49 URLs; no robots-blocked pages. 24 real pages returned HTTP 200.
+- Cloudflare email-obfuscation endpoint /cdn-cgi/l/email/protection returned 404, linked from three pages; likely scanner false positive. Preserve approved email CTA unless browser testing proves broken.
+- 24 canonical_elsewhere findings: www pages point to equivalent non-www canonical. The 24 not_in_sitemap findings are host-variant artifacts, not proof canonical URLs are missing. www still serves content rather than redirecting; Cloudflare access is required.
+- 24 image-dimension findings are low-priority heuristics; no missing alt text in sample. 70 of 82 internal links checked; 12 unchecked. No CLS/Core Web Vitals measurement.
+
+### Sitemap
+- GSC main sitemap: 48 submitted, zero warnings/errors, last downloaded 2026-12-02 00:20:42 UTC. Live/repository sitemap audit reports 49 URLs. Google has not confirmed fetching the 49-URL version. Separate StellarForge sitemap: 7 submitted, pending, 1 error; outside main site scope.
+
+### Product-page batch — MS Flats
+- GSC opportunity: /ms-flats/ received 69 impressions, zero clicks, average position 7.25.
+- Source catalogue page lists IS 2062 E250, width 12–300 mm, thickness 3–50 mm, standard 6 m or cut-to-size requirements, mill finish, and related MS Angles/MS Channels/MS Square Tubes.
+- Remove unsupported Pan-India from Pune delivery specification. Replace the minimum-order FAQ's unsupported small/bulk order claim with an RFQ-details FAQ. Keep availability/cut-to-size confirmation conditional.
+- Add page-specific title. Preserve listed grade and dimensions; no stock, certification, delivery, price or performance promises.
+
+### Open PRs and merge gate
+- PR #29 head 7ff1245dcb7f27632acb24745114970806183a6e; GitHub reports mergeable true. Cloudflare bot comment reports successful Preview for exactly 7ff1245 with URL https://27a9ed96.stellarglobalsupplies-website.pages.dev. CodeRabbit reviewed same commit with low risk. Combined GitHub statuses and pull_request workflow runs returned empty; required CI/build/lint/test/security checks cannot all be verified. Keep open; do not merge.
+- PR #30 head 903fcda7dfbc2c5ce92148679305e67294e7bd08; GitHub reports mergeable true. Cloudflare bot comment confirms successful Preview for exactly 903fcda with URL https://1070f490.stellarglobalsupplies-website.pages.dev. CodeRabbit hit its review limit and returned no completed review. Combined status and pull_request workflow runs are empty; other required checks cannot be verified. Keep open; do not merge.
+- Local build/lint/tests not run through connector environment. No workflow/deployment settings changed. Prior merge-gate exceptions remain documented, not precedent.
+
+### Priorities
+- P1: www-to-non-www redirect blocked by Cloudflare account/rules access.
+- P1: Verify Google fetches current 49-URL sitemap; GSC still reports 48 submitted.
+- P1: Manually request indexing for /blog/ and deployed buyer-guide URLs; connected API only inspects URLs.
+- P1: Reinspect stale Product/Merchant/Breadcrumb verdicts after Google recrawls.
+- P2: Improve MS Galvanised Sheets (142 impressions, 1 click, 0.70% CTR), SS Sheets (120/3), MS Chequered Plate (105/1), Allen Bolts (89/1), MS Flats (69/0), External Circlip (70/1), MS Sheet (60/0).
+- P2: Continue crawl beyond 25 sampled URLs and check remaining 12 internal links; prioritize mobile snippets (1.81% CTR vs desktop 2.92%).
+- P2: Image dimensions remain heuristic until CLS data is available; no missing alt text found.
+- P3: GA4 conversion quality, Core Web Vitals and Cloudflare-managed crawler rules unavailable.

@@ -241,7 +241,7 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 
 ### Open PRs and merge gate
 - PR #29 head 7ff1245dcb7f27632acb24745114970806183a6e; GitHub reports mergeable true. Cloudflare bot comment reports successful Preview for exactly 7ff1245 with URL https://27a9ed96.stellarglobalsupplies-website.pages.dev. CodeRabbit reviewed same commit with low risk. Combined GitHub statuses and pull_request workflow runs returned empty; required CI/build/lint/test/security checks cannot all be verified. Keep open; do not merge.
-- PR #30 head 903fcda7dfbc2c5ce92148679305e67294e7bd08; GitHub reports mergeable true. Pull-request workflow runs returned empty; exact-head Preview and required checks unverified. Keep open; do not merge.
+- PR #30 head 903fcda7dfbc2c5ce92148679305e67294e7bd08; GitHub reports mergeable true. Cloudflare bot comment confirms successful Preview for exactly 903fcda with URL https://1070f490.stellarglobalsupplies-website.pages.dev. CodeRabbit hit its review limit and returned no completed review. Combined status and pull_request workflow runs are empty; other required checks cannot be verified. Keep open; do not merge.
 - Local build/lint/tests not run through connector environment. No workflow/deployment settings changed. Prior merge-gate exceptions remain documented, not precedent.
 
 ### Priorities

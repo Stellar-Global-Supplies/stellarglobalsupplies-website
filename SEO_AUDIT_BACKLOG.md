@@ -1,5 +1,7 @@
 # Sitewide SEO Backlog — Stellar Global Supplies
 
+Last reviewed: 2026-12-07
+
 Last reviewed: 2026-12-03
 
 ## Run log — 2026-12-03
@@ -258,3 +260,47 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - PR #29 must remain open until exact-head Cloudflare Preview is successfully completed and independently inspected, all available required checks pass, mergeability/conflicts are resolved, and no high-risk issue remains. Reconfirm exact head SHA immediately before squash merge.
 - All website/blog links must remain same-domain or use existing verified business contact CTAs. No external references, citations, further reading or external CTA destinations. No Markdown tables.
 - Feature branches only; never push directly to main. Verify production deployment separately after any merge.
+
+## Run log — 2026-12-07
+
+### Search Console — Web, domain property; GA4 excluded
+- Returned window: 2026-11-08 through 2026-12-04 (27 days inclusive): 30 clicks, 1,296 impressions, 2.31% CTR, average position 10.52. Connected Free plan returned no previous-period comparison; GSC data lags 2–3 days.
+- Top main-site pages: homepage 16 clicks / 250 impressions / 6.40% CTR / position 8.68; MS Galvanised Sheets 1 / 148 / 0.68% / 5.41; SS Sheets 3 / 126 / 2.38% / 8.18; MS Chequered Plate 1 / 107 / 0.93% / 4.49; Allen Bolts 1 / 92 / 1.09% / 11.22; External Circlip 1 / 74 / 1.35% / 18.45.
+- Query opportunities: “galvanised sheet” 41 impressions, position 10.44; “ms sheets” 19, position 8.58; “ms sheet” 11, position 7.82; “nylock nut” 9, position 7.33; “stellar industries pune” 9, position 10.44.
+- Device split: desktop 20 / 710 (2.82% CTR); mobile 10 / 580 (1.72% CTR); tablet 0 / 6. Domain property includes StellarForge/apps and www variants, so aggregate totals are not strictly limited to the primary website. Main-site page rows are listed separately above.
+
+### Sitewide SEO Audit — December 7
+- Sampled 25 of 49 sitemap URLs; incomplete sample, no timeout. Robots.txt found; sitemap found with 49 URLs; no robots-blocked pages.
+- 24 sampled actual pages returned HTTP 200. No missing image alt text in the sample.
+- Audit reports 24 canonical_elsewhere and 24 not_in_sitemap findings on www crawl variants; the www host serves pages while page canonicals and sitemap use non-www. Treat as a host-normalization finding, not 24 distinct content-page errors. Cloudflare redirect/rules access is required to enforce a single host.
+- Scanner reports /cdn-cgi/l/email/protection as HTTP 404, linked from three pages. This is Cloudflare email-obfuscation behavior and should not be “fixed” by removing the approved business email CTA.
+- 24 image width/height warnings remain low-priority heuristics; actual CLS field data is not available. 70 of 82 internal links were checked; 12 remain unverified.
+- Individual audit: /ms-galvanised-sheets/ is HTTP 200, indexable, self-canonical, title 59 characters, description 139 characters, 459 words, Organization/WebSite/WebPage/BreadcrumbList markup, four images with alt text. No high/medium page findings.
+- Individual audit: /ss-sheets/ is HTTP 200, indexable, self-canonical, title 52 characters, description 138 characters, 475 words, Organization/WebSite/WebPage/BreadcrumbList markup, four images with alt text. No high/medium page findings.
+- Sitemap count 49 is the repository/live audit count; Search Console sitemap submission/download state was not refreshed through a dedicated sitemap report in this run.
+
+### Monday product-led content batch — added to PR #30 branch
+- Added “Stainless Steel Sheet Finishes: 2B, No.4, Mirror and Hairline” as a distinct buyer guide. Existing blog inventory was checked: it contains a broad MS-vs-SS sheet comparison but no dedicated finish-selection guide.
+- Content uses the actual SS Sheets catalogue: grades 202/304/316, 0.5–10 mm, sizes 1219 × 2438 mm and 1500 × 3000 mm, listed ASTM A240/JIS G4304 references, and 2B/No.4/mirror (#8)/hairline finishes.
+- Added buyer-focused finish explanations, grain-direction and surface acceptance considerations, RFQ checklist and FAQs. No unsupported stock, delivery, certification, performance or price claims.
+- Added the canonical article URL to sitemap. Only same-domain product links; no external sources, citations, further-reading or external CTAs. No Markdown tables.
+- Existing PR #30 was extended to avoid opening a duplicate parallel content PR; it already contains the HR-vs-CR sheet guide and the shared sitemap/backlog edits.
+
+### Open PR merge gate — no merge today
+- PR #29: latest known head 7ff1245dcb7f27632acb24745114970806183a6e. Cloudflare bot reported deployment successful for that exact SHA, and CodeRabbit reported low risk, but independent Preview verification and all required CI/security checks remain unavailable. CodeRabbit also flagged a reporting-window day-count error in the backlog. Keep open.
+- PR #30: branch seo/ms-sheets-hr-cr-buyer-guide-20261205, now extended with this SS finish guide. Exact-head Preview and all available required checks must be re-verified after the new commit. Earlier Preview for the previous head is stale.
+- PR #31: remains open for MS Flats claim/RFQ update. Do not merge unless exact-head Preview and all available checks pass.
+- Combined statuses and pull_request workflow runs for the previously inspected PR heads #29, #30 and #31 returned empty. This means required checks are unavailable/unverified, not passed.
+- Local build/lint/tests not run in connector environment. package.json exposes build and lint scripts; no test script was listed. Do not change deployment/workflow settings.
+
+### P1/P2/P3 backlog
+- P1 — www-to-non-www redirect remains blocked pending Cloudflare access; www currently serves pages while canonical/sitemap use non-www.
+- P1 — Confirm Search Console sitemap download/submission for the latest 49-URL sitemap, including the new article route; no fresh sitemap report was available in this run.
+- P1 — Request indexing for /blog/ and recent articles manually in Search Console; connected API supports inspection, not Request Indexing.
+- P1 — Recheck older Product/Merchant/Breadcrumb rich-result failures after Google recrawls updated pages; old indexed verdicts are not live validation.
+- P2 — Prioritize MS Galvanised Sheets (148 impressions, 0.68% CTR), SS Sheets (126, 2.38%), MS Chequered Plate (107, 0.93%), Allen Bolts (92, 1.09%), External Circlip (74, 1.35%), MS Flats (70, zero clicks) and MS Sheet (63, zero clicks).
+- P2 — Continue crawl beyond 25 of 49 sitemap URLs; verify remaining internal links, older blog routes, metadata, headings, schema and canonical behavior.
+- P2 — Improve mobile snippets; mobile CTR 1.72% versus desktop 2.82% in the returned domain-property data.
+- P3 — Obtain Core Web Vitals/CLS and GA4 conversion data; unavailable through current connected sources.
+- P3 — Verify Cloudflare-managed crawler rules; account access unavailable.
+

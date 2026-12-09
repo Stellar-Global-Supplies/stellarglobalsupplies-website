@@ -257,3 +257,51 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+
+# Run log — 2026-12-09
+
+## Search Console — Web, domain property; GA4 excluded
+- Reporting window: 2026-11-09 to 2026-12-06 (latest returned reliable window; Pacific-time data lag applies).
+- 30 clicks, 1,372 impressions, 2.19% CTR, average position 10.62. Previous-period comparison unavailable on connected plan.
+- Main page leaders: homepage 16 clicks / 263 impressions / 6.08% CTR / position 8.83; SS Sheets 3/136/2.21%/8.20; MS Nylock Nut (www URL) 3/66/4.55%/7.53; Nordlock Washers 2/32/6.25%/10.00; Allen Bolts 1/96/1.04%/11.89; External Circlip 1/76/1.32%/19.57; MS Chequered Plate 1/111/0.90%/5.37; MS Galvanised Sheets 1/163/0.61%/5.17.
+- Striking-distance queries (≥5 impressions): galvanised sheet 51 impressions, position 9.08; ms sheets 19, position 8.58; ms sheet 11, position 7.82; nylock nut 9, position 7.33; stellar industries pune 9, position 10.44; galvanised sheets 5, position 4.20.
+- Device split: desktop 20/736 (2.72% CTR, position 10.38); mobile 10/630 (1.59%, position 10.95); tablet 0/6. Mobile CTR remains below desktop.
+- Domain property includes the separate StellarForge subdomain; exclude its page-level data from main-site prioritization. Aggregate property totals remain the exact connected property totals.
+
+## Sitewide audit — 2026-12-09
+- SEO Audit sampled 25 of 49 sitemap URLs; crawl incomplete, robots found, sitemap found, 0 robots-skipped.
+- 24 actual website pages returned HTTP 200. Scanner target /cdn-cgi/l/email/protection returned 404 and is linked from 3 pages; likely Cloudflare email-obfuscation scanner false positive. Preserve verified email CTA and verify in a normal browser before changing it.
+- 24 canonical_elsewhere findings: www crawler requests point to matching non-www canonicals. 24 not_in_sitemap findings are the same host-variant mismatch, not proof that canonical URLs are missing from the non-www sitemap.
+- 24 image-dimension warnings are low-priority heuristics; all sampled images have alt text. No field CLS/Core Web Vitals evidence is available; do not alter responsive image layouts blindly.
+- 70 of 82 internal links checked. Remaining crawl coverage and 12 unchecked links remain outstanding.
+
+## Sitemap and indexing
+- Main Search Console sitemap https://stellarglobalsupplies.com/sitemap.xml: 48 URLs submitted, 0 warnings, 0 errors; last downloaded 2026-12-02 00:20:42 UTC.
+- Repository public/sitemap.xml on main contains 48 URLs. PR #30 branch proposes 50 URLs but remains unmerged; do not report those proposed URLs as production.
+- Separate stellarforge.stellarglobalsupplies.com sitemap: 7 submitted, pending, 1 error; separate subdomain, excluded from main-site SEO totals.
+- URL Inspection: /blog/ remains “Discovered — currently not indexed”; MS Channels buyer guide URL is “URL is unknown to Google”, with no referring URLs or sitemap association returned by inspection. These are indexed-version inspection results, not live tests. Manual Request Indexing is unavailable through connected Search Console actions.
+- MS Galvanised Sheets and SS Sheets were previously confirmed indexed with matching canonical and Breadcrumbs PASS; do not infer Product/Merchant rich-result eligibility from Breadcrumbs alone.
+
+## PR and merge-gate reconciliation
+- GitHub confirms PR #29, #30, #31 and #32 are all open, not merged, targeting main. PR #32 is the current backlog-only branch.
+- Current recorded heads: #29 7ff1245dcb7f27632acb24745114970806183a6e; #30 28e241a7e6ffaa9a7527845a9ce59f24f911ef90; #31 2b7e7b6c32be04e65b9c51e2ebb4391cc209c114; #32 e3b06b3964563ea252370352c26c5e3daca4c211.
+- GitHub combined status and pull_request workflow-run queries returned empty for all four recorded heads. Empty results are not passing checks. No exact-head Cloudflare Preview was independently verified today.
+- Do not merge any of #29–#32 until the exact current head SHA has a completed successful Cloudflare Pages Preview that is independently inspected, all available required CI/build/lint/test/security checks pass, merge conflicts are absent, and same-domain/contact link policy is verified.
+- Package scripts include build (next build) and lint (next lint); no test script is configured. Build/lint/tests were not run in this connector environment.
+- No production deployment or Cloudflare configuration change performed.
+
+## Priority backlog
+- P1 — www-to-non-www redirect remains blocked by Cloudflare account/rules access. Preserve current canonical strategy; do not change deployment settings.
+- P1 — Manually request indexing for /blog/ and the MS Channels buyer guide after verifying production publication; connected URL Inspection does not expose Request Indexing.
+- P1 — Reconcile all open PRs #29–#32 with exact-head Preview/check evidence before any merge.
+- P2 — Highest query opportunity remains “galvanised sheet” (51 impressions, position 9.08); current MS Galvanised Sheets page has 163 impressions and 0.61% CTR. Existing snippet/content changes are in unmerged PR #30; avoid another title change until that branch is resolved.
+- P2 — SS Sheets (136 impressions, 2.21% CTR), MS Chequered Plate (111, 0.90%), Allen Bolts (96, 1.04%), External Circlip (76, 1.32%), MS Flats (71, zero clicks), MS Sheet (70, zero clicks), and Internal Circlips DIN 472 (45, zero clicks) remain optimization candidates.
+- P2 — Continue crawl beyond 25 sampled pages, check the 12 unverified internal links, review old blogs, page headings, route mapping and structured data.
+- P2 — Preserve email CTA; test scanner finding in browser before considering code changes.
+- P3 — Core Web Vitals/CLS, GA4 conversion quality and Cloudflare-managed crawler rules remain unavailable through current connected sources.
+
+## Run notes
+- Wednesday: no new blog article; content cadence remains Monday, Thursday and Saturday.
+- No product-page source changes today because #29–#31 already contain overlapping unverified content batches. Reconcile and verify those PRs before creating overlapping edits.
+- No external website links added. Main branch untouched. No merge or deployment performed.

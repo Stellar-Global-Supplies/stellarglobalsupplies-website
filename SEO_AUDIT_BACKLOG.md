@@ -278,7 +278,7 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 
 ## Sitemap and indexing
 - Main Search Console sitemap https://stellarglobalsupplies.com/sitemap.xml: 48 URLs submitted, 0 warnings, 0 errors; last downloaded 2026-12-02 00:20:42 UTC.
-- Repository public/sitemap.xml on main contains 48 URLs. PR #30 branch proposes 50 URLs but remains unmerged; do not report those proposed URLs as production.
+- Repository public/sitemap.xml on main contains 49 URLs (verified by counting <loc> entries on 2026-12-10). Search Console still reports 48 submitted URLs from its last download on 2026-12-02; these are distinct observations. PR #30 branch currently contains 51 URLs after the two buyer-guide additions and remains unmerged; do not report proposed URLs as production.
 - Separate stellarforge.stellarglobalsupplies.com sitemap: 7 submitted, pending, 1 error; separate subdomain, excluded from main-site SEO totals.
 - URL Inspection: /blog/ remains “Discovered — currently not indexed”; MS Channels buyer guide URL is “URL is unknown to Google”, with no referring URLs or sitemap association returned by inspection. These are indexed-version inspection results, not live tests. Manual Request Indexing is unavailable through connected Search Console actions.
 - MS Galvanised Sheets and SS Sheets were previously confirmed indexed with matching canonical and Breadcrumbs PASS; do not infer Product/Merchant rich-result eligibility from Breadcrumbs alone.
@@ -305,3 +305,47 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - Wednesday: no new blog article; content cadence remains Monday, Thursday and Saturday.
 - No product-page source changes today because #29–#31 already contain overlapping unverified content batches. Reconcile and verify those PRs before creating overlapping edits.
 - No external website links added. Main branch untouched. No merge or deployment performed.
+
+
+## Run log — 2026-12-10
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest returned period: 2026-11-10 through 2026-12-07 (Pacific-time dates; data lag applies).
+- 32 clicks, 1,406 impressions, 2.28% CTR, average position 10.86. Previous-period comparison unavailable on the connected Free plan.
+- Highest page opportunities: MS Galvanised Sheets 172 impressions / 1 click / 0.58% CTR / position 5.10; SS Sheets 137 / 3 / 2.19% / 8.18; MS Chequered Plate 114 / 1 / 0.88% / 5.52; Allen Bolts 100 / 1 / 1.00% / 11.74; MS Flats 74 / 0 / 7.15; MS Sheet 74 / 0 / 8.68; External Circlip DIN471 55 / 0 / 4.84; Internal Circlips DIN472 44 / 0 / 13.27.
+- Query opportunities: galvanised sheet 59 impressions, position 8.39; ms sheets 18, position 8.50; ms sheet 10, position 6.80; nylock nut 9, position 7.33; stellar industries pune 11, position 10.45; stellar global 6, position 17.00.
+- Device split: desktop 22/750 (2.93% CTR, position 10.40); mobile 10/653 (1.53%, position 11.40); tablet 0/3. Mobile CTR remains materially lower.
+- Domain-property page rows include a www URL and a StellarForge subdomain result; exclude unrelated subdomain URLs from main-site product prioritization.
+
+### Sitewide SEO Audit — 2026-12-10
+- Sampled 25 of 49 sitemap URLs; crawl incomplete, robots found, sitemap found, zero URLs skipped by robots.
+- 24 actual main-site pages returned HTTP 200. The sole sampled 404 is /cdn-cgi/l/email/protection, linked from three pages and consistent with Cloudflare email obfuscation; treat as scanner false positive and preserve the approved email CTA unless a normal-browser test proves it broken.
+- 24 canonical_elsewhere findings are www crawl variants whose canonicals point to matching non-www pages. The 24 not_in_sitemap findings likewise reflect host variants, not proof that canonical non-www URLs are missing.
+- 24 image-dimension warnings are low-priority heuristics; all sampled images have alt text. No field CLS/Core Web Vitals evidence is available.
+- 70 of 82 internal links checked; twelve remain unchecked. Complete the remaining crawl in subsequent runs.
+
+### Sitemap reconciliation
+- Live main-branch public/sitemap.xml contains 49 <loc> entries (counted from repository source today).
+- Search Console main sitemap reports 48 submitted URLs, zero warnings/errors, last downloaded 2026-12-02 00:20:42 UTC. Google has not yet confirmed the latest repository count.
+- PR #30 feature branch sitemap contains 51 <loc> entries after the guide additions; unmerged and not production.
+- Separate StellarForge sitemap: seven submitted, pending, one error; outside the main website scope.
+
+### Open PR review and remediation
+- PR #29, #30, #31 and #32 all remain open and target main. No merge performed.
+- PR #29 CodeRabbit finding verified: product-card listing description still said “Anti-slip patterned plates”. Updated it to neutral “Patterned plates for flooring and ramp applications” in the same feature branch. New commit: 0381e404b212d5c85df4237188f6ae8bf021c2da.
+- PR #30 CodeRabbit findings verified: both buyer-guide Markdown files repeated the title already supplied by frontmatter. Removed the duplicate leading H1 from both articles. Sitemap now contains 51 <loc> entries on the branch. Commits: a15887c46a5e03d8af17f4887d75a3754a0e64c2 and e43e06bfdd187213250ef36607502c4ffca7ee86.
+- PR #32 sitemap count corrected: main repository source is 49 URLs; last GSC submission is 48; PR #30 branch is 51. Do not conflate repository, GSC-submitted and unmerged feature-branch counts.
+- Exact-head Cloudflare Preview remains unverified for current PR heads. GitHub pull_request workflow-run queries returned empty for recorded heads; empty means unavailable, not passed. Build/lint/tests not run in this connector environment; no test script was identified. Do not merge.
+
+### Priority backlog
+- P1 — www-to-non-www redirect remains blocked by Cloudflare account/rules access. Do not alter canonical strategy or deployment settings blindly.
+- P1 — Check whether Google downloads the 49-URL main sitemap after its Dec 2 download; manually resubmit if needed.
+- P1 — Request indexing manually for /blog/ and the new buyer guides after production publication; connected URL Inspection does not expose Request Indexing.
+- P1 — Verify exact-head Cloudflare Pages Preview and every available required check for PRs #29–#32 before any merge.
+- P2 — Prioritize MS Galvanised Sheets (172 impressions, 0.58% CTR), SS Sheets (137, 2.19%), MS Chequered Plate (114, 0.88%), Allen Bolts (100, 1.00%), MS Flats (74, zero clicks), MS Sheet (74, zero clicks), External Circlip DIN471 (55, zero clicks) and Internal Circlips DIN472 (44, zero clicks).
+- P2 — Complete crawl beyond 25 pages and verify the twelve unchecked internal links; review remaining catalogue pages and blog routes for metadata, headings, schema and factual claims.
+- P3 — Core Web Vitals/CLS, GA4 conversion quality and Cloudflare-managed crawler rules remain unavailable.
+
+### Run notes
+- Thursday is a scheduled blog day, but PR #30 already contains two recently added buyer guides awaiting exact-head Preview. No duplicate article was created.
+- No external website links added. No direct commits to main. No Cloudflare configuration change, merge or deployment performed.

@@ -16,8 +16,6 @@ seo:
   description: "Compare listed HR and CR MS sheet options, thickness, dimensions and finishes. Use this buyer checklist to prepare a clear mild steel sheet RFQ."
 ---
 
-# HR vs CR MS Sheets: How to Specify the Right Sheet for Your RFQ
-
 Hot-rolled (HR) and cold-rolled (CR) mild steel sheets are both used in fabrication, but the correct selection depends on the component, required surface condition, dimensions and purchase specification. A useful RFQ should identify the sheet type rather than simply state “MS sheet”.
 
 Stellar Global Supplies’ MS Sheets catalogue lists HR and CR types, IS 2062, thickness from 0.8 mm to 25 mm, and 1250 × 2500 mm or custom sheet sizes. The listed surface options are mill scale and pickled & oiled. Confirm the exact grade, finish and dimensions required for the application before ordering.

@@ -17,8 +17,6 @@ seo:
   description: "Compare 2B, No.4, mirror and hairline stainless steel sheet finishes. Learn what to specify in an SS sheet RFQ."
 ---
 
-# Stainless Steel Sheet Finishes: 2B, No.4, Mirror and Hairline
-
 The finish of a stainless steel sheet affects its appearance, surface texture, cleaning approach and suitability for the intended fabrication. When preparing an enquiry, naming only the grade—such as SS 202, 304 or 316—is not enough if the drawing or project also specifies a surface finish.
 
 The Stellar Global Supplies catalogue lists stainless steel sheets in grades 202, 304 and 316, with 2B, No.4, mirror (#8) and hairline finishes. The listed thickness range is 0.5 mm to 10 mm, and listed sheet sizes are 1219 × 2438 mm and 1500 × 3000 mm. Confirm the exact combination of grade, thickness, dimensions and finish against the project specification before ordering.

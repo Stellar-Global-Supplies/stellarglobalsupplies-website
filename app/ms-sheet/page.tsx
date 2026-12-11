@@ -4,6 +4,7 @@ import ProductLandingPage, { buildMetadata, ProductPageData } from "@/components
 const product: ProductPageData = {
   slug: "ms-sheet",
   name: "MS Sheets",
+  seoTitle: "MS Sheets Supplier in Pune | HR & CR Steel Sheets",
   category: "Mild Steel",
   img: "/img/MS-Sheet.jpg",
   tagline: "MS Sheets Supplier in Pune",
@@ -31,10 +32,6 @@ const product: ProductPageData = {
         "Surface",
         "Mill Scale / Pickled & Oiled"
     ],
-    [
-        "Delivery",
-        "Pan-India from Pune"
-    ]
 ],
   applications: [
     "Body panels",
@@ -64,11 +61,11 @@ const product: ProductPageData = {
   faqs: [
     {
         "q": "What is the difference between HR and CR steel sheet?",
-        "a": "HR (Hot Rolled) sheets are produced at high temperature and have a mill scale surface \u2014 suited for structural and general fabrication. CR (Cold Rolled) sheets are processed further at room temperature for a smoother, more precise surface, used in automotive, appliance, and precision work."
+        "a": "HR (Hot Rolled) sheets are produced at high temperature and have a mill scale surface \u2014 suited for structural and general fabrication. CR (Cold Rolled) sheets are processed further at room temperature for a smoother surface, with the intended finish and dimensional requirements confirmed against the purchase specification."
     },
     {
         "q": "Do you offer shearing / cut-to-size for MS sheets?",
-        "a": "Yes, we offer shearing and cut-to-size from our Pune facility. Share your dimensions on WhatsApp and we will provide a quote."
+        "a": "The catalogue lists shearing and cut-to-size options. Share the required dimensions, tolerance, sheet type and quantity so the specific requirement can be reviewed for quotation."
     }
 ],
 };

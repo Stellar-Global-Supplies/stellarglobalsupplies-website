@@ -18,6 +18,12 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://stellarglobalsupplies.com/blog/ms-sheets-hr-vs-cr-selection-rfq-checklist-20261205/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- ── Nuts ── -->
   <url>
     <loc>https://stellarglobalsupplies.com/nylock-nuts/</loc>
@@ -261,6 +267,11 @@
   </url>
   <url>
     <loc>https://stellarglobalsupplies.com/blog/ms-channels-ismc-section-selection-rfq-checklist-20261203/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://stellarglobalsupplies.com/blog/stainless-steel-sheet-finishes-2b-no4-mirror-hairline-20261207/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

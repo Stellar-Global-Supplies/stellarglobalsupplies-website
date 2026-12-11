@@ -295,7 +295,7 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 
 ### P1/P2/P3 backlog
 - P1 — www-to-non-www redirect remains blocked pending Cloudflare access; www currently serves pages while canonical/sitemap use non-www.
-- P1 — Confirm Search Console sitemap download/submission for the latest 49-URL sitemap, including the new article route; no fresh sitemap report was available in this run.
+- P1 — Confirm Search Console sitemap download/submission for the latest 51-URL feature-branch sitemap, including both buyer guides: /blog/ms-sheets-hr-vs-cr-selection-rfq-checklist-20261205/ and /blog/stainless-steel-sheet-finishes-2b-no4-mirror-hairline-20261207/. Production main sitemap remains 49 URLs; Search Console currently reports 48 submitted URLs (last downloaded 2026-12-02).
 - P1 — Request indexing for /blog/ and recent articles manually in Search Console; connected API supports inspection, not Request Indexing.
 - P1 — Recheck older Product/Merchant/Breadcrumb rich-result failures after Google recrawls updated pages; old indexed verdicts are not live validation.
 - P2 — Prioritize MS Galvanised Sheets (148 impressions, 0.68% CTR), SS Sheets (126, 2.38%), MS Chequered Plate (107, 0.93%), Allen Bolts (92, 1.09%), External Circlip (74, 1.35%), MS Flats (70, zero clicks) and MS Sheet (63, zero clicks).

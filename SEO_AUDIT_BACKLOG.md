@@ -349,3 +349,42 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 ### Run notes
 - Thursday is a scheduled blog day, but PR #30 already contains two recently added buyer guides awaiting exact-head Preview. No duplicate article was created.
 - No external website links added. No direct commits to main. No Cloudflare configuration change, merge or deployment performed.
+
+
+## Daily SEO run — 2026-12-11
+
+### Google Search Console — Web search, domain property
+- Returned period: 2026-11-11 through 2026-12-08 (28 days); 32 clicks, 1,422 impressions, 2.25% CTR, average position 10.58. The connected Free plan returns no previous-period comparison. Data may lag 2–3 days.
+- Domain-property totals include www variants and the StellarForge subdomain; do not treat aggregate totals as exclusively the primary non-www site.
+- Main-site pages: homepage 18 clicks / 265 impressions / 6.79% CTR / position 8.50; SS Sheets 3 / 137 / 2.19% / 8.04; MS Nylock Nut www URL 3 / 71 / 4.23% / 7.61; Nordlock Washers 2 / 32 / 6.25% / 12.69; Allen Bolts 1 / 100 / 1.00% / 11.68; External Circlip 1 / 72 / 1.39% / 20.64; MS Chequered Plate 1 / 114 / 0.88% / 5.61; MS Galvanised Sheets 1 / 187 / 0.53% / 4.83.
+- Striking-distance queries (position 4–20, at least 5 impressions): “galvanised sheet” 67 impressions, position 7.72; “ms sheets” 19, position 8.11; “stellar industries pune” 11, position 10.45; “ms sheet” 10, position 6.80; “nylock nut” 10, position 7.20; “stellar global” 6, position 17.00; “galvanised sheets” 5, position 4.20.
+- Device split: desktop 22 clicks / 757 impressions / 2.91% CTR; mobile 10 / 663 / 1.51%; tablet 0 / 2. Mobile CTR is materially lower, but this aggregate is domain-property data and includes host variants.
+
+### Sitewide SEO Audit — December 11
+- Sampled 25 of 49 sitemap URLs; partial by page limit, no timeout. robots.txt and sitemap found; no robots-blocked pages.
+- 24 actual pages returned HTTP 200. All sampled images have alt text.
+- Audit reports 24 canonical_elsewhere and not_in_sitemap findings on www crawl variants. Canonicals and sitemap use non-www; www serves page content. Treat as one host-normalization issue, not 24 independent content defects. Cloudflare redirect access is required; no Cloudflare/deployment settings changed.
+- /cdn-cgi/l/email/protection returns 404 to the crawler and is linked from three pages. This is consistent with Cloudflare email obfuscation; preserve the verified business email CTA unless browser testing proves the user-facing link is broken.
+- 24 image width/height warnings are low-priority heuristics; actual CLS/Core Web Vitals were not measured. 70 of 82 internal links were checked; 12 remain unchecked.
+
+### Search Console sitemap report — December 11
+- Main sitemap https://stellarglobalsupplies.com/sitemap.xml: 48 submitted URLs, zero warnings, zero errors; last submitted 2026-09-04 and last downloaded 2026-12-02.
+- Separate StellarForge subdomain sitemap: 7 submitted URLs, pending, one error; outside the primary website SEO scope.
+- Repository main sitemap currently has 49 URLs; PR #30 feature branch has 51 URLs, including the HR-vs-CR and SS-finishes buyer guides. The main sitemap is not yet synchronized with the branch additions because PR #30 is unmerged. Do not describe 51 as production count.
+
+### PR and merge-gate reconciliation — December 11
+- PR #29 open, head 0381e404b212d5c85df4237188f6ae8bf021c2da, mergeable true. Combined status and pull_request workflow runs returned empty.
+- PR #30 open, head 8ea5ef9254d76c07dda2bdcc69341abf230a66b8, mergeable false after this run's backlog correction. CodeRabbit flagged stale sitemap wording; corrected the P1 confirmation item on the PR #30 branch to target 51 URLs and name both guide routes, while preserving historical 49-URL counts. Combined status and workflow runs for the new exact head returned empty. CodeRabbit's review limit was reached; no fresh review of the new head.
+- PR #31 open, head 2b7e7b6c32be04e65b9c51e2ebb4391cc209c114, mergeable true. Combined status and pull_request workflow runs returned empty.
+- PR #32 open, head d88fd58f9642fbb148e1632edc2d333911eb211e, mergeable true before today's backlog update. Exact-head checks must be fetched again after this update.
+- Empty statuses/workflow runs are unavailable or unverified, not passing. No exact-head Cloudflare Preview independently verified for these commits. Local build/lint not run; tests not configured in the repository evidence available to this run. Do not merge until the exact current head has a successful verified Cloudflare Pages Preview, all available required checks pass, no unresolved conflicts/high-risk issues remain, and no-external-links QA passes. Squash merge when supported; verify production separately.
+
+### P1/P2/P3 priorities
+- P1 — Resolve www-to-non-www redirect through Cloudflare; blocked by missing Cloudflare account/rules access.
+- P1 — After PR #30 is eligible and merged, confirm Google downloads the updated production sitemap and manually request indexing for /blog/ and the two buyer guides; URL Inspection API does not provide Request Indexing.
+- P1 — Recheck stale Product/Merchant/Breadcrumb rich-result verdicts after Google recrawls corrected pages; indexed verdicts are not live tests.
+- P2 — Prioritize MS Galvanised Sheets (187 impressions, 0.53% CTR), SS Sheets (137, 2.19%), MS Chequered Plate (114, 0.88%), Allen Bolts (100, 1.00%), External Circlip (72, 1.39%), MS Sheet (76, zero clicks), MS Flats (74, zero clicks), and Internal Circlips DIN 472 (43, zero clicks).
+- P2 — Complete the remaining 12 internal-link checks and extend crawl coverage beyond the 25-page sample. Verify page metadata, headings, route mapping, canonical URLs and structured data.
+- P2 — Improve mobile snippet/UX after checking the actual mobile SERP presentation; do not infer Core Web Vitals from this crawl.
+- P3 — Obtain field Core Web Vitals/CLS and GA4 conversion data when access is available; verify Cloudflare-managed crawler rules when account access is available.
+- Friday is outside the Monday/Thursday/Saturday blog cadence; no new article created. Continue existing product pages and avoid duplicate topics.

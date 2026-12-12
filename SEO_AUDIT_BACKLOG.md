@@ -214,3 +214,46 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+
+
+## Run log — 2026-12-12
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Property: sc-domain:stellarglobalsupplies.com.
+- Latest returned period: 2026-11-12 to 2026-12-09 (Pacific Time): 31 clicks, 1,455 impressions, 2.13% CTR, average position 10.65. Free plan does not provide previous-period comparison.
+- Main-site page opportunities: MS Galvanised Sheets 1 click / 199 impressions / 0.50% CTR / position 5.46; SS Sheets 3 / 141 / 2.13% / 7.94; MS Chequered Plate 1 / 115 / 0.87% / 5.48; Allen Bolts 1 / 99 / 1.01% / 11.70; External Circlip 1 / 77 / 1.30% / 19.53. Homepage 18 / 273 / 6.59% / 8.39.
+- Device split: desktop 22 / 775 (2.84% CTR); mobile 9 / 678 (1.33% CTR); tablet 0 / 2. Mobile CTR is materially lower.
+- Search Console domain property also includes apps and StellarForge subdomain impressions; page-level product opportunities above are main-site URLs. Do not attribute domain aggregate solely to the main website.
+- Opportunity query tool returned no rows at its minimum 100-impression threshold; do not infer a query winner from the overview's truncated top-query sample.
+
+### Site audit — 2026-12-12
+- SEO Audit read 25 of 49 sitemap URLs (partial sample; not whole site). Robots found; sitemap found with 49 URLs. Twenty-four actual site pages returned HTTP 200; Cloudflare email-obfuscation endpoint /cdn-cgi/l/email/protection returned 404 and was linked from three sampled pages. Preserve verified contact CTA; browser behavior not established.
+- 24 canonical-elsewhere findings on www crawl variants pointing to non-www canonicals; 24 indexable pages flagged as not in sitemap on the www variant; these are host-variant findings, not evidence that non-www canonical pages are absent from the sitemap. Verify host redirect separately.
+- 24 image-dimension findings are heuristic; all sampled images have alt text. No CLS/Core Web Vitals data is available.
+- 70 of 82 internal links checked; 12 remain unchecked. Crawl incomplete.
+- Main Search Console sitemap: 49 submitted URLs, zero warnings/errors, last downloaded 2026-12-11 13:56 UTC. Separate StellarForge subdomain sitemap: 7 URLs, pending, 1 error; exclude from main site scope.
+- GSC top pages include a www MS Nylock Nut URL alongside non-www pages, reinforcing need for www-to-non-www redirect. Cloudflare access unavailable; no redirect or deployment settings changed.
+
+### Saturday content and product-page batch — feature branch
+- Branch: seo/t-nuts-selection-guide-20261212.
+- Added product-led article content/blog/t-slot-t-nuts-roll-in-vs-drop-in-rfq-checklist-20261212.md. It covers roll-in vs drop-in selection, extrusion slot geometry, catalogue-listed 20/30/40-series compatibility, M4–M8 thread range, carbon/stainless material options, zinc/nickel finishes and an RFQ checklist. Existing sitemap inventory was reviewed; no T-nut-specific article was present. It is distinct from the existing Nylock, washer, circlip, steel-sheet, GI and MS-channel guides.
+- Refreshed app/t-nuts/page.tsx: removed unsupported claims of stocked availability, immediate dispatch, pan-India delivery, and unsubstantiated pull-out/load performance. Retained listed profile series, M4–M8, carbon/stainless material and zinc/nickel finish options, with explicit instruction to verify slot geometry and pitch. Removed FAQs asserting exact stock and dispatch.
+- Added the new canonical blog route to public/sitemap.xml; main branch sitemap has 49 URLs, feature branch has 50.
+- Internal links only: /t-nuts/, /nylock-nuts/ and /allen-bolts/. Approved business contact CTA remains supplied by the site's existing template. No external links added. No Markdown tables.
+
+### Remaining P1–P3 backlog
+- P1 — www-to-non-www redirect still blocked by Cloudflare account/rules access. Do not change deployment settings.
+- P1 — Exact-head Cloudflare Pages Preview and available required CI checks for open PRs #29–#32 remain to be verified before any merge. GitHub open-PR search on this run returned #29, #30, #31 and #32; do not assume previous heads or previews remain current.
+- P1 — Main sitemap currently has 49 URLs submitted and zero errors; after T-nut PR merges, confirm production sitemap becomes 50 URLs and Search Console downloads it.
+- P1 — Request indexing manually for /blog/ and recently published buyer guides where URL Inspection still reports unknown/discovered-not-indexed; connected actions do not expose Request Indexing.
+- P1 — Recheck old Product/Merchant/Breadcrumb rich-result failures after Google recrawl; URL Inspection reflects indexed version, not live test.
+- P2 — Highest CTR opportunities: MS Galvanised Sheets (199 impressions, 0.50% CTR), MS Chequered Plate (115, 0.87%), Allen Bolts (99, 1.01%), External Circlip (77, 1.30%), SS Sheets (141, 2.13%). Avoid duplicating existing PR changes before checking their current state.
+- P2 — Complete remaining 12 internal-link checks and crawl URLs outside the 25-page sample.
+- P2 — Confirm Cloudflare email-protection link behavior in a browser before changing approved contact links.
+- P2 — Image dimensions remain heuristic pending CLS field evidence; do not alter responsive Next Image fill layouts blindly.
+- P3 — Core Web Vitals, GA4 conversion quality and Cloudflare crawler rules unavailable from current connected data.
+
+### Verification limits
+- Blog frontmatter and links were authored to match the repository's gray-matter blog loader and link allowlist. Build/lint not run in the connector environment; package scripts include next build and next lint; no test script is defined.
+- New PR must receive exact-head Cloudflare Pages Preview success, independent preview inspection, and all available required checks before squash merge. Production deployment must be verified separately.

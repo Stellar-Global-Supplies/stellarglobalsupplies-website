@@ -257,3 +257,39 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 ### Verification limits
 - Blog frontmatter and links were authored to match the repository's gray-matter blog loader and link allowlist. Build/lint not run in the connector environment; package scripts include next build and next lint; no test script is defined.
 - New PR must receive exact-head Cloudflare Pages Preview success, independent preview inspection, and all available required checks before squash merge. Production deployment must be verified separately.
+
+
+## Run log — 2026-12-13
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Property: sc-domain:stellarglobalsupplies.com. Returned period 2026-11-14 to 2026-12-10 (Pacific Time): 31 clicks, 1,425 impressions, 2.18% CTR, average position 11.03. Previous-period comparison unavailable on the connected plan; last 2–3 days may be incomplete.
+- Main-site page opportunities: MS Galvanised Sheets 1 click / 200 impressions / 0.50% CTR / position 5.41; SS Sheets 3 / 144 / 2.08% / 8.03; MS Chequered Plate 1 / 113 / 0.88% / 5.62. Homepage 18 / 270 / 6.67% / 9.27.
+- Device split: desktop 22 / 760 (2.89% CTR); mobile 9 / 663 (1.36% CTR); tablet 0 / 2. The domain property includes the apps and StellarForge subdomains; do not attribute aggregate totals solely to the main website.
+- Opportunity-mode query report returned zero rows at its minimum 100-impression threshold. Page opportunity report returned four pages: homepage, MS Galvanised Sheets, SS Sheets and MS Chequered Plate.
+
+### Site audit — 2026-12-13
+- SEO Audit inspected 25 of 49 sitemap URLs; crawl is partial, robots and sitemap found, no robots-blocked pages. 24 actual pages returned HTTP 200.
+- One high-severity broken internal target: /cdn-cgi/l/email/protection returns 404 and is linked from three sampled pages. Likely email-obfuscation scanner behavior; preserve existing verified contact CTA pending browser validation.
+- 24 canonical-elsewhere and 24 not-in-sitemap findings are on www crawl variants whose canonical points to non-www. Treat as host-normalization findings, not 24 missing canonical pages. www-to-non-www redirect remains blocked by Cloudflare access.
+- 24 image dimension findings are heuristic; zero sampled images missing alt text. No CLS/Core Web Vitals data available. 70 of 82 internal links checked; 12 unchecked.
+- Search Console main sitemap: 49 submitted, zero warnings/errors, last downloaded 2026-12-11 13:56 UTC. StellarForge subdomain sitemap: 7 submitted, pending, 1 error; outside main-site scope.
+
+### PR #33 review correction — 2026-12-13
+- CodeRabbit identified a valid technical wording issue: initial guide and T-Nuts product copy conflated roll-in nuts with end-fed sliding nuts. Updated both the article and app/t-nuts/page.tsx: roll-in designs typically tilt through the slot opening and rotate into position; end-fed sliding nuts are distinct. Drop-in insertion remains design-dependent and must be checked against the exact profile. Compatibility qualification retained.
+- Changes committed to feature branch seo/t-nuts-selection-guide-20261212. Latest commits: 64d7f469 (article) and d81cfc53 (product page). Backlog update follows these commits.
+- No external links were added to website content; the third-party reference in CodeRabbit's review was not copied into the site.
+
+### Remaining P1–P3 backlog
+- P1 — www-to-non-www redirect remains blocked by Cloudflare account/rules access; do not alter deployment settings.
+- P1 — Verify exact-head Cloudflare Pages Preview and every available required check for all open SEO PRs before merging. Previous Preview evidence cannot be reused after a head SHA changes.
+- P1 — After PR #33 merges, confirm production sitemap updates from 49 to 50 URLs and Search Console downloads it; do not count feature-branch URLs as production.
+- P1 — Manually request indexing for /blog/ and buyer guides where URL Inspection reports unknown/discovered-not-indexed; connected actions do not expose Request Indexing.
+- P2 — Prioritize MS Galvanised Sheets (200 impressions, 0.50% CTR), MS Chequered Plate (113, 0.88%), SS Sheets (144, 2.08%) and Allen Bolts (92, 1.09%). Check existing open PRs before editing to avoid overlapping diffs.
+- P2 — Complete remaining 12 internal-link checks and crawl beyond the 25-page sample.
+- P2 — Validate email-protection endpoint in a real browser before changing contact CTAs.
+- P2 — Image-dimension warnings remain heuristic pending field CLS evidence; do not change responsive image layouts blindly.
+- P3 — Core Web Vitals, GA4 conversion quality and Cloudflare crawler-rule access remain unavailable.
+
+### Verification limits
+- PR #33 latest head must be checked after today's review corrections. Combined status and pull_request workflow-run queries for the prior head 4b265cf7 returned empty; these do not constitute passing checks. Build/lint not run; repository scripts list next build and next lint, with no configured test script identified.
+- Merge only after latest exact-head Preview success is independently verified, available checks pass, link-policy QA passes and no conflicts/high-risk issues remain. Squash merge when supported; verify production deployment separately.

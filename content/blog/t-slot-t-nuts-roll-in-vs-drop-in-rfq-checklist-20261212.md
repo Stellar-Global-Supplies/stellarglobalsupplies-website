@@ -18,9 +18,9 @@ T-slot nuts provide a threaded fixing point inside the channel of an aluminium e
 
 ## Roll-in and drop-in T-nuts
 
-**Roll-in T-nuts** are generally introduced from an open end of the extrusion slot. This approach is useful when the profile end is accessible during assembly. The position can be adjusted along the channel before the joint is tightened.
+**Roll-in T-nuts** are typically inserted by tilting the nut through the slot opening and rotating it into position. This can be useful when the extrusion end is inaccessible, provided the particular nut is designed for that slot.
 
-**Drop-in T-nuts** are designed to enter through the slot opening rather than being fed from the profile end. The exact insertion and retention mechanism depends on the nut design; check the selected part against the profile and its installation instructions.
+**Drop-in T-nuts** are placed through the slot opening in the orientation intended by their design. They are distinct from end-fed sliding nuts, which are introduced from an accessible profile end. Insertion and retention details vary by nut design; check the selected part against the profile and its installation instructions.
 
 Do not choose by the name alone. Two extrusion systems described as the same series can still use different slot widths, channel geometry or thread combinations.
 
@@ -80,7 +80,7 @@ For other fastening requirements, see the [Nylock Nuts](/nylock-nuts/) and [Alle
 
 ### Can a roll-in T-nut be installed after the extrusion frame is assembled?
 
-A roll-in design is normally fed from an accessible profile end. If the end is closed, check whether the selected T-nut design can be inserted another way; do not assume all roll-in nuts can be added through the slot opening.
+A roll-in design typically tilts through the slot opening and rotates into position. Confirm that the exact nut is designed for the profile; do not confuse it with an end-fed sliding nut.
 
 ### Can a drop-in T-nut fit every 20-series, 30-series or 40-series profile?
 

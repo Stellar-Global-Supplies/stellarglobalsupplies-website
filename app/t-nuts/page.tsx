@@ -9,7 +9,7 @@ const product: ProductPageData = {
   tagline: "T-Nut Supplier in Pune",
   headline: "T-Nuts — Roll-In & Drop-In T-Nut Supplier in Pune",
   desc: "Roll-in and drop-in T-nuts for aluminium extrusion profiles. The listing gives 20-, 30- and 40-series compatibility, M4–M8 threads, carbon steel or stainless steel, and zinc- or nickel-plated finishes; confirm profile fitment.",
-  longDesc: "T-nuts provide a threaded fixing point inside the T-slot channel of an aluminium extrusion profile. Roll-in designs are generally introduced from an accessible profile end, while drop-in designs are intended to enter through the slot opening. The correct choice depends on the extrusion's slot width and internal geometry as well as the required insertion method. The product listing describes compatibility with 20-, 30- and 40-series profiles and records M4 to M8 threads, carbon steel or stainless steel, and zinc-plated or nickel-plated finishes. Confirm the exact profile, slot dimensions, thread pitch, material and finish against the drawing before specifying.",
+  longDesc: "T-nuts provide a threaded fixing point inside the T-slot channel of an aluminium extrusion profile. Roll-in designs typically tilt through the slot opening and rotate into position; drop-in designs are placed through the opening in the orientation intended by their design. Both must be checked against the exact profile. The correct choice depends on the extrusion's slot width and internal geometry as well as the required insertion method. The product listing describes compatibility with 20-, 30- and 40-series profiles and records M4 to M8 threads, carbon steel or stainless steel, and zinc-plated or nickel-plated finishes. Confirm the exact profile, slot dimensions, thread pitch, material and finish against the drawing before specifying.",
   specs: [
     ["Type", "Roll-in / Drop-in T-nut"],
     ["Compatibility", "20-, 30- and 40-series aluminium extrusion slots (verify slot geometry)"],
@@ -35,7 +35,7 @@ const product: ProductPageData = {
   faqs: [
     {
       q: "What's the difference between roll-in and drop-in T-nuts?",
-      a: "Roll-in designs are generally fed from an accessible end of the extrusion. Drop-in designs are intended to enter through the slot opening. Confirm the insertion method for the exact T-nut and profile.",
+      a: "Roll-in designs typically tilt through the slot opening and rotate into position. Drop-in designs are placed through the opening in their intended orientation. End-fed sliding nuts are a distinct insertion type; confirm the exact nut and profile.",
     },
     {
       q: "Which extrusion profiles are listed as compatible?",

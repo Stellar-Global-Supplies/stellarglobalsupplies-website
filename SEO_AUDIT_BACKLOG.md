@@ -214,3 +214,44 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+
+
+## Run log — 2026-12-14
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Property: sc-domain:stellarglobalsupplies.com. Returned period 2026-11-16 to 2026-12-13 (Pacific Time): 27 clicks, 1,416 impressions, 1.91% CTR, average position 11.20. Previous-period comparison unavailable on connected Free plan; latest 2–3 days may be incomplete.
+- Domain property includes apps and StellarForge subdomains. Main-site top pages: homepage 15 clicks / 261 impressions / 5.75% CTR / position 10.03; SS Sheets 3 / 141 / 2.13% / 8.01; MS Nylock Nut www URL 3 / 67 / 4.48% / 7.13; Allen Bolts 1 / 89 / 1.12% / 11.33; External Circlip 1 / 79 / 1.27% / 19.10; MS Chequered Plate 1 / 117 / 0.85% / 5.46.
+- Device split: desktop 19 / 746 (2.55% CTR, position 9.73); mobile 8 / 667 (1.20% CTR, position 12.87); tablet 0 / 3. Mobile CTR is 53% below desktop.
+- Query opportunity at >=20 impressions: “galvanised sheet” 95 impressions, zero clicks, average position 6.65. This is the clearest snippet opportunity.
+- Page opportunities: homepage 15/261/5.75%/10.03; MS Galvanised Sheets 0/206/0%/5.43; SS Sheets 3/141/2.13%/8.01; MS Chequered Plate 1/117/0.85%/5.46; Allen Bolts 1/89/1.12%/11.33; External Circlip 1/79/1.27%/19.10; MS Sheet 0/73/0%/8.45; MS Nylock Nut www URL 3/67/4.48%/7.13; External Circlip DIN 471 0/61/0%/7.57; MS Flats 0/51/0%/7.82; Internal Circlips DIN 472 0/46/0%/17.00; MS Round Pipes 0/42/0%/13.48; T-Nuts 0/29/0%/10.28; MS Channels 0/28/0%/6.29.
+
+### Site audit — 2026-12-14
+- SEO Audit inspected 25 of 49 sitemap URLs (partial; not whole site). Robots found; sitemap found with 49 URLs; 24 actual pages returned HTTP 200; no robots-blocked pages.
+- High finding: /cdn-cgi/l/email/protection returns 404 and is linked from three sampled pages. Browser behavior not verified; preserve approved contact CTA pending validation.
+- 24 canonical_elsewhere findings and 24 not_in_sitemap findings are www crawl variants pointing to non-www canonical/sitemap. Treat as host-normalization findings, not missing non-www canonical pages. www redirect remains blocked by Cloudflare access.
+- 24 image dimension findings are low-priority heuristics; zero sampled images missing alt text. No CLS/Core Web Vitals measurement.
+- 70 of 82 internal links checked; 12 unchecked. Crawl incomplete.
+- Search Console main sitemap: 49 submitted URLs, zero warnings/errors, last downloaded 2026-12-11 13:56 UTC. StellarForge subdomain sitemap: 7 URLs, pending, 1 error; outside main site scope.
+
+### Monday content batch — MS Flats buyer guide
+- Existing sitemap/blog inventory reviewed: no MS Flats-specific selection/RFQ guide found. Existing MS Channels, MS Angles and MS Round Pipes topics are distinct; this article is focused on flat-bar dimensions and procurement inputs.
+- Main product page catalogue evidence: IS 2062 E250; widths 12–300 mm; thicknesses 3–50 mm; standard 6 m or cut-to-size; mill finish. Avoided repeating unsupported delivery and minimum-order claims present on main page while PR #31 is still open.
+- Added content/blog/ms-flat-bars-size-grade-length-rfq-checklist-20261214.md and one canonical route to public/sitemap.xml on feature branch seo/ms-flats-rfq-guide-20261214. Proposed sitemap count 50 vs 49 on main / Search Console submission.
+- Internal links only to MS Flats, MS Angles, MS Channels and MS Square Tubes pages. Approved business WhatsApp/email CTA retained. No external citations or outbound website links. No tables.
+
+### P1–P3 backlog
+- P1 — www-to-non-www redirect blocked by Cloudflare account/rules access; do not change deployment settings.
+- P1 — Exact-head Cloudflare Pages Preview and available required CI checks for open SEO PRs #29–#33 remain unverified. Do not merge without successful preview and checks.
+- P1 — After new guide is merged, verify production sitemap becomes 50 URLs and Search Console downloads it; do not claim publication before deployment.
+- P1 — Manually request indexing for /blog/ and recently published guides where URL Inspection warrants it; connected API does not expose Request Indexing.
+- P2 — MS Galvanised Sheets: 206 impressions, zero clicks, position 5.43; query “galvanised sheet” 95 impressions, zero clicks, position 6.65. Review title/description and snippet relevance, but avoid overlapping existing PR edits.
+- P2 — MS Flats: 51 impressions, zero clicks, position 7.82; new guide provides distinct RFQ intent. PR #31 already changes product page; do not duplicate edits.
+- P2 — Complete remaining 12 internal-link checks and crawl beyond 25-page sample.
+- P2 — Verify Cloudflare email-protection CTA behavior in browser before changing contact links.
+- P2 — Image dimension warnings remain heuristic pending CLS evidence; avoid blind layout changes.
+- P3 — Core Web Vitals, GA4 conversion quality and Cloudflare crawler rules unavailable through current connected sources.
+
+### Verification limits
+- Repository package.json exposes next build and next lint; no test script. Build/lint not run in connector environment.
+- New PR requires exact-head Cloudflare Pages Preview success, independent preview inspection, all available required checks, link-policy QA and no unresolved high-risk findings before squash merge. Verify production deployment separately.

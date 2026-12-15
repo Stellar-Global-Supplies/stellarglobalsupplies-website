@@ -10,7 +10,7 @@
 - Search Console sitemap: main non-www sitemap has 49 submitted URLs, zero warnings/errors, last downloaded 2026-12-11 13:56 UTC. Separate StellarForge subdomain sitemap has 7 submitted URLs, pending, one error; keep out of main-site reporting.
 
 ### Sitewide SEO Audit — 2026-12-15
-- Fresh audit sampled 25 of 49 sitemap URLs; crawl is incomplete by design. Robots.txt found; sitemap found; zero pages skipped by robots. 24 actual site pages in sample returned HTTP 200.
+- Fresh audit made 25 page reads: 24 of the 49 sitemap-listed URLs plus one additional off-sitemap Cloudflare email-protection endpoint discovered through a link. The crawl is incomplete by design. Robots.txt found; sitemap found; zero pages skipped by robots. All 24 sitemap-listed pages in the sample returned HTTP 200; the extra endpoint returned 404.
 - Scanner flags /cdn-cgi/l/email/protection as HTTP 404, linked from three pages. Treat as likely Cloudflare email-obfuscation crawler false positive; do not remove approved business email CTA without browser-level confirmation.
 - 24 canonical_elsewhere and 24 not_in_sitemap findings are the known www-vs-non-www crawler-host mismatch: sampled www URLs declare corresponding non-www canonicals while the production sitemap lists non-www URLs. Not 48 separate missing pages. P1 redirect remains blocked by unavailable Cloudflare account/rules access.
 - 24 images_dimension findings remain low-priority heuristics. No missing image alt attributes in sample. Do not add fixed dimensions to responsive fill/container images without CLS evidence.

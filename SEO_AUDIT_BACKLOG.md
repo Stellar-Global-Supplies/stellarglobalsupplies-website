@@ -1,3 +1,57 @@
+
+
+## Run log — 2026-12-16
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest reliable window returned: 2026-11-16 through 2026-12-13. Domain-property totals: 28 clicks, 1,504 impressions, 1.86% CTR, average position 11.11. The connected Free plan covers only the last 30 days and returned no previous-period comparison. Data may lag 2–3 days (Pacific Time).
+- The domain property contains apps.stellarglobalsupplies.com and stellarforge.stellarglobalsupplies.com. Keep these subdomains out of main-site page opportunity lists; do not mislabel domain totals as main-site-only totals.
+- Main-site top pages in returned rows: homepage 15 clicks / 279 impressions / 5.38% CTR / position 9.82; SS Sheets 3/148/2.03%/7.98; MS Nylock Nut (www URL) 3/71/4.23%/7.06; Allen Bolts 2/92/2.17%/11.29; Nordlock Washers 2/31/6.45%/14.52; External Circlip 1/87/1.15%/17.87; MS Chequered Plate 1/122/0.82%/5.57.
+- Striking-distance query: “galvanised sheet” 107 impressions, zero clicks, average position 6.37 (opportunities query tool threshold 30 impressions).
+- Main product-page opportunities: MS Galvanised Sheets 0/221/0%/5.32; SS Sheets 3/148/2.03%/7.98; MS Chequered Plate 1/122/0.82%/5.57; Allen Bolts 2/92/2.17%/11.29; External Circlip 1/87/1.15%/17.87; MS Sheet 0/75/0%/8.37; External Circlip DIN 471 0/68/0%/7.71; MS Flats 0/52/0%/8.15; Internal Circlips DIN 472 0/51/0%/17.02; MS Round Pipes 0/43/0%/13.21; Nylock Nuts 1/38/2.63%/7.00; Nordlock Washers 2/31/6.45%/14.52.
+- Device split (domain property): desktop 19/783 (2.43% CTR, position 9.75); mobile 9/718 (1.25%, position 12.61); tablet 0/3. Mobile CTR remains materially below desktop; verify actual mobile SERP and UX before attributing cause.
+
+### Sitewide SEO Audit — 2026-12-16
+- SEO Audit read 25 pages of a 49-URL sitemap; incomplete by the 25-page cap, no timeout. Robots and sitemap found; zero URLs skipped by robots.
+- 24 sitemap-listed pages in the sample returned HTTP 200. One additional off-sitemap Cloudflare email-protection endpoint returned HTTP 404 and was linked from three pages. Treat as crawler-observed email-obfuscation behavior; preserve the approved business email CTA until a normal-browser test proves it broken.
+- 24 canonical_elsewhere findings and 24 not_in_sitemap findings reflect www crawler requests versus matching non-www canonicals/sitemap entries. These are host-variant findings, not 48 separate missing pages. www-to-non-www redirect remains a Cloudflare configuration task; no account/rules access is available here.
+- All sampled images have alt text. 24 image-dimension warnings are low-priority heuristics; no field CLS/Core Web Vitals evidence is available. Do not alter responsive Next Image layouts blindly.
+- 70 of 82 internal links checked; 12 remain unchecked. Crawl does not execute JavaScript and does not measure Core Web Vitals or rankings.
+
+### MS Galvanised Sheets — page-level review
+- URL https://stellarglobalsupplies.com/ms-galvanised-sheets/ returns HTTP 200, is indexable and self-canonical. Current title: “Galvanised Sheet Supplier in Pune | Stellar Global Supplies” (59 chars). Description: 139 chars; one H1; 459 words; Organization/WebSite/WebPage/BreadcrumbList structured data; four images, all with alt text; two internal links.
+- No high or medium page-level SEO audit findings. Only the low image-dimension heuristic (4/4).
+- Catalogue evidence: IS 277/JIS G3302 listed; 0.25–3.2 mm thickness; Z120/Z180/Z275 coating designations; hot-dip/electro-galvanised options; 1220×2440 mm or custom sizes.
+- Existing page snippet already contains product, location, coating and size information. Do not make another unmeasured title rewrite. Treat 221 impressions / zero clicks / position 5.32 as a snippet/mobile-SERP experiment opportunity; measure after any single controlled change.
+
+### Sitemap status
+- Main Search Console sitemap https://stellarglobalsupplies.com/sitemap.xml: 49 submitted URLs, zero warnings/errors, last downloaded 2026-12-11 13:56 UTC.
+- Separate StellarForge sitemap: 7 URLs, pending, one error; exclude from main-site reporting.
+- Repository main sitemap and PR-branch sitemap counts must remain separately identified; do not treat unmerged guide routes as production URLs.
+
+### Open PR verification — 2026-12-16
+- PRs #29–#34 remain open. Current exact heads checked: #29 0381e404b212d5c85df4237188f6ae8bf021c2da; #30 8ea5ef9254d76c07dda2bdcc69341abf230a66b8; #31 2b7e7b6c32be04e65b9c51e2ebb4391cc209c114; #32 9b03d8d99a985cb610e3fab9c84af92c825c97d2; #33 35b5df83f56e5e6856837b59d8e50cf5fe61731e; #34 c5c09d8efc1d8aaaf001870eb901fc561405102c.
+- Combined GitHub statuses and pull_request workflow-run queries returned empty for all six exact heads. Empty is unavailable/unverified, not a pass. Build/lint were not run in this connector environment; package.json exposes next build and next lint; no test script is configured.
+- Cloudflare bot comments report successful deployments for exact heads #33 (35b5df8) and #34 (c5c09d8), including preview URLs. However, independent preview inspection could not be completed from this environment (preview hosts were inaccessible to web and direct network resolution). Treat Cloudflare bot comments as deployment evidence, but not independently verified preview content. Do not merge until the preview can be inspected and all available required checks pass.
+- #29, #30, #31 and #32 have no verified exact-head successful Cloudflare Preview evidence in the retrieved comments. Keep all six PRs open; do not merge.
+- No production deployment or Cloudflare configuration change performed. No build/lint/test claimed as passed.
+
+### P1/P2/P3 backlog
+- P1 — www-to-non-www redirect: blocked by Cloudflare account/rules access. Do not change deployment settings or canonical strategy blindly.
+- P1 — Independently inspect exact-head Cloudflare previews for #29–#34 and obtain required CI/build/lint/test/security evidence. No merge while checks are absent or preview cannot be verified.
+- P1 — Manually request indexing for /blog/ and buyer guides after publication; connected URL Inspection is read-only and cannot submit indexing requests.
+- P1 — Reinspect old Product/Merchant/Breadcrumb rich-result reports after Google recrawls corrected pages; indexed verdicts are not live validation.
+- P2 — MS Galvanised Sheets: 221 impressions, zero clicks, position 5.32; query “galvanised sheet”: 107 impressions, zero clicks, position 6.37. Current snippet already includes key catalogue facts; test mobile SERP/snippet clarity without unsupported claims or repeated title churn.
+- P2 — MS Chequered Plate (122 impressions, 0.82% CTR), SS Sheets (148, 2.03%), Allen Bolts (92, 2.17%), External Circlip (87, 1.15%), MS Sheet (75, zero clicks), External Circlip DIN 471 (68, zero clicks), MS Flats (52, zero clicks), Internal Circlips DIN 472 (51, zero clicks) and MS Round Pipes (43, zero clicks).
+- P2 — Complete 12 unchecked internal links and crawl remaining sitemap URLs beyond the 25-page cap; inspect older blogs, routes, metadata, heading hierarchy, structured data and catalogue claims.
+- P2 — Verify email-protection link in a normal browser; preserve approved business contact destination unless proven broken for users.
+- P3 — Obtain field Core Web Vitals/CLS and GA4 conversion data when connected; verify Cloudflare crawler rules with account access.
+- Wednesday is outside the Monday/Thursday/Saturday blog cadence. No new blog article created; focus remained on existing content and technical audit.
+
+### Run outcome
+- Updated this persistent backlog on the existing feature branch for PR #32; no duplicate backlog PR created.
+- No new product/content code batch was justified today: the highest-impression page already has an optimized snippet, and overlapping product changes remain in open, unverified PRs.
+- No external links added to website content; no Markdown tables added to the backlog; no commits to main; no merge or production deployment.
+
 ## Run log — 2026-12-15
 
 ### Google Search Console — Web, domain property; GA4 excluded

@@ -4,7 +4,7 @@ import ProductLandingPage, { buildMetadata, ProductPageData } from "@/components
 const product: ProductPageData = {
   slug: "ms-galvanised-sheets",
   name: "MS Galvanised Sheets",
-  seoTitle: "Galvanised Sheet Supplier in Pune | Stellar Global Supplies",
+  seoTitle: "GI & Galvanised Sheet Supplier in Pune | Stellar Global Supplies",
   category: "Mild Steel",
   img: "/img/Galvanised-Sheets.jpg",
   tagline: "Galvanised Sheet Supplier in Pune",

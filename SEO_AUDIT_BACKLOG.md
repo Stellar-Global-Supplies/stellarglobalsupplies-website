@@ -214,3 +214,44 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+## Run log — 2026-12-17
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest reliable window returned: 2026-11-17 through 2026-12-14 (28 days). Domain-property totals: 27 clicks, 1,532 impressions, 1.76% CTR, average position 11.05. The connected Free plan returned no previous-period comparison. Data may lag 2–3 days (Pacific Time).
+- The domain property includes apps.stellarglobalsupplies.com and stellarforge.stellarglobalsupplies.com. Treat totals as domain-wide; exclude those subdomains from main-site page opportunities.
+- Main-site top pages: homepage 15 clicks / 284 impressions / 5.28% CTR / position 9.39; SS Sheets 3/155/1.94%/7.68; Allen Bolts 2/92/2.17%/11.48; External Circlip 1/84/1.19%/18.01; MS Chequered Plate 1/126/0.79%/5.51.
+- Highest main-site opportunity: MS Galvanised Sheets 0 clicks / 226 impressions / 0% CTR / position 5.38. Query “galvanised sheet”: 116 impressions, zero clicks, position 6.23. Mobile domain CTR 1.10% (8/725) versus desktop 2.36% (19/804); inspect actual mobile SERP/UX before attributing cause.
+- The Free plan covers the latest 30 days; no reliable previous-period comparison is available.
+
+### URL Inspection — MS Galvanised Sheets
+- URL Inspection verdict PASS; submitted and indexed; indexing allowed; robots allowed; fetch successful; last crawl 2026-12-16 09:29 UTC; Google crawled as MOBILE.
+- Google canonical and user canonical both https://stellarglobalsupplies.com/ms-galvanised-sheets/; sitemap association present; Breadcrumb rich result PASS.
+- www homepage inspection: “Alternate page with proper canonical tag”; Google canonical is the non-www homepage. This supports canonical consolidation, not a demonstrated indexing defect. Do not change canonicals blindly.
+
+### Sitewide SEO Audit — 2026-12-17
+- SEO Audit read 25 pages of a 49-URL sitemap; incomplete by 25-page cap, no timeout. robots.txt and sitemap found; zero URLs skipped by robots.
+- Sampled sitemap pages returned HTTP 200. The only broken target is /cdn-cgi/l/email/protection (404 to crawler, linked from three pages); treat as Cloudflare email-obfuscation crawler behavior and preserve the existing verified contact CTA until normal-browser verification.
+- Audit reported 24 canonical_elsewhere and 24 not_in_sitemap findings on www crawler URLs, but URL Inspection confirms Google's non-www canonical for the homepage and the product page has a matching non-www canonical and sitemap entry. These findings are host-variant observations, not 48 independent page defects. A www redirect may improve host consistency but Cloudflare configuration access is unavailable; do not alter settings.
+- All sampled images have alt text. The 24 image width/height warnings are low-priority heuristics; no field CLS/Core Web Vitals data. 70 of 82 internal links checked; 12 remain unchecked.
+- Main Search Console sitemap: 49 submitted URLs, zero warnings/errors; last downloaded 2026-12-11 13:56 UTC. Separate StellarForge sitemap: seven URLs, pending, one error; outside the primary website scope.
+
+### Thursday content decision and product-page change
+- Existing sitemap already contains the GI sheets selection guide (published route gi-sheets-selection-guide-thickness-coating-size-20261130), plus MS-vs-SS sheet selection and other sheet guides. No new Thursday blog was created because another GI/galvanised sheet guide would risk topic duplication.
+- The MS Galvanised Sheets product page has a 59-character title “Galvanised Sheet Supplier in Pune | Stellar Global Supplies”, 139-character meta description, self-canonical, one H1, 459 words, and Breadcrumb structured data. URL Inspection confirms it is indexed and crawled successfully.
+- Created a feature-branch-only title test: “GI & Galvanised Sheet Supplier in Pune | Stellar Global Supplies”. This adds the common GI term while retaining the primary galvanised-sheet intent and business/location context. Treat as a controlled snippet experiment, not a guaranteed CTR improvement. Do not merge without exact-head preview and checks.
+
+### PR and merge-gate status
+- Six existing PRs remain open: #29–#34. Changed-file inspection shows #29 touches components/Products.tsx; #30 touches MS Sheet and two sheet guides; #31 touches MS Flats; #32 only the backlog; #33 T-Nuts; #34 MS Flats guide. No existing PR changes app/ms-galvanised-sheets/page.tsx.
+- GitHub pull_request workflow-run lookup returned zero runs for all six recorded PR head SHAs. Empty workflow results are unavailable/unverified, not passed.
+- Cloudflare exact-head preview comments exist for #33 (35b5df8) and #34 (c5c09d8), but independent preview verification is still required. Other PRs have no confirmed exact-head preview evidence in this run. Do not merge while required checks are unavailable.
+- Build and lint are defined as next build and next lint in package.json; neither was run in the connector environment. No test script is configured.
+- New branch: seo/gi-sheet-title-ctr-refresh-20261217. Change is limited to the MS Galvanised Sheets SEO title plus this backlog entry. No external links added; no main-branch writes.
+
+### Priority backlog
+- P1 — Independently verify exact-head Cloudflare Pages Preview and all available required checks for PRs #29–#34 and the new title-test PR before merging.
+- P1 — Check www-to-non-www redirect with Cloudflare account access; Google already selects the non-www canonical on inspected URLs, so avoid unnecessary canonical edits.
+- P2 — Measure the MS Galvanised Sheets title experiment after publication and recrawl; current baseline is 226 impressions, zero clicks, position 5.38.
+- P2 — Optimize SS Sheets (155 impressions), MS Chequered Plate (126), Allen Bolts (92), External Circlip (84), MS Sheet (75), External Circlip DIN 471 (69), MS Nylock Nut (65), Internal Circlips DIN 472 (54), and MS Flats (53) using page-specific evidence.
+- P2 — Complete 12 unchecked internal-link checks and extend the crawl beyond the 25-page cap.
+- P3 — Obtain field Core Web Vitals/CLS and verify email CTA behavior in a normal browser; no Cloudflare configuration changes without access.

@@ -482,3 +482,44 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2 — Improve mobile snippet/UX after checking the actual mobile SERP presentation; do not infer Core Web Vitals from this crawl.
 - P3 — Obtain field Core Web Vitals/CLS and GA4 conversion data when access is available; verify Cloudflare-managed crawler rules when account access is available.
 - Friday is outside the Monday/Thursday/Saturday blog cadence; no new article created. Continue existing product pages and avoid duplicate topics.
+
+
+## Run log — 2026-12-19
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest reliable seven-day window: 2026-12-09–2026-12-15 — 2 clicks, 395 impressions, 0.51% CTR, average position 10.24. Previous 2026-12-02–2026-12-08 — 3 clicks, 385 impressions, 0.78% CTR, average position 12.04. Clicks −33.3%, impressions +2.6%, CTR −0.27 percentage points; average position improved by 1.80.
+- Data window ends Dec 15 to allow Search Console's 2–3 day reporting lag. Domain property includes apps and StellarForge subdomains; do not treat domain totals as main-site-only.
+- Page opportunities (clicks / impressions / CTR / position): homepage 1/71/1.41%/10.87 (previous 3/67/4.48%/10.31); MS Galvanised Sheets 0/65/0%/6.14 (previous 0/76/0%/3.72); SS Sheets 0/35/0%/6.26 (previous 0/29/0%/8.90); External Circlip DIN 471 0/23/0%/13.61 (previous position 3.81); External Circlip 0/20/0%/4.95 (previous position 25.21); Internal Circlips DIN 472 0/20/0%/19.80 (previous position 2.50); Allen Bolts 1/20/5.00%/9.20 (previous 0/29/0%/16.48); MS Channels 0/18/0%/12.00; MS Flats 0/12/0%/15.33.
+- Striking-distance query: galvanised sheet — 52 impressions, zero clicks, average position 4.13 (previous 39 impressions, position 4.59). Monitor the existing GI title test; avoid repeated title edits.
+- Device split: desktop 1/200 (0.50%, position 8.03); mobile 1/194 (0.52%, position 12.51); tablet 0/1. The earlier apparent large mobile CTR gap is not present in this seven-day sample; sample sizes are small.
+
+### Sitewide SEO Audit — December 19
+- SEO Audit sampled 25 of 49 sitemap URLs (incomplete by 25-page cap), robots.txt found, sitemap found, zero robots-blocked pages. All 24 actual pages in sample returned HTTP 200; the additional /cdn-cgi/l/email/protection target returned 404 and is linked from three pages. Preserve the approved business email CTA pending normal-browser verification; likely Cloudflare email obfuscation behavior.
+- No missing image alt attributes in the sample. 24 image width/height warnings remain low-priority heuristics; field CLS/Core Web Vitals were not measured.
+- 24 canonical_elsewhere and 24 not_in_sitemap findings arise because the crawler follows www URLs while canonical and sitemap use non-www. Treat these as host-normalization signals, not 48 independent page defects. Cloudflare www-to-non-www redirect remains blocked by missing Cloudflare account/rules access.
+- 70 of 82 internal links were checked; 12 remain unchecked. Extend crawl coverage beyond the 25-page sample.
+
+### Search Console sitemap status
+- Main sitemap https://stellarglobalsupplies.com/sitemap.xml: 49 submitted, zero warnings, zero errors; last downloaded 2026-12-11 13:56 UTC.
+- Separate stellarforge.stellarglobalsupplies.com sitemap: 7 submitted, pending, one error; separate subdomain, outside main website scope.
+- Repository next-sitemap.config.js uses canonical non-www host and trailing slashes. Main-site sitemap count is 49; do not mix StellarForge sitemap into this count.
+
+### Saturday content/QA batch — PR #34
+- Existing CodeRabbit review identified a duplicate Markdown H1 in content/blog/ms-flat-bars-size-grade-length-rfq-checklist-20261214.md. Blog loader renders the frontmatter title as page H1. Removed redundant body H1, preserving frontmatter title and article content.
+- Retained catalogue-backed details only: IS 2062 E250, 12–300 mm width, 3–50 mm thickness, standard 6 m lengths and mill finish. Availability and exact combinations remain subject to confirmation.
+- Existing product links are same-domain. Existing WhatsApp and verified business email CTAs retained. No external reference links, sources or further-reading links introduced; no tables.
+
+### PR inventory and merge gates
+- Seven open SEO PRs remain: #29–#35. Existing PRs reused; no duplicate PR opened.
+- PR #35 has a Cloudflare bot success comment for exact head 6be7b1ef3ecd28b64990462012848842350cf7f1, but CodeRabbit notes draft PRs are not automatically reviewed. Deployment success is not independent preview inspection or passing CI. Keep draft until review/check gates are satisfied.
+- PR #34 contains the duplicate-H1 correction. Re-fetch exact head SHA, Cloudflare Preview comment and available statuses/workflow runs after this commit.
+- Empty/unavailable statuses and workflow runs are not passing. package.json exposes next build and next lint; no test script is configured. Build/lint not run in this connector environment.
+- Do not merge unless exact current PR head has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no unresolved conflicts/high-risk issues remain, and link policy passes. Squash merge when supported. Verify production separately.
+
+### P1/P2/P3 priorities
+- P1 — www-to-non-www redirect remains blocked pending Cloudflare account/rules access; no deployment or workflow settings changed.
+- P1 — independently verify exact-head Cloudflare Previews and available CI/security/build/lint checks for each open PR; empty status results are not success.
+- P2 — prioritize MS Galvanised Sheets, SS Sheets, External Circlip DIN 471, External Circlip, Internal Circlips DIN 472, Allen Bolts, MS Channels and homepage using fresh query/page data. Monitor GI title test without repeated title changes.
+- P2 — complete 12 unchecked internal-link checks and extend crawl beyond 25 sampled pages; review remaining product routes and older blogs for titles, descriptions, headings, canonicals, schema, route mapping and unsupported claims.
+- P2 — recheck indexed rich-result verdicts after Google recrawls; URL Inspection is indexed-version data, not a live rich-results test.
+- P3 — obtain field Core Web Vitals/CLS data and verify Cloudflare-managed crawler rules when access is available. GA4 remains unconnected.

@@ -16,7 +16,6 @@ seo:
   description: "Review listed MS flat-bar widths, thicknesses, IS 2062 E250 grade and length options. Confirm dimensions and specification before quotation."
 ---
 
-# MS Flat Bars: Size, Grade, Length and RFQ Checklist
 
 MS flat bars are rectangular mild-steel sections used in fabrication, brackets, machine components and general industrial work. A useful purchase enquiry identifies the required width, thickness, grade, length and quantity rather than relying on the description "MS flat" alone.
 

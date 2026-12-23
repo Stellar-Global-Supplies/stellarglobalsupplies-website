@@ -523,3 +523,44 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2 — complete 12 unchecked internal-link checks and extend crawl beyond 25 sampled pages; review remaining product routes and older blogs for titles, descriptions, headings, canonicals, schema, route mapping and unsupported claims.
 - P2 — recheck indexed rich-result verdicts after Google recrawls; URL Inspection is indexed-version data, not a live rich-results test.
 - P3 — obtain field Core Web Vitals/CLS data and verify Cloudflare-managed crawler rules when access is available. GA4 remains unconnected.
+
+
+## Run log — 2026-12-23
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Reporting window: 2026-11-24–2026-12-20 (latest reliable period returned; data may lag 2–3 days Pacific Time). Totals: 21 clicks, 1,564 impressions, 1.34% CTR, average position 11.05. Connected Free plan covers the last 30 days and returned no previous-period totals.
+- Domain totals include apps.stellarglobalsupplies.com and stellarforge.stellarglobalsupplies.com; do not label them main-site-only. Main-site page opportunities: homepage 9/281/3.20%/9.52; MS Galvanised Sheets 0/227/0%/5.30; SS Sheets 2/134/1.49%/8.27; MS Chequered Plate 1/129/0.78%/5.29; Allen Bolts 3/96/3.12%/11.81; External Circlip 1/78/1.28%/15.47; External Circlip DIN 471 0/74/0%/7.78; MS Flats 0/64/0%/9.16; Internal Circlips DIN 472 0/56/0%/15.09; MS Sheet 0/53/0%/9.58; MS Channels 0/49/0%/9.63; MS Round Pipes 0/41/0%/13.32; MS Square Tubes 0/22/0%/19.59; T-Nuts 0/22/0%/12.45.
+- Query opportunity “galvanised sheet”: 139 impressions, zero clicks, position 5.51. Main page remains the clearest snippet/intent opportunity. Do not repeatedly change its title without measuring a controlled experiment.
+- Device split: desktop 17/831 (2.05% CTR, position 9.76); mobile 4/730 (0.55%, position 12.53); tablet 0/3. Mobile is materially weaker, but low click volume does not establish the cause.
+
+### Sitewide SEO Audit — 2026-12-23
+- Audit read 25 of 49 sitemap URLs, incomplete by page cap; robots found; sitemap found; zero robots-skipped URLs.
+- 24 sampled sitemap pages returned HTTP 200. One additional Cloudflare email-protection endpoint /cdn-cgi/l/email/protection returned 404 and is linked from three pages. Treat as crawler-observed email-obfuscation behavior; preserve approved email CTA until normal-browser testing proves it broken.
+- High findings are the same email-protection endpoint 404 (one endpoint, three linking pages), not three broken product routes.
+- 24 image width/height heuristic findings, no missing alt attributes in sample. No field CLS/Core Web Vitals evidence; do not alter responsive image layouts blindly.
+- 70 of 82 internal links checked; 12 remain unchecked. Crawl is incomplete and does not run JavaScript or measure Core Web Vitals.
+- Host/canonical findings are not returned in this audit's current rules; prior www/non-www mismatch remains a redirect verification task, not a reason to change canonical strategy.
+
+### Catalogue and content inventory
+- Read components/Products.tsx on main. Catalogue lists 8 Mild Steel, 6 Stainless Steel and 17 Industrial Fasteners products. Allen Bolts is a listed product, described as socket-head cap screws for tight-space fastening. Existing sitemap already contains an Allen Bolts vs Hex Bolts selection guide dated 2026-11-28; avoid a duplicate Allen-bolt comparison article.
+- Wednesday is outside the Monday/Thursday/Saturday blog cadence. No new blog created. Existing overlapping GI, sheet and Allen/hex bolt guides remain in inventory.
+- Catalogue card descriptions include unqualified performance language (e.g. anti-slip, superior corrosion resistance, vibration-proof); future copy should stay within verified specifications and not amplify claims without evidence.
+
+### Open PR and merge verification
+- Open SEO PRs found: #29–#35. All seven remain open and mergeable; #35 remains draft. Current heads: #29 0381e404b212d5c85df4237188f6ae8bf021c2da; #30 8ea5ef9254d76c07dda2bdcc69341abf230a66b8; #31 2b7e7b6c32be04e65b9c51e2ebb4391cc209c114; #32 c5e4c88a7d1dc6ea9c088fc7c7d81c52a7c69967; #33 35b5df83f56e5e6856837b59d8e50cf5fe61731e; #34 a3f624a21e2737ebd5b0ca07278003b1b1fe308e; #35 6be7b1ef3ecd28b64990462012848842350cf7f1.
+- Combined GitHub statuses and pull_request workflow runs returned empty for all seven exact heads. Empty means unavailable/unverified, not passing.
+- Cloudflare bot comments report successful deployments for exact heads #34 (a3f624a) and #35 (6be7b1e). Direct preview opens were attempted for both exact-head preview URLs; both were inaccessible to the web inspection environment. Deployment success is not independent preview verification.
+- PR #35 is draft; CodeRabbit explicitly says draft PRs are not auto-reviewed. Do not mark ready until checks are available and preview can be verified. PR #32 remains the backlog-only PR; append this run to its existing branch, do not open another backlog PR.
+- Build/lint not run in this connector environment; repository scripts include next build and next lint; no test script is configured. No merge; no production deployment claimed.
+
+### P1/P2/P3 backlog
+- P1 — Verify www-to-non-www redirect with Cloudflare account/rules access; do not alter deployment settings or canonical strategy blindly.
+- P1 — Independently inspect exact-head Cloudflare previews and obtain available required CI/build/lint/test/security checks for PRs #29–#35. Keep all open until gates pass.
+- P1 — Verify Cloudflare email-protection link in a normal browser; preserve existing business email CTA meanwhile.
+- P2 — MS Galvanised Sheets (227 impressions, zero clicks, position 5.30; query galvanised sheet 139, zero clicks, position 5.51), MS Chequered Plate, SS Sheets, Allen Bolts, External Circlip DIN 471, External Circlip, MS Flats, Internal Circlips DIN 472, MS Sheet, MS Channels and MS Round Pipes.
+- P2 — Complete 12 unchecked internal links and crawl remaining sitemap URLs beyond the 25-page cap; continue checking page metadata, headings, canonical, structured data and old product claims.
+- P3 — Obtain field Core Web Vitals/CLS and GA4 conversion data when connected; mobile UX needs actual page testing before causal changes.
+
+### Run outcome
+- Updated persistent backlog on existing feature branch for PR #32 only. No production code change justified today; the strongest product query already has a page and a distinct existing guide, and all related changes remain in open PRs awaiting preview/check verification.
+- No external links added to website content; no Markdown tables; no direct commits to main; no merge or production deployment.

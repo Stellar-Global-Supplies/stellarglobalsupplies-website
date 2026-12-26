@@ -214,3 +214,45 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - No outbound reference/citation/further-reading links in blogs or website content. Internal Stellar Global Supplies URLs and approved verified email/WhatsApp contact destinations only.
 - Commit only on feature branches; never push directly to main.
 - Merge only after the exact PR head SHA has a successful and independently verified Cloudflare Pages Preview, all available required checks pass, no conflicts/high-risk issues remain, and link-policy QA is complete. Squash merge when supported. Verify production separately and do not claim it deployed without evidence.
+
+
+## Run log — 2026-12-26
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest selected finalized 7-day window: 2026-12-16 to 2026-12-22; previous comparison: 2026-12-09 to 2026-12-15. Search Console lag allowance applied.
+- Domain totals: 3 clicks, 381 impressions, 0.79% CTR, average position 8.20. Previous: 2 clicks, 395 impressions, 0.51% CTR, position 10.24. Clicks +50%; impressions -3.5%; CTR +0.28 percentage points; average position improved by 2.04.
+- Domain property includes subdomains; do not treat these as main-site-only totals. GA4 not queried.
+- Device split: desktop 3 clicks / 227 impressions / 1.32% CTR / position 8.95; mobile 0 / 154 / 0% / position 7.09.
+- Main-site page opportunities (2026-12-16–22): homepage 1/65/1.54%/7.38; MS Angles www URL 0/62/0%/6.08; SS Sheets 1/37/2.70%/8.57; MS Chequered Plate 0/29/0%/4.24; MS Sheet 0/20/0%/9.45; External Circlip DIN 471 0/19/0%/9.58; MS Flats 0/18/0%/10.44; External Circlip 0/17/0%/14.71; Allen Bolts 1/14/7.14%/7.93; Internal Circlips DIN 472 0/12/0%/12.67; MS Channels 0/10/0%/10.50.
+- Query opportunities for 7-day window at >=10 impressions and positions 4–20: none returned. Do not reuse older query counts.
+- Latest 28-day SyncMetrics Free-plan view (2026-11-26–2026-12-22): 17 clicks, 1,544 impressions, 1.10% CTR, average position 11.33; no previous period available. Query opportunities at >=5 impressions: “galvanised sheet” 138 impressions, 0 clicks, position 5.40; “nylock nut” 12/0/7.42; “stellar industries pune” 11/0/10.64. Other rows had fewer impressions.
+
+### Fresh site audit — December 26
+- SEO Audit read 25 of 49 sitemap URLs; partial by page cap, not timeout. Robots.txt and sitemap found; zero robots skips.
+- High severity crawler-visible 404: /cdn-cgi/l/email/protection, linked from three crawled pages. Repository footer contains a direct mailto address; no matching literal Cloudflare endpoint in Footer.tsx. Preserve the email CTA until normal-browser test proves it broken.
+- Medium: 24 canonical_elsewhere findings; crawler requested www pages while repository metadata and sitemap use non-www. Treat as host-normalization issue, not 24 separate page failures.
+- Low: 24 image width/height heuristic warnings; zero missing alt attributes.
+- Internal links checked: 70/82; 12 remain unchecked. Audit is incomplete; no orphan-page conclusion.
+- URL Inspection: https://www.stellarglobalsupplies.com/ms-angles/ is indexed with Google-selected canonical still on www, while user canonical is non-www; crawl successful, mobile, last crawled 2026-12-24. This is a confirmed canonical conflict and stronger evidence than the generic audit count. MS Galvanised Sheets www URL is an alternate page with proper non-www canonical; last indexed crawl 2026-09-20. Cloudflare redirect is needed to make host behavior consistent.
+
+### Repository review and change — MS Angles
+- Reviewed components/Products.tsx, components/Footer.tsx, app/layout.tsx, package.json, next.config.js, public/_redirects, public/sitemap.xml and app/ms-angles/page.tsx.
+- Catalogue and page source list IS 2062 E250, equal/unequal leg sections, 20×20×3 mm to 200×200×20 mm, standard 6 m / 12 m or cut-to-size requirements, mill finish/painted. These are catalogue-listed details, not a guarantee of availability.
+- P2 safe content correction committed on feature branch seo/ms-angles-claims-rfq-refresh-20261226 (commit e54194bb5949e810e0c6d25e5eea05414a47c2e7): removed unsupported “stocks comprehensive range”, “ships pan-India”, “preferred choice”, “stocked ex-Pune”, and unconditional cut-to-size / custom-grade supply wording; removed the unsupported delivery spec row; rewrote long description and FAQs as catalogue-listed details subject to confirmation. No route or canonical changed.
+- No external links added. No unsupported certification, stock, price, performance or delivery promises introduced.
+- package.json defines next build and next lint; no test script configured. Build/lint not run in connector environment.
+
+### Existing PR review
+- Seven SEO PRs #29–#35 remain open; PR #35 is draft. All listed as mergeable in the current open-PR listing.
+- PR #32 head 207d643d80dd9e6a2d2274ef94c8d68b36da50e7 has no combined statuses and no pull_request workflow runs. No merge.
+- No PR merge attempted: exact-head Cloudflare preview and all required checks not independently verified.
+
+### Updated P1–P3 backlog
+- P1: Resolve confirmed www/non-www canonical conflict for MS Angles and host redirect/content parity in Cloudflare; obtain Cloudflare access. Do not change deployment settings without access/approval.
+- P1: Verify email CTA in normal browser; crawler's /cdn-cgi endpoint is not sufficient evidence to remove mailto.
+- P1: Exact-head Cloudflare preview plus available CI/build/lint/security checks required for each existing PR before merge.
+- P2: Optimize MS Chequered Plate (29 impressions, position 4.24, zero clicks), SS Sheets (37, position 8.57, one click), MS Angles (www URL 62, position 6.08, zero clicks), MS Sheet, External Circlip DIN 471, MS Flats, External Circlip, Allen Bolts, Internal Circlips DIN 472 and MS Channels.
+- P2: Review query “galvanised sheet” (138 impressions, position 5.40) without another repetitive title rewrite; investigate snippet and canonical page parity.
+- P2: Complete 12 unchecked internal links and crawl remaining 24 sitemap URLs.
+- P3: Measure field Core Web Vitals/CLS; investigate mobile CTR with larger samples. GA4 remains unconnected/not queried.
+

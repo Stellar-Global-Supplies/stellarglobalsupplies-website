@@ -256,3 +256,44 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2: Complete 12 unchecked internal links and crawl remaining 24 sitemap URLs.
 - P3: Measure field Core Web Vitals/CLS; investigate mobile CTR with larger samples. GA4 remains unconnected/not queried.
 
+
+
+## Run log — 2026-12-27
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest reliable 7-day comparison: 2026-12-17–2026-12-23 — 3 clicks, 364 impressions, 0.82% CTR, average position 8.77. Previous 2026-12-10–2026-12-16 — 3 clicks, 403 impressions, 0.74% CTR, position 10.09. Clicks unchanged; impressions −9.7%; CTR +0.08 percentage points; average position improved by 1.32.
+- Device split: desktop 3/214 (1.40% CTR, position 9.95); mobile 0/150 (0% CTR, position 7.10). Small sample; investigate mobile snippet/UX without assuming cause.
+- Main-site page opportunities: homepage 2/66/3.03%/7.50 (previous 1/76/1.32%/10.20); SS Sheets 0/37/0%/7.41; MS Chequered Plate 0/24/0%/4.46; MS Sheet 0/19/0%/10.05; External Circlip DIN 471 0/18/0%/10.00; External Circlip 0/17/0%/14.71; MS Flats 0/17/0%/12.18; Allen Bolts 1/15/6.67%/7.33; MS Channels 0/8/0%/7.62; MS Round Pipes 0/7/0%/15.43; SS Round Bars 0/6/0%/6.50; T-Nuts 0/5/0%/13.40.
+- Only query meeting the configured >=5-impression and position 4–20 opportunity threshold: “ss sheet” — 6 impressions, zero clicks, position 8.17. Do not overstate low-volume query data.
+
+### Fresh site audit — 2026-12-27
+- SEO Audit read 25 of 49 sitemap URLs; crawl is incomplete, no timeout. robots.txt found, sitemap found, 49 URLs, zero robots-blocked pages.
+- Sampled actual pages returned HTTP 200. Cloudflare email-protection endpoint /cdn-cgi/l/email/protection returned 404 and is linked from three pages; preserve the approved email CTA pending browser verification.
+- High findings: one scanner-visible broken internal endpoint (same Cloudflare email-obfuscation path). Medium: 24 canonical-to-other-host findings, primarily www requests declaring corresponding non-www canonicals. Low: 24 image width/height heuristic findings and 24 pages flagged as not in sitemap from the www/non-www crawl perspective. No missing image alt text in sampled pages.
+- Internal-link checking is incomplete: 70 of 82 links checked in this audit sample. Audit reads without JavaScript and is not a full-site crawl or Core Web Vitals test.
+
+### Search Console URL Inspection and sitemap
+- /ms-angles/ www URL is indexed, last crawled 2026-12-24 by Googlebot Smartphone; Google-selected canonical is https://www.stellarglobalsupplies.com/ms-angles/ while user canonical is non-www. This is direct evidence of a canonical conflict for this page; URL Inspection is indexed-version data, not a live test.
+- /ms-galvanised-sheets/ www URL is an alternate with proper canonical; Google and user canonical both select non-www. Its last indexed crawl is 2026-09-20, so the inspection is stale.
+- Main sitemap: 49 URLs submitted, zero warnings/errors, last downloaded 2026-12-21. Separate StellarForge subdomain sitemap has 7 submitted URLs, pending, 1 error; exclude it from main-site reporting.
+
+### Product catalogue and live content evidence
+- Repository components/Products.tsx lists 8 Mild Steel, 6 Stainless Steel and 17 Industrial Fastener items (31 total). Product card copy includes claims such as anti-slip, superior corrosion resistance and vibration-proof; do not extend these claims without evidence.
+- Public www MS Angles page still displays older stock, pan-India delivery and preferred-choice claims, while the non-www version presents a more cautious RFQ-led page. The current PR #36 branch source has already removed unsupported stock/delivery promises, but its changes are not yet merged/verified in production.
+- Public www MS Galvanised Sheets page still displays immediate-dispatch, certification/inspection and pan-India delivery promises; non-www page is more conservative and includes listed specs/FAQs. Host normalization is therefore a priority; verify redirect and canonical parity before making further content edits.
+- Public www MS Channels page still includes ex-stock, full-range stock and pan-India delivery wording. Confirm catalogue and current PR/branch state before modifying; avoid duplicate work if an existing branch already addresses it.
+
+### PR and verification state
+- Existing open PRs: #29, #30, #31, #32, #33, #34, #35 and #36. PR #36 is the current MS Angles claims correction; keep it draft until checks and exact-head Preview are available.
+- PR #36 head SHA checked this run: c0f465e566a0f9d9b78ab6b8db8778dcc54c1a06. Combined commit statuses: none; pull_request workflow runs: none; submitted reviews: none; inline review threads: none. These are unavailable/missing checks, not passes.
+- package.json defines next build and next lint; they were not run. No test script is configured. Cloudflare Preview was not independently verified. Do not merge.
+- No production deployment is claimed. No direct main commit and no website content external links added.
+
+### Updated priorities
+- P1 — Verify/configure www-to-non-www redirect and ensure canonical parity across all pages. Cloudflare account/rules access is still required; do not change deployment/workflow settings.
+- P1 — Keep PR #36 open/draft until exact-head Cloudflare Preview is verified and all available required checks pass.
+- P1 — Verify MS Channels existing PR/branch state before any further edits; public www content still contains unsupported stock/delivery claims.
+- P2 — Improve SS Sheets, MS Chequered Plate, MS Sheet, External Circlip DIN 471, External Circlip, MS Flats, Allen Bolts and MS Channels based on current page/query evidence.
+- P2 — Finish 12 remaining internal-link checks and crawl the 24 sitemap URLs outside the 25-page audit sample.
+- P2 — Review image dimensions only with layout/CLS evidence; all sampled images have alt text.
+- P3 — Core Web Vitals/CLS and GA4 conversion data remain unavailable through connected sources.

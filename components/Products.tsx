@@ -16,12 +16,12 @@ const CATEGORIES = [
     products: [
       { name: "MS Angles",           slug: "ms-angles",           img: "/img/MS-Angles.jpg",       desc: "Versatile angular sections for structural frameworks." },
       { name: "MS Flats",           slug: "ms-flats",            img: "/img/MS-Flats.jpg",        desc: "Precision-rolled flat bars for fabrication needs." },
-      { name: "MS Round Pipes",           slug: "ms-round-pipes",      img: "/img/MS-Round-Pipes.jpg",  desc: "Seamless round pipes for fluid & structural use." },
+      { name: "MS Round Pipes",           slug: "ms-round-pipes",      img: "/img/MS-Round-Pipes.jpg",  desc: "ERW and seamless mild steel round pipes for fluid and structural requirements." },
       { name: "MS Sheet",           slug: "ms-sheet",            img: "/img/MS-Sheet.jpg",        desc: "Hot-rolled sheets for industrial fabrication." },
       { name: "MS Square Tubes",           slug: "ms-square-tubes",     img: "/img/Square-Tubes.jpg",    desc: "Hollow square sections for construction & furniture." },
       { name: "MS Channels",           slug: "ms-channels",         img: "/img/Channels.jpg",        desc: "C-section channels for beams and support structures." },
-      { name: "MS Chequered Plate",           slug: "ms-chequered-plate",  img: "/img/Chequered-plate.jpg", desc: "Anti-slip patterned plates for flooring & ramps." },
-      { name: "MS Galvanised Sheets",           slug: "ms-galvanised-sheets",img: "/img/Galvanised-Sheets.jpg",desc: "Zinc-coated sheets for superior corrosion resistance." },
+      { name: "MS Chequered Plate",           slug: "ms-chequered-plate",  img: "/img/Chequered-plate.jpg", desc: "Raised diamond or lentil pattern plates for flooring, ramps and stair treads." },
+      { name: "MS Galvanised Sheets",           slug: "ms-galvanised-sheets",img: "/img/Galvanised-Sheets.jpg",desc: "Galvanised sheets in listed thickness and coating options." },
     ],
   },
   {
@@ -35,7 +35,7 @@ const CATEGORIES = [
       { name: "SS Flats",           slug: "ss-flats",      img: "/img/SS-Flats.jpg",      desc: "Polished SS flat bars for food & pharma industries." },
       { name: "SS Round Bars",           slug: "ss-round-bars", img: "/img/SS-Round-Bars.jpg", desc: "Solid round bars for machining & fabrication." },
       { name: "SS Round Pipe",           slug: "ss-round-pipe", img: "/img/SS-Round-Pipe.jpg", desc: "Seamless & welded pipes in multiple grades." },
-      { name: "SS Sheets",           slug: "ss-sheets",     img: "/img/SS-Sheets.jpg",     desc: "Mirror, matte & brushed finish sheets available." },
+      { name: "SS Sheets",           slug: "ss-sheets",     img: "/img/SS-Sheets.jpg",     desc: "SS 202, 304 & 316 sheets in listed 2B, No.4, mirror and hairline finishes." },
     ],
   },
   {

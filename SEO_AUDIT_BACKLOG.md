@@ -297,3 +297,51 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2 — Finish 12 remaining internal-link checks and crawl the 24 sitemap URLs outside the 25-page audit sample.
 - P2 — Review image dimensions only with layout/CLS evidence; all sampled images have alt text.
 - P3 — Core Web Vitals/CLS and GA4 conversion data remain unavailable through connected sources.
+
+## Run log — 2026-12-29
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Window: 2026-12-01 to 2026-12-26 (latest returned window; allow 2–3 day Search Console lag).
+- Domain totals: 13 clicks, 1,403 impressions, 0.93% CTR, average position 11.18. Connected Free plan did not return a previous-period comparison.
+- Main-site top pages: homepage 6/245/2.45%/9.22; Allen Bolts 2/82/2.44%/12.29; SS Sheets 1/128/0.78%/7.53; MS Sheet 1/57/1.75%/7.46; MS Galvanised Sheets 0/196/0%/4.59. Domain property also includes apps and StellarForge subdomains; keep these out of main-site page reporting.
+- Query opportunities (>=5 impressions, position 4–20): nylock nut 9 impressions at 7.11; ss sheet 8 at 8.25; stellar industries pune 8 at 9.88; circlip 5 at 9.8; external circlip din 471 5 at 5.0; stellar global 5 at 6.0.
+- Device split: desktop 10/767 (1.30% CTR); mobile 3/635 (0.47% CTR); tablet 0/1.
+
+### Fresh SEO Audit — 2026-12-29
+- Sampled 25 of 49 sitemap URLs; incomplete by page cap, not timeout. robots.txt and sitemap found; zero robots skips.
+- One scanner-visible HTTP 404: /cdn-cgi/l/email/protection, linked from three pages. This is consistent with Cloudflare email-obfuscation behavior; preserve the approved mailto CTA until normal-browser verification.
+- 24 low-priority image width/height heuristic findings; zero missing alt attributes in sample.
+- 70 of 82 internal links checked; 12 remain unchecked. Audit does not measure Core Web Vitals/CLS.
+- Main sitemap in Search Console: 49 submitted, zero warnings/errors, last downloaded 2026-12-21. Separate StellarForge subdomain sitemap: 7 submitted, pending, one error; outside main-site scope.
+- This crawl did not report the previous bulk cross-host canonical heuristic. Do not carry forward a 24-page canonical count as a current finding.
+
+### URL Inspection and page audits
+- www MS Angles URL remains indexed with Google-selected canonical on www while user-declared canonical is non-www. Last crawl 2026-12-24, mobile, successful. Confirmed page-specific canonical conflict; indexed-version inspection, not a live test.
+- Current live audit for MS Galvanised Sheets: HTTP 200, indexable, self-canonical, title 59 chars, description 139 chars, H1 present, 459 words, Organization/WebSite/WebPage/BreadcrumbList; no high/medium findings.
+- Current live audit for SS Sheets: HTTP 200, indexable, self-canonical, title 52 chars, description 138 chars, H1 present, 475 words, Organization/WebSite/WebPage/BreadcrumbList; no high/medium findings.
+- Both page audits show only low image-dimension heuristic warnings and zero missing alt text.
+
+### Catalogue-backed homepage product-card correction — PR #36
+- Reviewed components/Products.tsx and the source page app/ms-round-pipes/page.tsx plus MS Chequered Plate, MS Galvanised Sheets and SS Sheets product data.
+- Updated MS Round Pipes card to describe both ERW and seamless types, matching its product page.
+- Updated MS Chequered Plate card to describe raised diamond/lentil patterns and listed uses without implying independently tested anti-slip performance.
+- Replaced the MS Galvanised Sheets “superior corrosion resistance” superlative with neutral catalogue-led wording.
+- Replaced vague SS Sheets finish copy with listed SS 202/304/316 grades and 2B, No.4, mirror and hairline finishes.
+- Changes committed on feature branch seo/ms-angles-claims-rfq-refresh-20261226; exact current PR head is d0354a70569f19b6c190e60db8b1a1e21afda1e3. No direct main commit and no outbound content links added.
+
+### PR and merge verification
+- Current open-PR search returned PR #36 as the open SEO PR. It remains draft.
+- Exact-head checks for d0354a70569f19b6c190e60db8b1a1e21afda1e3: Cloudflare Pages in_progress; Analyze (javascript-typescript) in_progress. Combined status endpoint returned no legacy statuses.
+- Cloudflare's PR comment reports build in progress; no preview URL or successful rendered preview was available in this run. CodeRabbit says draft PR is not automatically reviewed.
+- package.json has next build and next lint; neither was run locally. No test script is defined.
+- Do not merge until Cloudflare completes successfully on this exact head, the preview URL is obtained and visually/route-verified, all available checks pass, CodeRabbit review/high-risk findings are resolved, and PR mergeability/conflicts are clear. PR was reported mergeable true in the latest metadata snapshot, but required checks remain in progress.
+- No production deployment claimed.
+
+### Updated P1–P3 backlog
+- P1 — Resolve www-to-non-www redirect/canonical consistency; MS Angles is confirmed conflict. Requires Cloudflare redirect/rules access; no settings changed.
+- P1 — Keep PR #36 draft until exact-head Cloudflare preview and all available checks complete successfully.
+- P1 — Test Cloudflare email-protection CTA in a normal browser; do not remove valid mailto based only on crawler 404.
+- P2 — Improve MS Galvanised Sheets (196 impressions, zero clicks, position 4.59) and SS Sheets (128 impressions, one click, position 7.53) only with new query/snippet evidence; live audits currently show sound titles/descriptions and no high/medium rule failures.
+- P2 — Complete 12 unchecked internal links and audit the 24 sitemap URLs outside the 25-page sample.
+- P2 — Continue product page and legacy blog review; avoid duplicate topics.
+- P3 — Validate image layout shifts with field CLS/Core Web Vitals data before changing dimensions; GA4 remains unconnected/not queried.

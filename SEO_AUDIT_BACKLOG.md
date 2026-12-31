@@ -345,3 +345,40 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2 — Complete 12 unchecked internal links and audit the 24 sitemap URLs outside the 25-page sample.
 - P2 — Continue product page and legacy blog review; avoid duplicate topics.
 - P3 — Validate image layout shifts with field CLS/Core Web Vitals data before changing dimensions; GA4 remains unconnected/not queried.
+
+
+## Run log — 2026-12-31
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest returned 7-day window: 2026-12-20 to 2026-12-27; previous period: 2026-12-12 to 2026-12-19. Domain totals: 5 clicks, 329 impressions, 1.52% CTR, average position 10.29. Previous: 4 clicks, 462 impressions, 0.87% CTR, position 8.01. Clicks +25%; impressions -28.8%; CTR +0.65 percentage points; average position worsened by 2.28 positions. Domain property includes subdomains; report main-site pages separately. GA4 not queried.
+- Main-site page opportunities: homepage 2/62/3.23%/7.61 (previous 1/78/1.28%/5.36); MS Angles www 0/46/0%/5.35 (previous 0/46/0%/8.02); SS Sheets 0/45/0%/6.82 (previous 1/33/3.03%/6.85); MS Galvanised Sheets 1/22/4.55%/6.00 (previous 0/53/0%/3.62); Allen Bolts 0/19/0%/8.37 (previous 2/22/9.09%/9.00); MS Flats 0/17/0%/14.29; External Circlip DIN 471 0/10/0%/14.30; MS Channels 0/6/0%/9.00; MS Round Pipes 0/5/0%/19.20; Nylock Nuts 0/5/0%/8.80.
+- Query opportunities (minimum 3 impressions, positions 4–20): ss sheet 5 impressions, position 6.00; ss sheet supplier in pune 4, position 8.50; brass nuts and bolts near me 3, position 10.33; circlip 3, position 11.33; lentil pattern chequered plate 3, position 5.00; ms flats supplier 3, position 16.67. These are low-volume samples; do not overstate.
+- Device split: desktop 3 clicks / 183 impressions / 1.64% CTR / position 12.25; mobile 2 / 146 / 1.37% / position 7.84.
+
+### Fresh sitewide SEO Audit — 2026-12-31
+- Read 25 of 49 sitemap URLs; incomplete by the 25-page cap, no timeout. robots.txt and sitemap found; zero robots-blocked URLs.
+- High: crawler-visible HTTP 404 at /cdn-cgi/l/email/protection, linked from three pages. Preserve business mailto CTA until tested in a normal browser; likely Cloudflare email-obfuscation crawler behavior.
+- Medium: 24 canonical_elsewhere findings on www requests with non-www canonicals; 24 not_in_sitemap findings are the same host-normalization symptom, not separate page defects. Low: 24 image width/height heuristics; zero missing alt attributes in sampled pages.
+- The crawl is not a full-site crawl and does not measure Core Web Vitals, CLS, LCP or INP. Remaining 24 sitemap URLs need subsequent sampling. Do not add image dimensions blindly without layout/CLS evidence.
+
+### URL Inspection and sitemap
+- https://www.stellarglobalsupplies.com/ms-angles/ remains indexed; last crawled 2026-12-30T14:02:07Z by Googlebot Smartphone; crawl successful and robots allowed. Google-selected canonical remains www while declared canonical is non-www. Breadcrumb rich result passed. This is a confirmed, current page-specific canonical conflict.
+- Main sitemap https://stellarglobalsupplies.com/sitemap.xml: 49 URLs submitted, zero warnings/errors, last downloaded 2026-12-30. Separate StellarForge subdomain sitemap: 7 URLs, pending, one error; outside the main website's scope.
+
+### Repository review and safe content correction
+- Reviewed the existing PR #36 feature branch and components/Products.tsx. The branch already contains the earlier MS Round Pipes, MS Chequered Plate, MS Galvanised Sheets and SS Sheets card corrections.
+- This run further neutralizes four unsupported/overstated homepage card claims: Nylock Nuts vibration-proof wording, Nordlock washer prevention guarantee, high-load stud assertion and guaranteed electrical-bonding/anti-loosening wording for star washers. Replaced with descriptive catalogue-neutral copy; no new technical performance promise added.
+- Commit only to existing feature branch seo/ms-angles-claims-rfq-refresh-20261226; no main-branch write. No outbound links added. Product catalogue contains 31 entries in repository source; public catalogue pages are the evidence for product-specific listed specs.
+
+### Existing PR and merge gate
+- PR #36 is open, draft, and currently mergeable according to latest metadata; head before today's updates: fb2848154b30600927852313e6e80fc9bcb2a01f.
+- No merge: latest exact-head preview/check evidence was not available in this run. Earlier PR body notes Cloudflare preview/checks not independently verified; today's head will require a fresh Cloudflare preview, available CI/build/lint/security checks, link-policy QA, and conflict check before any merge.
+- package.json declares next build and next lint; these have not been run in this connector environment. No test script was identified in prior repository inspection. Do not describe missing statuses as passes.
+
+### Updated priorities
+- P1: Resolve www-to-non-www redirect and canonical parity; MS Angles conflict confirmed by current URL Inspection. Requires Cloudflare redirect/rules access; do not change deployment settings from repository without proper access.
+- P1: Keep PR #36 unmerged until exact-head Cloudflare Pages Preview is completed and independently verified and all available required checks pass.
+- P1: Test Cloudflare email-protection CTA in a normal browser; do not remove valid mailto based solely on crawler 404.
+- P2: Improve SS Sheets, MS Angles, MS Galvanised Sheets, Allen Bolts, MS Flats, External Circlip DIN 471, MS Channels, MS Round Pipes and Nylock Nuts using query-specific evidence; avoid repeated title rewrites where current metadata already passes audit.
+- P2: Complete the 12 previously unchecked internal links and crawl remaining sitemap URLs beyond the 25-page sample.
+- P3: Obtain field Core Web Vitals/CLS evidence and investigate mobile conversion/search snippets with larger samples. GA4 is not connected/queried.

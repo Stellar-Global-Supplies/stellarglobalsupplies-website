@@ -382,3 +382,47 @@ Use these opportunities for title/snippet, helpful content, internal-link and mo
 - P2: Improve SS Sheets, MS Angles, MS Galvanised Sheets, Allen Bolts, MS Flats, External Circlip DIN 471, MS Channels, MS Round Pipes and Nylock Nuts using query-specific evidence; avoid repeated title rewrites where current metadata already passes audit.
 - P2: Complete the 12 previously unchecked internal links and crawl remaining sitemap URLs beyond the 25-page sample.
 - P3: Obtain field Core Web Vitals/CLS evidence and investigate mobile conversion/search snippets with larger samples. GA4 is not connected/queried.
+
+
+## Run log — 2027-01-02
+
+### Google Search Console — Web, domain property; GA4 excluded
+- Latest reliable 7-day comparison: 2026-12-24–2026-12-30 — 4 clicks, 264 impressions, 1.52% CTR, average position 9.34. Previous 2026-12-17–2026-12-23 — 3 clicks, 364 impressions, 0.82% CTR, position 8.77. Clicks +33.3%; impressions -27.5%; CTR +0.70 percentage points; average position worsened by 0.57. Search Console dates are Pacific-time and recent data may lag 2–3 days. Domain property includes subdomains; main-site page metrics are reported separately. GA4 not queried.
+- Main-site page opportunities: homepage 1/44/2.27%/5.27 (previous 2/66/3.03%/7.50); SS Sheets 0/38/0%/6.45 (previous 0/37/0%/7.41); MS Galvanised Sheets 1/24/4.17%/5.17 (previous 0/30/0%/3.80); www MS Angles 0/22/0%/7.95 (previous 0/52/0%/3.46); MS Flats 0/15/0%/7.33 (previous 0/17/0%/12.18); MS Sheet 1/15/6.67%/4.73 (previous 0/19/0%/10.05); Allen Bolts 0/14/0%/8.07 (previous 1/15/6.67%/7.33); External Circlip DIN 471 0/4/0%/9.25 (previous 0/18/0%/10.00); MS Channels 0/6/0%/9.50 (previous 0/8/0%/7.62).
+- Query opportunities at >=3 impressions and position 4–20: “angles in pune” 13 impressions, position 7.23 (previous 38 impressions, position 1.24); “itt office supplies sourcing” 4 impressions, position 6.25; “ss sheets” 3 impressions, position 11.67. Query sample is small; do not overstate. The office-supplies query and existing office-supplies blog need topical-relevance review before any action.
+- Device split: mobile 3 clicks / 112 impressions / 2.68% CTR / position 6.82; desktop 1 / 152 / 0.66% / position 11.20. Small sample; do not infer a UX cause from this alone.
+
+### Fresh SEO Audit — 2027-01-02
+- SEO Audit read 25 of 49 sitemap URLs; incomplete by 25-page cap, no timeout. robots.txt and sitemap found; zero robots-blocked URLs. Main sitemap in Search Console: 49 submitted, zero warnings/errors, last downloaded 2026-12-30. Separate StellarForge subdomain sitemap: 7 submitted, pending, one error; outside main-site scope.
+- High crawler-visible 404: /cdn-cgi/l/email/protection, linked from three crawled pages. Treat as possible Cloudflare email-obfuscation crawler false positive; preserve the approved email CTA pending normal-browser test.
+- Low: 24 image width/height heuristic findings. Zero missing image alt attributes in the sampled pages. No field CLS/Core Web Vitals data from this audit.
+- Internal link checking remains partial: 70 of 82 links checked; 12 unchecked. The audit does not establish full-site orphan status.
+- Sampled main-site product/blog routes returned HTTP 200. 25-page cap means 24 sitemap URLs remain outside this run's sample.
+
+### Google URL Inspection and focused page audits
+- https://www.stellarglobalsupplies.com/ms-angles/ remains indexed and indexing-allowed, robots allowed, mobile fetch successful; last crawl 2026-12-30T14:02:07Z. Google-selected canonical is www while declared canonical is non-www. Breadcrumb rich result passes. This is a confirmed page-specific canonical conflict; URL Inspection reflects indexed version, not live test.
+- Current SS Sheets page audit: HTTP 200, indexable, self-canonical non-www; title 52 chars, description 138 chars, one H1, 475 words, Organization/WebSite/WebPage/BreadcrumbList; no high/medium findings; 4/4 images have alt text but lack explicit dimensions (low heuristic).
+- Current MS Angles page audit: HTTP 200, indexable, self-canonical non-www; title 52 chars, description 148 chars, one H1, 416 words, Organization/WebSite/WebPage/BreadcrumbList; no high/medium findings; 4/4 images have alt text but lack explicit dimensions (low heuristic).
+
+### Live public content and catalogue evidence
+- Current homepage crawl still displays “Anti-slip patterned plates” for MS Chequered Plate and “Zinc-coated sheets for superior corrosion resistance” for MS Galvanised Sheets. This is still live/default-branch content; the correction is present in PR #36 branch but not merged. Evidence: current homepage crawl on 2027-01-02.
+- Current non-www MS Angles public page remains RFQ/specification-led in the crawl, while the www URL in Google's index still selects itself as canonical. Do not conflate public content parity with canonical resolution.
+- SS Sheets live catalogue lists grades 202/304/316, thickness 0.5–10 mm, sizes 1219×2438 and 1500×3000 mm, finishes 2B/No.4/mirror/hairline and standards ASTM A240/JIS G4304. Page audit metadata is already specific; avoid speculative title/description rewrite.
+- Homepage GSC impressions declined 66 to 44, position improved 7.50 to 5.27; SS Sheets impressions 37 to 38, zero clicks both periods; MS Galvanised Sheets 30 to 24 and clicks 0 to 1; MS Angles www impressions 52 to 22 and average position worsened 3.46 to 7.95. Prioritize query/snippet parity and host normalization over repetitive metadata changes.
+
+### PR #36 — exact-head gate
+- PR #36 remains open, draft, mergeable=true in current GitHub metadata. Head SHA: 4fb258e2c371fb356f7a2123cc4b917102b43b18. Changed files: SEO_AUDIT_BACKLOG.md, app/ms-angles/page.tsx, components/Products.tsx.
+- GitHub pull_request workflow lookup for this exact SHA returned zero workflow runs; submitted reviews: zero; inline review threads: zero. No check result can be treated as a pass.
+- Cloudflare Preview URL/rendered page not independently available in this run. Build/lint not run in connector environment (package.json defines next build and next lint); no test script identified. Keep PR draft and do not merge.
+- No main-branch writes, no deployment/workflow settings changed, no external content links added.
+
+### Updated priorities
+- P1 — Resolve www-to-non-www redirect and canonical parity; MS Angles conflict remains confirmed. Cloudflare redirect/rules access is required; no deployment settings changed.
+- P1 — PR #36: exact-head Cloudflare Pages Preview must be independently verified, all available required CI/build/lint/security checks must pass, link policy reviewed and merge conflicts absent before squash merge. Keep draft while evidence is missing.
+- P1 — Normal-browser test of Cloudflare email-protection CTA; do not remove approved email contact based solely on crawler 404.
+- P2 — Homepage product-card claim correction is already in PR #36; verify production only after a permitted merge/deployment.
+- P2 — Improve SS Sheets and MS Galvanised Sheets using search-query evidence, but preserve their currently sound page-specific titles/descriptions unless a distinct snippet issue is demonstrated.
+- P2 — Investigate “angles in pune” decline and www MS Angles canonical/host split; inspect query-to-page mapping before rewriting content.
+- P2 — Review the existing office-supplies blog/query for relevance to the actual industrial catalogue; do not create another unrelated article or delete content without repository review.
+- P2 — Complete 12 unchecked internal-link checks and sample the remaining 24 sitemap URLs in subsequent audits.
+- P3 — Validate image dimension warnings against field CLS/Core Web Vitals before code changes; GA4 remains unconnected/not queried.

@@ -8,73 +8,54 @@ const product: ProductPageData = {
   img: "/img/MS-Angles.jpg",
   tagline: "MS Angle Supplier in Pune",
   headline: "MS Angles — Mild Steel Angle Supplier in Pune",
-  desc: "Precision-rolled mild steel angles for structural frameworks, fabrication, and construction. IS 2062 grade, available in equal and unequal sections.",
-  longDesc: `Mild steel angles are one of the most widely used structural steel sections in India. Rolled from IS 2062 E250 grade steel, they offer excellent weldability, formability, and structural integrity. Equal leg angles provide balanced load distribution, while unequal angles are used where different leg dimensions are required. Stellar Global Supplies stocks a comprehensive range of MS angles in Pune and ships pan-India, making us the preferred choice for fabricators, contractors, and OEMs.`,
+  desc: "Mild steel equal and unequal angles for structural frameworks and fabrication. Catalogue-listed IS 2062 E250 grade and section sizes; share your drawing and quantity for a quotation.",
+  longDesc: `The Stellar Global Supplies catalogue lists mild steel angles in equal-leg and unequal-leg sections, with IS 2062 E250 shown as the grade. Listed size options range from 20 × 20 × 3 mm to 200 × 200 × 20 mm, with standard 6 m / 12 m lengths or cut-to-size requirements. Confirm the exact section dimensions, grade, length, surface condition and quantity against your drawing or purchase specification before ordering.`,
   specs: [
-    [
-        "Grade",
-        "IS 2062, E250"
-    ],
-    [
-        "Size Range",
-        "20\u00d720\u00d73 mm to 200\u00d7200\u00d720 mm"
-    ],
-    [
-        "Section Type",
-        "Equal & Unequal Leg"
-    ],
-    [
-        "Length",
-        "Standard 6 m / 12 m or cut-to-size"
-    ],
-    [
-        "Surface",
-        "Mill Finish / Painted"
-    ],
-    [
-        "Delivery",
-        "Pan-India from Pune"
-    ]
-],
+    ["Grade", "IS 2062, E250 (catalogue-listed)"],
+    ["Size Range", "20 × 20 × 3 mm to 200 × 200 × 20 mm (catalogue-listed)"],
+    ["Section Type", "Equal & Unequal Leg"],
+    ["Length", "Standard 6 m / 12 m or cut-to-size requirement"],
+    ["Surface", "Mill Finish / Painted (catalogue-listed)"],
+  ],
   applications: [
     "Structural frameworks",
     "Roof trusses",
     "Tower fabrication",
     "Conveyor structures",
     "Industrial sheds"
-],
+  ],
   keywords: "ms angle supplier pune, mild steel angle pune, ms angle dealer india, structural steel angle pune, is 2062 angle supplier",
   relatedProducts: [
     {
-        "name": "MS Flats",
-        "slug": "ms-flats",
-        "img": "/img/MS-Flats.jpg"
+      "name": "MS Flats",
+      "slug": "ms-flats",
+      "img": "/img/MS-Flats.jpg"
     },
     {
-        "name": "MS Channels",
-        "slug": "ms-channels",
-        "img": "/img/Channels.jpg"
+      "name": "MS Channels",
+      "slug": "ms-channels",
+      "img": "/img/Channels.jpg"
     },
     {
-        "name": "MS Sheet",
-        "slug": "ms-sheet",
-        "img": "/img/MS-Sheet.jpg"
+      "name": "MS Sheet",
+      "slug": "ms-sheet",
+      "img": "/img/MS-Sheet.jpg"
     }
 ],
   faqs: [
     {
-        "q": "What is the standard length for MS angles?",
-        "a": "The standard mill length for MS angles is 6 m or 12 m. We also offer cut-to-size service from our Pune facility for custom lengths."
+      "q": "What lengths are listed for MS angles?",
+      "a": "The catalogue lists standard 6 m and 12 m lengths, as well as cut-to-size requirements. Share the required length and quantity so the details can be confirmed for your quotation."
     },
     {
-        "q": "What grade of MS angle do you supply?",
-        "a": "We supply IS 2062 E250 grade mild steel angles, which is the standard structural grade used in India. Custom grades available on request."
+      "q": "Which grade is listed for MS angles?",
+      "a": "The catalogue lists IS 2062 E250. Confirm the required grade and applicable specification against your drawing or purchase requirement."
     },
     {
-        "q": "Do you supply both equal and unequal MS angles?",
-        "a": "Yes, we supply both equal leg and unequal leg mild steel angles across a full size range, stocked ex-Pune."
+      "q": "Are equal-leg and unequal-leg MS angles listed?",
+      "a": "The catalogue lists both equal-leg and unequal-leg sections. Share the leg dimensions and thickness shown on your drawing to identify the required section."
     }
-],
+  ],
 };
 
 export const metadata: Metadata = buildMetadata(product);
